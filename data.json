@@ -3,7 +3,7 @@
  "generated_at": "2026-11-30T02:53:01Z",
  "generated_at_hkt": "2026-11-30 10:53 HKT",
  "price_updated_hkt": "2026-11-30 10:53 HKT",
- "amazon_data_updated_hkt": "2026-11-30 09:55:37 HKT",
+ "amazon_data_updated_hkt": "2026-11-30 13:26:46 HKT",
  "hk_data_updated_hkt": "2026-11-30 09:58–10:19 HKT",
  "hk_source": "/workspace/hk_price_cache/run_20261130/hkcompare_rows.json",
  "notes": {
@@ -26,7 +26,7 @@
   },
   "ram": {
    "label": "記憶體",
-   "count": 385,
+   "count": 384,
    "enabled": true
   },
   "ssd": {
@@ -42,7 +42,7 @@
   },
   "mobo": {
    "label": "底板",
-   "count": 368,
+   "count": 366,
    "enabled": true,
    "note": ""
   },
@@ -72,9 +72,9 @@
   }
  },
  "stats": {
-  "items": 3075,
+  "items": 3072,
   "both_sides": 121,
-  "water_only": 95,
+  "water_only": 92,
   "official_only": 2859,
   "matched_water": 90,
   "official_groups": 2949,
@@ -489,10 +489,10 @@
    },
    "amazon_exports": {
     "ivan_gpu_rows": 56,
-    "nic_jp_rows": 75,
-    "nic_jp_retained": 8,
-    "nic_jp_dropped_stale": 61,
-    "nic_jp_retain_now_hkt": "2026-11-30 09:55:37 HKT",
+    "nic_jp_rows": 79,
+    "nic_jp_retained": 6,
+    "nic_jp_dropped_stale": 59,
+    "nic_jp_retain_now_hkt": "2026-11-30 13:26:46 HKT",
     "nic_jp_cache_size": 144,
     "jd_ddr_rows": 26,
     "jd_cpu_rows": 42,
@@ -501,17 +501,21 @@
      "jd_oos": 5
     },
     "nic_jp_unmatched_not_invented": [
-     "B082DGZJ9C",
-     "B08SQHRJY1",
-     "B08SQPH9JC",
-     "B09NCPTVX5",
+     "B096Y1H9VR",
+     "B09QPFWQW7",
      "B09R7S7PXC",
      "B09WN2H42Y",
      "B09Y99CRP9",
-     "B0B62YRGSJ",
+     "B0BPL82FD9",
+     "B0BPLCCR1J",
+     "B0BTNWJQMS",
      "B0BXHC74WD",
+     "B0C4Y2774G",
+     "B0CBRJ63RT",
+     "B0CD7WZRHF",
      "B0CDY46PFK",
      "B0CJ8ZCL2R",
+     "B0CJ8ZZWZK",
      "B0CJ91NKMK",
      "B0CMPZMGVT",
      "B0CQQTR1ZV",
@@ -523,9 +527,9 @@
      "B0F6C2Q7FR",
      "B0FMR9X3KJ",
      "B0FVN6VCC6",
+     "B0G1LVGDPT",
      "B0GMGR31B5",
-     "B0H97F3XQ6",
-     "B0HC453DG1"
+     "B0H97F3XQ6"
     ]
    }
   }
@@ -81676,49 +81680,6 @@
    "has_official": false
   },
   {
-   "id": "mobo|mobo:gigabyte:B760:mATX:b760m-aorus-elite:ddr4:nowifi:|water",
-   "category": "mobo",
-   "cooler_kind": null,
-   "brand": "Gigabyte",
-   "model_key": "mobo:gigabyte:B760:mATX:b760m-aorus-elite:ddr4:nowifi:",
-   "part_number": null,
-   "upc": null,
-   "title": "GIGABYTE B760M AORUS ELITE DDR4 GEN5 Micro-ATX Motherboard B760M A E DDR4 GEN5 MB6781",
-   "spec": "B760（DDR4）",
-   "filter_tags": [
-    "B760",
-    "DDR4",
-    "B760-DDR4"
-   ],
-   "form_factor": "M-ATX",
-   "has_wifi": false,
-   "ssd_capacity": null,
-   "ssd_interface": null,
-   "ram_capacity": null,
-   "image_url": "https://raw.githubusercontent.com/kwutwu/hkcompare-data/main/img/B0F9NQWBR9.jpg",
-   "image": "img/B0F9NQWBR9.jpg",
-   "image_fallback_url": "https://m.media-amazon.com/images/I/81onFCb0jDL._AC_SL1500_.jpg",
-   "water": {
-    "price_hkd": 786,
-    "source": "amazon",
-    "marketplace": "日本 Amazon",
-    "marketplace_code": "JP",
-    "domain": "amazon.co.jp",
-    "asin": "B0F9NQWBR9",
-    "sku": null,
-    "url": "https://www.amazon.co.jp/dp/B0F9NQWBR9",
-    "stock": "In stock",
-    "note": "已含運費 + 2%",
-    "match_by": null,
-    "others": []
-   },
-   "official": null,
-   "delta_hkd": null,
-   "best_price": 786,
-   "has_water": true,
-   "has_official": false
-  },
-  {
    "id": "mobo|mobo:asrock:B860:ATX:b860-pro-rs-wifi:ddr5:wifi:|water",
    "category": "mobo",
    "cooler_kind": null,
@@ -81754,49 +81715,6 @@
    "official": null,
    "delta_hkd": null,
    "best_price": 802,
-   "has_water": true,
-   "has_official": false
-  },
-  {
-   "id": "mobo|mobo:gigabyte:B760:?:b760-gaming-x:ddr4:nowifi:|water",
-   "category": "mobo",
-   "cooler_kind": null,
-   "brand": "Gigabyte",
-   "model_key": "mobo:gigabyte:B760:?:b760-gaming-x:ddr4:nowifi:",
-   "part_number": null,
-   "upc": null,
-   "title": "GIGABYTE B760 GAMING X DDR4 GEN5 ATX Motherboard MB6761",
-   "spec": "B760（DDR4）",
-   "filter_tags": [
-    "B760",
-    "DDR4",
-    "B760-DDR4"
-   ],
-   "form_factor": "ATX",
-   "has_wifi": false,
-   "ssd_capacity": null,
-   "ssd_interface": null,
-   "ram_capacity": null,
-   "image_url": "https://raw.githubusercontent.com/kwutwu/hkcompare-data/main/img/B0FBLS93BQ.jpg",
-   "image": "img/B0FBLS93BQ.jpg",
-   "image_fallback_url": "https://m.media-amazon.com/images/I/815WcQykt3L._AC_SL1500_.jpg",
-   "water": {
-    "price_hkd": 833,
-    "source": "amazon",
-    "marketplace": "日本 Amazon",
-    "marketplace_code": "JP",
-    "domain": "amazon.co.jp",
-    "asin": "B0FBLS93BQ",
-    "sku": null,
-    "url": "https://www.amazon.co.jp/dp/B0FBLS93BQ",
-    "stock": "In stock",
-    "note": "已含運費 + 2%",
-    "match_by": null,
-    "others": []
-   },
-   "official": null,
-   "delta_hkd": null,
-   "best_price": 833,
    "has_water": true,
    "has_official": false
   },
@@ -116082,50 +116000,6 @@
    "official": null,
    "delta_hkd": null,
    "best_price": 3094,
-   "has_water": true,
-   "has_official": false
-  },
-  {
-   "id": "ram|ram:corsair:vengeance:ddr5:dimm:32:6000:black:2x16:cl?|water",
-   "category": "ram",
-   "cooler_kind": null,
-   "brand": "Corsair",
-   "model_key": "ram:corsair:vengeance:ddr5:dimm:32:6000:black:2x16:cl?",
-   "part_number": null,
-   "upc": null,
-   "title": "CORSAIR VENGEANCE DDR5, 32 GB (16 GB x 2), Supports up to 6,000 MHz",
-   "spec": "DDR5-6000 · DIMM",
-   "filter_tags": [
-    "DIMM",
-    "DDR5",
-    "16×2",
-    "6000"
-   ],
-   "form_factor": null,
-   "has_wifi": null,
-   "ssd_capacity": null,
-   "ssd_interface": null,
-   "ram_capacity": null,
-   "image_url": "https://raw.githubusercontent.com/kwutwu/hkcompare-data/main/img/B0BZHW15KF.jpg",
-   "image": "img/B0BZHW15KF.jpg",
-   "image_fallback_url": "https://m.media-amazon.com/images/I/71hPdrFDv2L._AC_SL1500_.jpg",
-   "water": {
-    "price_hkd": 3122,
-    "source": "amazon",
-    "marketplace": "日本 Amazon",
-    "marketplace_code": "JP",
-    "domain": "amazon.co.jp",
-    "asin": "B0BZHW15KF",
-    "sku": null,
-    "url": "https://www.amazon.co.jp/dp/B0BZHW15KF",
-    "stock": "In stock",
-    "note": "已含運費 + 2%",
-    "match_by": null,
-    "others": []
-   },
-   "official": null,
-   "delta_hkd": null,
-   "best_price": 3122,
    "has_water": true,
    "has_official": false
   },
