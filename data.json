@@ -3,7 +3,7 @@
  "generated_at": "2026-11-30T02:53:01Z",
  "generated_at_hkt": "2026-11-30 10:53 HKT",
  "price_updated_hkt": "2026-11-30 10:53 HKT",
- "amazon_data_updated_hkt": "2026-11-30 13:26:46 HKT",
+ "amazon_data_updated_hkt": "2026-11-30 15:53:59 HKT",
  "hk_data_updated_hkt": "2026-11-30 09:58–10:19 HKT",
  "hk_source": "/workspace/hk_price_cache/run_20261130/hkcompare_rows.json",
  "notes": {
@@ -42,7 +42,7 @@
   },
   "mobo": {
    "label": "底板",
-   "count": 366,
+   "count": 367,
    "enabled": true,
    "note": ""
   },
@@ -72,10 +72,10 @@
   }
  },
  "stats": {
-  "items": 3072,
-  "both_sides": 121,
-  "water_only": 92,
-  "official_only": 2859,
+  "items": 3073,
+  "both_sides": 122,
+  "water_only": 93,
+  "official_only": 2858,
   "matched_water": 90,
   "official_groups": 2949,
   "gpu_chip_conflicts": {
@@ -490,9 +490,9 @@
    "amazon_exports": {
     "ivan_gpu_rows": 56,
     "nic_jp_rows": 79,
-    "nic_jp_retained": 6,
-    "nic_jp_dropped_stale": 59,
-    "nic_jp_retain_now_hkt": "2026-11-30 13:26:46 HKT",
+    "nic_jp_retained": 9,
+    "nic_jp_dropped_stale": 56,
+    "nic_jp_retain_now_hkt": "2026-11-30 15:53:59 HKT",
     "nic_jp_cache_size": 144,
     "jd_ddr_rows": 26,
     "jd_cpu_rows": 42,
@@ -501,35 +501,33 @@
      "jd_oos": 5
     },
     "nic_jp_unmatched_not_invented": [
+     "B082DGZJ9C",
+     "B08SQHRJY1",
+     "B08SQPH9JC",
      "B096Y1H9VR",
-     "B09QPFWQW7",
+     "B09NCPTVX5",
      "B09R7S7PXC",
-     "B09WN2H42Y",
      "B09Y99CRP9",
-     "B0BPL82FD9",
-     "B0BPLCCR1J",
+     "B0B62YRGSJ",
      "B0BTNWJQMS",
      "B0BXHC74WD",
-     "B0C4Y2774G",
      "B0CBRJ63RT",
-     "B0CD7WZRHF",
      "B0CDY46PFK",
-     "B0CJ8ZCL2R",
-     "B0CJ8ZZWZK",
      "B0CJ91NKMK",
      "B0CMPZMGVT",
      "B0CQQTR1ZV",
      "B0CQQVNCB6",
-     "B0D1DWYJKG",
      "B0DK4W2HM5",
      "B0DQLJWRDX",
      "B0DRVNJC1S",
+     "B0F4HH1J7D",
      "B0F6C2Q7FR",
      "B0FMR9X3KJ",
      "B0FVN6VCC6",
      "B0G1LVGDPT",
      "B0GMGR31B5",
-     "B0H97F3XQ6"
+     "B0H97F3XQ6",
+     "B0HC453DG1"
     ]
    }
   }
@@ -68953,7 +68951,20 @@
    "image_url": "https://cdn.shopify.com/s/files/1/0651/6670/4885/files/Asus_PRIME_B760M-A_D4.png?v=1736936880",
    "image": "https://cdn.shopify.com/s/files/1/0651/6670/4885/files/Asus_PRIME_B760M-A_D4.png?v=1736936880",
    "image_fallback_url": "https://cdn.shopify.com/s/files/1/0651/6670/4885/files/Asus_PRIME_B760M-A_D4.png?v=1736936880",
-   "water": null,
+   "water": {
+    "price_hkd": 698,
+    "source": "amazon",
+    "marketplace": "日本 Amazon",
+    "marketplace_code": "JP",
+    "domain": "amazon.co.jp",
+    "asin": "B0BQH8KCPQ",
+    "sku": null,
+    "url": "https://www.amazon.co.jp/dp/B0BQH8KCPQ",
+    "stock": "In stock",
+    "note": "已含運費 + 2%",
+    "match_by": "model key mobo:asus:B760:mATX:prime-b760m-a:ddr4:nowifi:",
+    "others": []
+   },
    "official": {
     "price_hkd": 750,
     "store": "Jumbo 珍寶電腦",
@@ -68978,9 +68989,9 @@
      }
     ]
    },
-   "delta_hkd": null,
-   "best_price": 750,
-   "has_water": false,
+   "delta_hkd": 52,
+   "best_price": 698,
+   "has_water": true,
    "has_official": true
   },
   {
@@ -81715,6 +81726,49 @@
    "official": null,
    "delta_hkd": null,
    "best_price": 802,
+   "has_water": true,
+   "has_official": false
+  },
+  {
+   "id": "mobo|mobo:gigabyte:B760:?:b760-gaming-x:ddr4:nowifi:|water",
+   "category": "mobo",
+   "cooler_kind": null,
+   "brand": "Gigabyte",
+   "model_key": "mobo:gigabyte:B760:?:b760-gaming-x:ddr4:nowifi:",
+   "part_number": null,
+   "upc": null,
+   "title": "GIGABYTE B760 GAMING X DDR4 GEN5 ATX Motherboard MB6761",
+   "spec": "B760（DDR4）",
+   "filter_tags": [
+    "B760",
+    "DDR4",
+    "B760-DDR4"
+   ],
+   "form_factor": "ATX",
+   "has_wifi": false,
+   "ssd_capacity": null,
+   "ssd_interface": null,
+   "ram_capacity": null,
+   "image_url": "https://raw.githubusercontent.com/kwutwu/hkcompare-data/main/img/B0FBLS93BQ.jpg",
+   "image": "img/B0FBLS93BQ.jpg",
+   "image_fallback_url": "https://m.media-amazon.com/images/I/815WcQykt3L._AC_SL1500_.jpg",
+   "water": {
+    "price_hkd": 833,
+    "source": "amazon",
+    "marketplace": "日本 Amazon",
+    "marketplace_code": "JP",
+    "domain": "amazon.co.jp",
+    "asin": "B0FBLS93BQ",
+    "sku": null,
+    "url": "https://www.amazon.co.jp/dp/B0FBLS93BQ",
+    "stock": "In stock",
+    "note": "已含運費 + 2%",
+    "match_by": null,
+    "others": []
+   },
+   "official": null,
+   "delta_hkd": null,
+   "best_price": 833,
    "has_water": true,
    "has_official": false
   },
@@ -102879,7 +102933,7 @@
    "image": "img/hk-2d4618a0181771d9.png",
    "image_fallback_url": "https://pegasus.hk/cdn-cgi/imagedelivery/gTpMHUmncPYPe7GoYL67Ag/97b1bbb2-ff47-478b-60ed-66390a2a8f00/public",
    "water": {
-    "price_hkd": 1808,
+    "price_hkd": 1805,
     "source": "amazon",
     "marketplace": "日本 Amazon",
     "marketplace_code": "JP",
@@ -102934,8 +102988,8 @@
      }
     ]
    },
-   "delta_hkd": 291,
-   "best_price": 1808,
+   "delta_hkd": 294,
+   "best_price": 1805,
    "has_water": true,
    "has_official": true
   },
