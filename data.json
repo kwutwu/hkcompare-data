@@ -3,7 +3,7 @@
  "generated_at": "2026-11-30T02:53:01Z",
  "generated_at_hkt": "2026-11-30 10:53 HKT",
  "price_updated_hkt": "2026-11-30 10:53 HKT",
- "amazon_data_updated_hkt": "2026-12-01 13:08:17 HKT",
+ "amazon_data_updated_hkt": "2026-12-01 15:50:49 HKT",
  "hk_data_updated_hkt": "2026-11-30 09:58–10:19 HKT",
  "hk_source": "/workspace/hk_price_cache/run_20261130/hkcompare_rows.json",
  "notes": {
@@ -42,7 +42,7 @@
   },
   "mobo": {
    "label": "底板",
-   "count": 368,
+   "count": 369,
    "enabled": true,
    "note": ""
   },
@@ -72,10 +72,10 @@
   }
  },
  "stats": {
-  "items": 3074,
-  "both_sides": 121,
-  "water_only": 94,
-  "official_only": 2859,
+  "items": 3075,
+  "both_sides": 122,
+  "water_only": 95,
+  "official_only": 2858,
   "matched_water": 90,
   "official_groups": 2949,
   "gpu_chip_conflicts": {
@@ -489,10 +489,10 @@
    },
    "amazon_exports": {
     "ivan_gpu_rows": 56,
-    "nic_jp_rows": 81,
-    "nic_jp_retained": 3,
-    "nic_jp_dropped_stale": 60,
-    "nic_jp_retain_now_hkt": "2026-12-01 13:08:17 HKT",
+    "nic_jp_rows": 78,
+    "nic_jp_retained": 9,
+    "nic_jp_dropped_stale": 57,
+    "nic_jp_retain_now_hkt": "2026-12-01 15:50:49 HKT",
     "nic_jp_cache_size": 144,
     "jd_ddr_rows": 26,
     "jd_cpu_rows": 42,
@@ -503,17 +503,15 @@
     "nic_jp_unmatched_not_invented": [
      "B08SQHRJY1",
      "B08SQPH9JC",
-     "B09C5WJ2B2",
+     "B096Y1H9VR",
      "B09NCPTVX5",
      "B09QPFWQW7",
      "B09R7S7PXC",
      "B09WN2H42Y",
      "B09Y99CRP9",
      "B0B62YRGSJ",
-     "B0BTNWJQMS",
      "B0BV2D5H5X",
      "B0BXHC74WD",
-     "B0CBRJ63RT",
      "B0CDY46PFK",
      "B0CJ8ZCL2R",
      "B0CJ91NKMK",
@@ -523,8 +521,9 @@
      "B0DK4W2HM5",
      "B0DQLJWRDX",
      "B0DRVNJC1S",
-     "B0DSFDL16B",
+     "B0F4HH1J7D",
      "B0F6C2Q7FR",
+     "B0FBMKYYTJ",
      "B0FMR9X3KJ",
      "B0FVN6VCC6",
      "B0G1LVGDPT",
@@ -68979,7 +68978,20 @@
    "image_url": "https://cdn.shopify.com/s/files/1/0651/6670/4885/files/Asus_PRIME_B760M-A_D4.png?v=1736936880",
    "image": "https://cdn.shopify.com/s/files/1/0651/6670/4885/files/Asus_PRIME_B760M-A_D4.png?v=1736936880",
    "image_fallback_url": "https://cdn.shopify.com/s/files/1/0651/6670/4885/files/Asus_PRIME_B760M-A_D4.png?v=1736936880",
-   "water": null,
+   "water": {
+    "price_hkd": 698,
+    "source": "amazon",
+    "marketplace": "日本 Amazon",
+    "marketplace_code": "JP",
+    "domain": "amazon.co.jp",
+    "asin": "B0BQH8KCPQ",
+    "sku": null,
+    "url": "https://www.amazon.co.jp/dp/B0BQH8KCPQ",
+    "stock": "In stock",
+    "note": "已含運費 + 2%",
+    "match_by": "model key mobo:asus:B760:mATX:prime-b760m-a:ddr4:nowifi:",
+    "others": []
+   },
    "official": {
     "price_hkd": 750,
     "store": "Jumbo 珍寶電腦",
@@ -69004,9 +69016,9 @@
      }
     ]
    },
-   "delta_hkd": null,
-   "best_price": 750,
-   "has_water": false,
+   "delta_hkd": 52,
+   "best_price": 698,
+   "has_water": true,
    "has_official": true
   },
   {
@@ -69476,6 +69488,49 @@
    "best_price": 799,
    "has_water": false,
    "has_official": true
+  },
+  {
+   "id": "mobo|mobo:gigabyte:B760:mATX:b760m-aorus-elite:ddr4:nowifi:|water",
+   "category": "mobo",
+   "cooler_kind": null,
+   "brand": "Gigabyte",
+   "model_key": "mobo:gigabyte:B760:mATX:b760m-aorus-elite:ddr4:nowifi:",
+   "part_number": null,
+   "upc": null,
+   "title": "GIGABYTE B760M AORUS ELITE DDR4 GEN5 Micro-ATX Motherboard B760M A E DDR4 GEN5 MB6781",
+   "spec": "B760（DDR4）",
+   "filter_tags": [
+    "B760",
+    "DDR4",
+    "B760-DDR4"
+   ],
+   "form_factor": "M-ATX",
+   "has_wifi": false,
+   "ssd_capacity": null,
+   "ssd_interface": null,
+   "ram_capacity": null,
+   "image_url": "https://raw.githubusercontent.com/kwutwu/hkcompare-data/main/img/B0F9NQWBR9.jpg",
+   "image": "img/B0F9NQWBR9.jpg",
+   "image_fallback_url": "https://m.media-amazon.com/images/I/81onFCb0jDL._AC_SL1500_.jpg",
+   "water": {
+    "price_hkd": 786,
+    "source": "amazon",
+    "marketplace": "日本 Amazon",
+    "marketplace_code": "JP",
+    "domain": "amazon.co.jp",
+    "asin": "B0F9NQWBR9",
+    "sku": null,
+    "url": "https://www.amazon.co.jp/dp/B0F9NQWBR9",
+    "stock": "In stock",
+    "note": "已含運費 + 2%",
+    "match_by": null,
+    "others": []
+   },
+   "official": null,
+   "delta_hkd": null,
+   "best_price": 786,
+   "has_water": true,
+   "has_official": false
   },
   {
    "id": "mobo|mobo:asrock:B650:mATX:b650m-pg-riptide-wifi-white:ddr5:wifi:white",
