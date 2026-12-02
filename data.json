@@ -3,14 +3,14 @@
  "generated_at": "2026-12-02T01:01:41Z",
  "generated_at_hkt": "2026-12-02 09:01 HKT",
  "price_updated_hkt": "2026-12-02 09:01 HKT",
- "amazon_data_updated_hkt": "2026-12-02 09:49:57 HKT",
+ "amazon_data_updated_hkt": "2026-12-02 10:09:59 HKT",
  "hk_data_updated_hkt": "2026-12-01 09:59–10:18 HKT",
  "hk_source": "/workspace/hk_price_cache/run_20261201/hkcompare_rows.json",
  "notes": {
   "water": "水貨價錢為 Amazon 合計港幣（已含運費 + 2% 手續費），僅列可寄香港、價格已確認、Amazon 自營／官方賣場。部分 DDR 記憶體另列京東自營到手價（CNY→HKD 中價折算；可寄香港）。香港舖頭標明「平行進口」嘅現貨亦當水貨顯示（舖頭價）。",
   "official": "行貨只比較 Sherlock 監察嘅五間香港舖：飛馬 PEGASUS、Jumbo 珍寶電腦、中田電腦 Centralfield、SE Computer、未來科技 BUYMORE（只計現貨）。",
   "cpu": "處理器行貨價來自 Sherlock 五間香港舖。",
-  "capture_card": "擷取卡行貨來自 Sherlock 飛馬／Jumbo／中田（現貨、可訂、訂貨均入目錄，缺貨／售罄不入；掃描 2026-11-20 17:08 HKT）。日本 Amazon 水貨為 nic 最熱門 30 款之中可直送香港的自營未稅到手價（運費無料）。"
+  "capture_card": "擷取卡行貨來自 Sherlock 飛馬／Jumbo／中田（現貨、可訂、訂貨均入目錄，缺貨／售罄不入；掃描 2026-11-20 17:08 HKT）。日本 Amazon 水貨為 nic 可直送香港的自營未稅到手價（已除 10% 消費稅；有運費則加入到手價；掃描 2026-12-02 10:09 HKT）。"
  },
  "categories": {
   "gpu": {
@@ -73,9 +73,9 @@
  },
  "stats": {
   "items": 3085,
-  "both_sides": 122,
+  "both_sides": 127,
   "water_only": 92,
-  "official_only": 2871,
+  "official_only": 2866,
   "matched_water": 90,
   "official_groups": 2963,
   "gpu_chip_conflicts": {
@@ -144,12 +144,12 @@
    "reason": null,
    "sidecar_path": "/workspace/site_hkcompare/capture_card_offers.json",
    "cards": 33,
-   "official_only": 28,
+   "official_only": 23,
    "water_only": 0,
-   "both": 5,
+   "both": 10,
    "removed_stale_capture_cards": 0,
    "official_scan_hkt": "2026-11-20 17:08:22",
-   "nic_updated_hkt": "2026-11-20 16:55:02 HKT"
+   "nic_updated_hkt": "2026-12-02 10:09:59 HKT"
   },
   "build_only_interim": {
    "pegasus": {
@@ -123534,10 +123534,23 @@
      }
     ]
    },
-   "water": null,
-   "delta_hkd": null,
+   "water": {
+    "price_hkd": 886,
+    "source": "amazon",
+    "marketplace": "日本 Amazon",
+    "marketplace_code": "JP",
+    "domain": "amazon.co.jp",
+    "asin": "B07K3FN5MR",
+    "sku": null,
+    "url": "https://www.amazon.co.jp/dp/B07K3FN5MR",
+    "stock": "In stock",
+    "note": "日本 Amazon 自營未稅到手價（已除 10% 消費稅；運費無料）",
+    "match_by": "exact model CAM-LINK-4K",
+    "others": []
+   },
+   "delta_hkd": -337,
    "best_price": 549,
-   "has_water": false,
+   "has_water": true,
    "has_official": true
   },
   {
@@ -123581,7 +123594,7 @@
     ]
    },
    "water": {
-    "price_hkd": 669,
+    "price_hkd": 653,
     "source": "amazon",
     "marketplace": "日本 Amazon",
     "marketplace_code": "JP",
@@ -123594,8 +123607,8 @@
     "match_by": "exact model GC551G2",
     "others": []
    },
-   "delta_hkd": 981,
-   "best_price": 669,
+   "delta_hkd": 997,
+   "best_price": 653,
    "has_water": true,
    "has_official": true
   },
@@ -123659,23 +123672,10 @@
     ],
     "color": "Black"
    },
-   "water": {
-    "price_hkd": 760,
-    "source": "amazon",
-    "marketplace": "日本 Amazon",
-    "marketplace_code": "JP",
-    "domain": "amazon.co.jp",
-    "asin": "B0H99JJ1XN",
-    "sku": null,
-    "url": "https://www.amazon.co.jp/dp/B0H99JJ1XN",
-    "stock": "In stock",
-    "note": "日本 Amazon 自營未稅到手價（已除 10% 消費稅；運費無料）",
-    "match_by": "exact model NEO",
-    "others": []
-   },
-   "delta_hkd": 200,
-   "best_price": 760,
-   "has_water": true,
+   "water": null,
+   "delta_hkd": null,
+   "best_price": 960,
+   "has_water": false,
    "has_official": true
   },
   {
@@ -123710,7 +123710,7 @@
     "others": []
    },
    "water": {
-    "price_hkd": 1016,
+    "price_hkd": 709,
     "source": "amazon",
     "marketplace": "日本 Amazon",
     "marketplace_code": "JP",
@@ -123723,8 +123723,8 @@
     "match_by": "exact model GC553Pro (中田 SKU GC553ra / VDOAVEGC553RA = Live Gamer ULTRA S)",
     "others": []
    },
-   "delta_hkd": 534,
-   "best_price": 1016,
+   "delta_hkd": 841,
+   "best_price": 709,
    "has_water": true,
    "has_official": true
   },
@@ -123815,7 +123815,7 @@
     ]
    },
    "water": {
-    "price_hkd": 1118,
+    "price_hkd": 873,
     "source": "amazon",
     "marketplace": "日本 Amazon",
     "marketplace_code": "JP",
@@ -123828,8 +123828,8 @@
     "match_by": "exact model 4K-S",
     "others": []
    },
-   "delta_hkd": -19,
-   "best_price": 1099,
+   "delta_hkd": 226,
+   "best_price": 873,
    "has_water": true,
    "has_official": true
   },
@@ -123874,7 +123874,7 @@
     ]
    },
    "water": {
-    "price_hkd": 1112,
+    "price_hkd": 834,
     "source": "amazon",
     "marketplace": "日本 Amazon",
     "marketplace_code": "JP",
@@ -123887,8 +123887,8 @@
     "match_by": "exact model GC553G2",
     "others": []
    },
-   "delta_hkd": 1038,
-   "best_price": 1112,
+   "delta_hkd": 1316,
+   "best_price": 834,
    "has_water": true,
    "has_official": true
   },
@@ -124283,10 +124283,23 @@
      }
     ]
    },
-   "water": null,
-   "delta_hkd": null,
-   "best_price": 1699,
-   "has_water": false,
+   "water": {
+    "price_hkd": 703,
+    "source": "amazon",
+    "marketplace": "日本 Amazon",
+    "marketplace_code": "JP",
+    "domain": "amazon.co.jp",
+    "asin": "B0CJZYQYJW",
+    "sku": null,
+    "url": "https://www.amazon.co.jp/dp/B0CJZYQYJW",
+    "stock": "In stock",
+    "note": "日本 Amazon 自營未稅到手價（已除 10% 消費稅；運費 $78）",
+    "match_by": "exact model GC571",
+    "others": []
+   },
+   "delta_hkd": 996,
+   "best_price": 703,
+   "has_water": true,
    "has_official": true
   },
   {
@@ -124366,10 +124379,23 @@
     "build_only": false,
     "others": []
    },
-   "water": null,
-   "delta_hkd": null,
-   "best_price": 2190,
-   "has_water": false,
+   "water": {
+    "price_hkd": 1440,
+    "source": "amazon",
+    "marketplace": "日本 Amazon",
+    "marketplace_code": "JP",
+    "domain": "amazon.co.jp",
+    "asin": "B0CSK6NQY8",
+    "sku": null,
+    "url": "https://www.amazon.co.jp/dp/B0CSK6NQY8",
+    "stock": "In stock",
+    "note": "日本 Amazon 自營未稅到手價（已除 10% 消費稅；運費無料）",
+    "match_by": "exact model 4K-X",
+    "others": []
+   },
+   "delta_hkd": 750,
+   "best_price": 1440,
+   "has_water": true,
    "has_official": true
   },
   {
@@ -124440,10 +124466,23 @@
     "build_only": false,
     "others": []
    },
-   "water": null,
-   "delta_hkd": null,
-   "best_price": 2290,
-   "has_water": false,
+   "water": {
+    "price_hkd": 1195,
+    "source": "amazon",
+    "marketplace": "日本 Amazon",
+    "marketplace_code": "JP",
+    "domain": "amazon.co.jp",
+    "asin": "B08GP6ZKN9",
+    "sku": null,
+    "url": "https://www.amazon.co.jp/dp/B08GP6ZKN9",
+    "stock": "In stock",
+    "note": "日本 Amazon 自營未稅到手價（已除 10% 消費稅；運費無料）",
+    "match_by": "exact model GC570D",
+    "others": []
+   },
+   "delta_hkd": 1095,
+   "best_price": 1195,
+   "has_water": true,
    "has_official": true
   },
   {
@@ -124486,10 +124525,23 @@
      }
     ]
    },
-   "water": null,
-   "delta_hkd": null,
-   "best_price": 2480,
-   "has_water": false,
+   "water": {
+    "price_hkd": 891,
+    "source": "amazon",
+    "marketplace": "日本 Amazon",
+    "marketplace_code": "JP",
+    "domain": "amazon.co.jp",
+    "asin": "B0CJZM4ZJP",
+    "sku": null,
+    "url": "https://www.amazon.co.jp/dp/B0CJZM4ZJP",
+    "stock": "In stock",
+    "note": "日本 Amazon 自營未稅到手價（已除 10% 消費稅；運費無料）",
+    "match_by": "exact model GC575",
+    "others": []
+   },
+   "delta_hkd": 1589,
+   "best_price": 891,
+   "has_water": true,
    "has_official": true
   },
   {
@@ -124576,10 +124628,23 @@
      }
     ]
    },
-   "water": null,
-   "delta_hkd": null,
-   "best_price": 2599,
-   "has_water": false,
+   "water": {
+    "price_hkd": 2185,
+    "source": "amazon",
+    "marketplace": "日本 Amazon",
+    "marketplace_code": "JP",
+    "domain": "amazon.co.jp",
+    "asin": "B0CSJPDYDN",
+    "sku": null,
+    "url": "https://www.amazon.co.jp/dp/B0CSJPDYDN",
+    "stock": "In stock",
+    "note": "日本 Amazon 自營未稅到手價（已除 10% 消費稅；運費無料）",
+    "match_by": "exact model 4K-PRO",
+    "others": []
+   },
+   "delta_hkd": 414,
+   "best_price": 2185,
+   "has_water": true,
    "has_official": true
   },
   {
