@@ -1,9 +1,9 @@
 {
  "schema": "hkcompare.v1",
- "generated_at": "2026-12-02T06:17:58Z",
- "generated_at_hkt": "2026-12-02 14:17 HKT",
- "price_updated_hkt": "2026-12-02 14:17 HKT",
- "amazon_data_updated_hkt": "2026-12-02 12:59:06 HKT",
+ "generated_at": "2026-12-02T08:25:51Z",
+ "generated_at_hkt": "2026-12-02 16:25 HKT",
+ "price_updated_hkt": "2026-12-02 16:25 HKT",
+ "amazon_data_updated_hkt": "2026-12-02 15:53:00 HKT",
  "hk_data_updated_hkt": "2026-12-02 10:01–10:23 HKT",
  "hk_source": "/workspace/hk_price_cache/run_20261202/hkcompare_rows.json",
  "notes": {
@@ -42,7 +42,7 @@
   },
   "mobo": {
    "label": "底板",
-   "count": 368,
+   "count": 369,
    "enabled": true,
    "note": ""
   },
@@ -72,9 +72,9 @@
   }
  },
  "stats": {
-  "items": 3107,
+  "items": 3108,
   "both_sides": 127,
-  "water_only": 94,
+  "water_only": 95,
   "official_only": 2886,
   "matched_water": 90,
   "official_groups": 2983,
@@ -478,10 +478,10 @@
    },
    "amazon_exports": {
     "ivan_gpu_rows": 56,
-    "nic_jp_rows": 74,
+    "nic_jp_rows": 77,
     "nic_jp_retained": 10,
-    "nic_jp_dropped_stale": 61,
-    "nic_jp_retain_now_hkt": "2026-12-02 12:59:06 HKT",
+    "nic_jp_dropped_stale": 58,
+    "nic_jp_retain_now_hkt": "2026-12-02 15:53:00 HKT",
     "nic_jp_cache_size": 146,
     "jd_ddr_rows": 26,
     "jd_cpu_rows": 42,
@@ -490,17 +490,19 @@
      "jd_oos": 5
     },
     "nic_jp_unmatched_not_invented": [
-     "B082DGZJ9C",
-     "B08SQHRJY1",
      "B08SQPH9JC",
+     "B096Y1H9VR",
+     "B09C5X1T7V",
      "B09NCPTVX5",
+     "B09QPFWQW7",
      "B09R7S7PXC",
      "B09WN2H42Y",
      "B09Y99CRP9",
+     "B0B62YRGSJ",
      "B0BTNWJQMS",
      "B0BV2D5H5X",
      "B0BXHC74WD",
-     "B0C3RYHZJQ",
+     "B0CBRJ63RT",
      "B0CDY46PFK",
      "B0CJ8ZCL2R",
      "B0CJ91NKMK",
@@ -511,11 +513,12 @@
      "B0DK4W2HM5",
      "B0DQLJWRDX",
      "B0F4HH1J7D",
+     "B0FBMKYYTJ",
      "B0FMR9X3KJ",
      "B0FVN6VCC6",
      "B0GMGR31B5",
-     "B0H97F3XQ6",
-     "B0HC453DG1"
+     "B0GNCWJ2LW",
+     "B0H97F3XQ6"
     ]
    }
   }
@@ -83618,6 +83621,45 @@
    "has_official": false
   },
   {
+   "id": "mobo|mobo:gigabyte:Z890:?:z890-eagle-wifi7-plus:ddr5:wifi:|water",
+   "category": "mobo",
+   "cooler_kind": null,
+   "brand": "Gigabyte",
+   "model_key": "mobo:gigabyte:Z890:?:z890-eagle-wifi7-plus:ddr5:wifi:",
+   "part_number": null,
+   "upc": null,
+   "title": "GIGABYTE Z890 EAGLE WIFI7 PLUS ATX Motherboard MB7014",
+   "spec": "Z890",
+   "filter_tags": null,
+   "form_factor": "ATX",
+   "has_wifi": true,
+   "ssd_capacity": null,
+   "ssd_interface": null,
+   "ram_capacity": null,
+   "image_url": "https://raw.githubusercontent.com/kwutwu/hkcompare-data/main/img/B0GV3H3SKM.jpg",
+   "image": "img/B0GV3H3SKM.jpg",
+   "image_fallback_url": "https://m.media-amazon.com/images/I/81UShmvUXpL._AC_SL1500_.jpg",
+   "water": {
+    "price_hkd": 1482,
+    "source": "amazon",
+    "marketplace": "日本 Amazon",
+    "marketplace_code": "JP",
+    "domain": "amazon.co.jp",
+    "asin": "B0GV3H3SKM",
+    "sku": null,
+    "url": "https://www.amazon.co.jp/dp/B0GV3H3SKM",
+    "stock": "In stock",
+    "note": "已含運費 + 2%",
+    "match_by": null,
+    "others": []
+   },
+   "official": null,
+   "delta_hkd": null,
+   "best_price": 1482,
+   "has_water": true,
+   "has_official": false
+  },
+  {
    "id": "mobo|mobo:gigabyte:Z890:mATX:z890m-aorus-elite-wifi7:ddr5:wifi:|water",
    "category": "mobo",
    "cooler_kind": null,
@@ -117592,7 +117634,7 @@
    "image": "img/B0BHVFBFMH.jpg",
    "image_fallback_url": "https://m.media-amazon.com/images/I/71O+5BneBVL._AC_SL1500_.jpg",
    "water": {
-    "price_hkd": 8181,
+    "price_hkd": 8185,
     "source": "amazon",
     "marketplace": "日本 Amazon",
     "marketplace_code": "JP",
@@ -117607,7 +117649,7 @@
    },
    "official": null,
    "delta_hkd": null,
-   "best_price": 8181,
+   "best_price": 8185,
    "has_water": true,
    "has_official": false
   },
