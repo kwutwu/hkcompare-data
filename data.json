@@ -1,9 +1,9 @@
 {
  "schema": "hkcompare.v1",
- "generated_at": "2026-12-04T05:30:00Z",
- "generated_at_hkt": "2026-12-04 13:30 HKT",
- "price_updated_hkt": "2026-12-04 13:30 HKT",
- "amazon_data_updated_hkt": "2026-12-02 15:53:00 HKT",
+ "generated_at": "2026-12-04T05:45:54Z",
+ "generated_at_hkt": "2026-12-04 13:45 HKT",
+ "price_updated_hkt": "2026-12-04 13:45 HKT",
+ "amazon_data_updated_hkt": "2026-12-04 13:13:42 HKT",
  "hk_data_updated_hkt": "2026-12-02 10:01–10:23 HKT",
  "hk_source": "/workspace/hk_price_cache/run_20261202/hkcompare_rows.json",
  "notes": {
@@ -26,7 +26,7 @@
   },
   "ram": {
    "label": "記憶體",
-   "count": 386,
+   "count": 384,
    "enabled": true
   },
   "ssd": {
@@ -42,7 +42,7 @@
   },
   "mobo": {
    "label": "底板",
-   "count": 369,
+   "count": 364,
    "enabled": true,
    "note": ""
   },
@@ -72,10 +72,10 @@
   }
  },
  "stats": {
-  "items": 3108,
-  "both_sides": 127,
-  "water_only": 95,
-  "official_only": 2886,
+  "items": 3101,
+  "both_sides": 126,
+  "water_only": 88,
+  "official_only": 2887,
   "matched_water": 90,
   "official_groups": 2983,
   "gpu_chip_conflicts": {
@@ -478,10 +478,10 @@
    },
    "amazon_exports": {
     "ivan_gpu_rows": 56,
-    "nic_jp_rows": 77,
-    "nic_jp_retained": 10,
-    "nic_jp_dropped_stale": 58,
-    "nic_jp_retain_now_hkt": "2026-12-02 15:53:00 HKT",
+    "nic_jp_rows": 79,
+    "nic_jp_retained": 0,
+    "nic_jp_dropped_stale": 67,
+    "nic_jp_retain_now_hkt": "2026-12-04 13:13:42 HKT",
     "nic_jp_cache_size": 146,
     "jd_ddr_rows": 26,
     "jd_cpu_rows": 42,
@@ -490,21 +490,25 @@
      "jd_oos": 5
     },
     "nic_jp_unmatched_not_invented": [
-     "B08SQPH9JC",
-     "B096Y1H9VR",
-     "B09C5X1T7V",
-     "B09NCPTVX5",
-     "B09QPFWQW7",
+     "B07RW6Z692",
+     "B096Y414R3",
      "B09R7S7PXC",
      "B09WN2H42Y",
      "B09Y99CRP9",
-     "B0B62YRGSJ",
+     "B0BHVCVNKD",
+     "B0BHVFDP42",
+     "B0BPL82FD9",
+     "B0BPLCCR1J",
+     "B0BTNW9XFZ",
      "B0BTNWJQMS",
      "B0BV2D5H5X",
-     "B0BXHC74WD",
+     "B0C4Y2774G",
      "B0CBRJ63RT",
+     "B0CCXNVWC9",
+     "B0CD7WZRHF",
      "B0CDY46PFK",
      "B0CJ8ZCL2R",
+     "B0CJ8ZZWZK",
      "B0CJ91NKMK",
      "B0CMPZMGVT",
      "B0CQQTR1ZV",
@@ -512,12 +516,15 @@
      "B0D1DWYJKG",
      "B0DK4W2HM5",
      "B0DQLJWRDX",
+     "B0DQNTTYDP",
      "B0F4HH1J7D",
+     "B0F6C2Q7FR",
+     "B0F943R3N6",
      "B0FBMKYYTJ",
      "B0FMR9X3KJ",
+     "B0FRFKRCKT",
      "B0FVN6VCC6",
      "B0GMGR31B5",
-     "B0GNCWJ2LW",
      "B0H97F3XQ6"
     ]
    }
@@ -70059,20 +70066,7 @@
    "image_url": "https://cdn.shopify.com/s/files/1/0651/6670/4885/files/Asus_PRIME_B760M-A_D4.png?v=1736936880",
    "image": "https://cdn.shopify.com/s/files/1/0651/6670/4885/files/Asus_PRIME_B760M-A_D4.png?v=1736936880",
    "image_fallback_url": "https://cdn.shopify.com/s/files/1/0651/6670/4885/files/Asus_PRIME_B760M-A_D4.png?v=1736936880",
-   "water": {
-    "price_hkd": 698,
-    "source": "amazon",
-    "marketplace": "日本 Amazon",
-    "marketplace_code": "JP",
-    "domain": "amazon.co.jp",
-    "asin": "B0BQH8KCPQ",
-    "sku": null,
-    "url": "https://www.amazon.co.jp/dp/B0BQH8KCPQ",
-    "stock": "In stock",
-    "note": "已含運費 + 2%",
-    "match_by": "model key mobo:asus:B760:mATX:prime-b760m-a:ddr4:nowifi:",
-    "others": []
-   },
+   "water": null,
    "official": {
     "price_hkd": 750,
     "store": "Jumbo 珍寶電腦",
@@ -70097,9 +70091,9 @@
      }
     ]
    },
-   "delta_hkd": 52,
-   "best_price": 698,
-   "has_water": true,
+   "delta_hkd": null,
+   "best_price": 750,
+   "has_water": false,
    "has_official": true
   },
   {
@@ -71142,7 +71136,7 @@
    "image": "img/hk-019d66f87272b9d6.png",
    "image_fallback_url": "https://pegasus.hk/cdn-cgi/imagedelivery/gTpMHUmncPYPe7GoYL67Ag/f9eece67-99d1-4696-01bd-edddeacb8a00/public",
    "water": {
-    "price_hkd": 806,
+    "price_hkd": 801,
     "source": "amazon",
     "marketplace": "日本 Amazon",
     "marketplace_code": "JP",
@@ -71164,8 +71158,8 @@
     "build_only": false,
     "others": []
    },
-   "delta_hkd": 124,
-   "best_price": 806,
+   "delta_hkd": 129,
+   "best_price": 801,
    "has_water": true,
    "has_official": true
   },
@@ -71578,7 +71572,7 @@
    "image": "img/hk-e3ae09aaf7396c66.png",
    "image_fallback_url": "https://cdn.shopify.com/s/files/1/0651/6670/4885/files/AsusTUFGAMINGB650EM-EWIFIP4.webp?v=1762241126",
    "water": {
-    "price_hkd": 847,
+    "price_hkd": 987,
     "source": "amazon",
     "marketplace": "日本 Amazon",
     "marketplace_code": "JP",
@@ -71600,8 +71594,8 @@
     "build_only": false,
     "others": []
    },
-   "delta_hkd": 198,
-   "best_price": 847,
+   "delta_hkd": 58,
+   "best_price": 987,
    "has_water": true,
    "has_official": true
   },
@@ -72782,7 +72776,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0651/6670/4885/files/ASUS_B860M-A_WIFI-CSM.png?v=1737031966",
    "image_fallback_url": "https://cdn.shopify.com/s/files/1/0651/6670/4885/files/ASUS_B860M-A_WIFI-CSM.png?v=1737031966",
    "water": {
-    "price_hkd": 753,
+    "price_hkd": 749,
     "source": "amazon",
     "marketplace": "日本 Amazon",
     "marketplace_code": "JP",
@@ -72819,8 +72813,8 @@
      }
     ]
    },
-   "delta_hkd": 537,
-   "best_price": 753,
+   "delta_hkd": 541,
+   "best_price": 749,
    "has_water": true,
    "has_official": true
   },
@@ -73308,7 +73302,7 @@
    "image": "img/hk-60260e07ab1ab079.png",
    "image_fallback_url": "https://pegasus.hk/cdn-cgi/imagedelivery/gTpMHUmncPYPe7GoYL67Ag/75cc4327-70b3-4253-e294-5550e68aa200/public",
    "water": {
-    "price_hkd": 998,
+    "price_hkd": 992,
     "source": "amazon",
     "marketplace": "日本 Amazon",
     "marketplace_code": "JP",
@@ -73330,8 +73324,8 @@
     "build_only": false,
     "others": []
    },
-   "delta_hkd": 461,
-   "best_price": 998,
+   "delta_hkd": 467,
+   "best_price": 992,
    "has_water": true,
    "has_official": true
   },
@@ -75303,7 +75297,7 @@
    "image": "img/hk-75468d808feac8af.webp",
    "image_fallback_url": "https://centralfield.com/Pimg/8805.webp",
    "water": {
-    "price_hkd": 1297,
+    "price_hkd": 1290,
     "source": "amazon",
     "marketplace": "日本 Amazon",
     "marketplace_code": "JP",
@@ -75325,8 +75319,8 @@
     "build_only": false,
     "others": []
    },
-   "delta_hkd": 483,
-   "best_price": 1297,
+   "delta_hkd": 490,
+   "best_price": 1290,
    "has_water": true,
    "has_official": true
   },
@@ -76645,7 +76639,7 @@
    "image": "img/hk-af3ab3e20cce04c9.png",
    "image_fallback_url": "https://cdn.shopify.com/s/files/1/0651/6670/4885/files/ASUS_ROG_STRIX_B860-G_GAMING.png?v=1737032595",
    "water": {
-    "price_hkd": 1462,
+    "price_hkd": 1454,
     "source": "amazon",
     "marketplace": "日本 Amazon",
     "marketplace_code": "JP",
@@ -76675,8 +76669,8 @@
      }
     ]
    },
-   "delta_hkd": 538,
-   "best_price": 1462,
+   "delta_hkd": 546,
+   "best_price": 1454,
    "has_water": true,
    "has_official": true
   },
@@ -79598,7 +79592,7 @@
    "image": "img/hk-768cffe305fbdfe1.png",
    "image_fallback_url": "https://pegasus.hk/cdn-cgi/imagedelivery/gTpMHUmncPYPe7GoYL67Ag/67132403-139f-4ae3-63bb-bd1e80469900/public",
    "water": {
-    "price_hkd": 2087,
+    "price_hkd": 2075,
     "source": "amazon",
     "marketplace": "日本 Amazon",
     "marketplace_code": "JP",
@@ -79620,8 +79614,8 @@
     "build_only": false,
     "others": []
    },
-   "delta_hkd": 712,
-   "best_price": 2087,
+   "delta_hkd": 724,
+   "best_price": 2075,
    "has_water": true,
    "has_official": true
   },
@@ -82604,7 +82598,7 @@
    "image": "img/B0C36P2XVT.jpg",
    "image_fallback_url": "https://m.media-amazon.com/images/I/81OuXJqX4lL._AC_SL1500_.jpg",
    "water": {
-    "price_hkd": 524,
+    "price_hkd": 532,
     "source": "amazon",
     "marketplace": "日本 Amazon",
     "marketplace_code": "JP",
@@ -82619,7 +82613,7 @@
    },
    "official": null,
    "delta_hkd": null,
-   "best_price": 524,
+   "best_price": 532,
    "has_water": true,
    "has_official": false
   },
@@ -82643,7 +82637,7 @@
    "image": "img/B0GNCQY6VY.jpg",
    "image_fallback_url": "https://m.media-amazon.com/images/I/81B7-AbJ-zL._AC_SL1500_.jpg",
    "water": {
-    "price_hkd": 617,
+    "price_hkd": 613,
     "source": "amazon",
     "marketplace": "日本 Amazon",
     "marketplace_code": "JP",
@@ -82658,7 +82652,7 @@
    },
    "official": null,
    "delta_hkd": null,
-   "best_price": 617,
+   "best_price": 613,
    "has_water": true,
    "has_official": false
   },
@@ -82682,7 +82676,7 @@
    "image": "img/B0FHPMVJRN.jpg",
    "image_fallback_url": "https://m.media-amazon.com/images/I/81QKpJ8wFNL._AC_SL1500_.jpg",
    "water": {
-    "price_hkd": 638,
+    "price_hkd": 634,
     "source": "amazon",
     "marketplace": "日本 Amazon",
     "marketplace_code": "JP",
@@ -82697,7 +82691,7 @@
    },
    "official": null,
    "delta_hkd": null,
-   "best_price": 638,
+   "best_price": 634,
    "has_water": true,
    "has_official": false
   },
@@ -82721,7 +82715,7 @@
    "image": "img/B0F5GD2VRW.jpg",
    "image_fallback_url": "https://m.media-amazon.com/images/I/71zj34XafKL._AC_SL1500_.jpg",
    "water": {
-    "price_hkd": 643,
+    "price_hkd": 639,
     "source": "amazon",
     "marketplace": "日本 Amazon",
     "marketplace_code": "JP",
@@ -82736,7 +82730,7 @@
    },
    "official": null,
    "delta_hkd": null,
-   "best_price": 643,
+   "best_price": 639,
    "has_water": true,
    "has_official": false
   },
@@ -82760,7 +82754,7 @@
    "image": "img/B0BDYQSZBV.jpg",
    "image_fallback_url": "https://m.media-amazon.com/images/I/81l8wxec7GL._AC_SL1500_.jpg",
    "water": {
-    "price_hkd": 674,
+    "price_hkd": 670,
     "source": "amazon",
     "marketplace": "日本 Amazon",
     "marketplace_code": "JP",
@@ -82775,7 +82769,7 @@
    },
    "official": null,
    "delta_hkd": null,
-   "best_price": 674,
+   "best_price": 670,
    "has_water": true,
    "has_official": false
   },
@@ -82799,7 +82793,7 @@
    "image": "img/B0F4VWZWXN.jpg",
    "image_fallback_url": "https://m.media-amazon.com/images/I/71ZMmo1ULdL._AC_SL1231_.jpg",
    "water": {
-    "price_hkd": 686,
+    "price_hkd": 682,
     "source": "amazon",
     "marketplace": "日本 Amazon",
     "marketplace_code": "JP",
@@ -82814,7 +82808,7 @@
    },
    "official": null,
    "delta_hkd": null,
-   "best_price": 686,
+   "best_price": 682,
    "has_water": true,
    "has_official": false
   },
@@ -82838,7 +82832,7 @@
    "image": "img/B0DPMQJ2W7.jpg",
    "image_fallback_url": "https://m.media-amazon.com/images/I/71V6-KwQmnL._AC_SL1500_.jpg",
    "water": {
-    "price_hkd": 696,
+    "price_hkd": 692,
     "source": "amazon",
     "marketplace": "日本 Amazon",
     "marketplace_code": "JP",
@@ -82853,7 +82847,7 @@
    },
    "official": null,
    "delta_hkd": null,
-   "best_price": 696,
+   "best_price": 692,
    "has_water": true,
    "has_official": false
   },
@@ -82881,7 +82875,7 @@
    "image": "img/B0BQH92RQS.jpg",
    "image_fallback_url": "https://m.media-amazon.com/images/I/61fOx1+PsML._AC_SL1000_.jpg",
    "water": {
-    "price_hkd": 765,
+    "price_hkd": 760,
     "source": "amazon",
     "marketplace": "日本 Amazon",
     "marketplace_code": "JP",
@@ -82910,7 +82904,7 @@
    },
    "official": null,
    "delta_hkd": null,
-   "best_price": 765,
+   "best_price": 760,
    "has_water": true,
    "has_official": false
   },
@@ -82934,7 +82928,7 @@
    "image": "img/B0DRTV8HQY.jpg",
    "image_fallback_url": "https://m.media-amazon.com/images/I/81Mb24pN3rL._AC_SL1500_.jpg",
    "water": {
-    "price_hkd": 802,
+    "price_hkd": 797,
     "source": "amazon",
     "marketplace": "日本 Amazon",
     "marketplace_code": "JP",
@@ -82949,50 +82943,7 @@
    },
    "official": null,
    "delta_hkd": null,
-   "best_price": 802,
-   "has_water": true,
-   "has_official": false
-  },
-  {
-   "id": "mobo|mobo:gigabyte:B760:?:b760-gaming-x:ddr4:nowifi:|water",
-   "category": "mobo",
-   "cooler_kind": null,
-   "brand": "Gigabyte",
-   "model_key": "mobo:gigabyte:B760:?:b760-gaming-x:ddr4:nowifi:",
-   "part_number": null,
-   "upc": null,
-   "title": "GIGABYTE B760 GAMING X DDR4 GEN5 ATX Motherboard MB6761",
-   "spec": "B760（DDR4）",
-   "filter_tags": [
-    "B760",
-    "DDR4",
-    "B760-DDR4"
-   ],
-   "form_factor": "ATX",
-   "has_wifi": false,
-   "ssd_capacity": null,
-   "ssd_interface": null,
-   "ram_capacity": null,
-   "image_url": "https://raw.githubusercontent.com/kwutwu/hkcompare-data/main/img/B0FBLS93BQ.jpg",
-   "image": "img/B0FBLS93BQ.jpg",
-   "image_fallback_url": "https://m.media-amazon.com/images/I/815WcQykt3L._AC_SL1500_.jpg",
-   "water": {
-    "price_hkd": 833,
-    "source": "amazon",
-    "marketplace": "日本 Amazon",
-    "marketplace_code": "JP",
-    "domain": "amazon.co.jp",
-    "asin": "B0FBLS93BQ",
-    "sku": null,
-    "url": "https://www.amazon.co.jp/dp/B0FBLS93BQ",
-    "stock": "In stock",
-    "note": "已含運費 + 2%",
-    "match_by": null,
-    "others": []
-   },
-   "official": null,
-   "delta_hkd": null,
-   "best_price": 833,
+   "best_price": 797,
    "has_water": true,
    "has_official": false
   },
@@ -83020,7 +82971,7 @@
    "image": "img/B0DM8K3ZCH.jpg",
    "image_fallback_url": "https://m.media-amazon.com/images/I/81giRz6Es4L._AC_SL1500_.jpg",
    "water": {
-    "price_hkd": 878,
+    "price_hkd": 873,
     "source": "amazon",
     "marketplace": "日本 Amazon",
     "marketplace_code": "JP",
@@ -83035,46 +82986,7 @@
    },
    "official": null,
    "delta_hkd": null,
-   "best_price": 878,
-   "has_water": true,
-   "has_official": false
-  },
-  {
-   "id": "mobo|mobo:asus:B650:ATX:tuf-gaming-b650e-plus-wifi:ddr5:wifi:|water",
-   "category": "mobo",
-   "cooler_kind": null,
-   "brand": "ASUS",
-   "model_key": "mobo:asus:B650:ATX:tuf-gaming-b650e-plus-wifi:ddr5:wifi:",
-   "part_number": null,
-   "upc": null,
-   "title": "ASUS AMD Ryzen 9000 & 8000 & 7000 シリーズ AM5 対応 ATX マザーボード TUF GAMING B650E-PLUS WIFI 国内正…",
-   "spec": "B650",
-   "filter_tags": null,
-   "form_factor": "ATX",
-   "has_wifi": true,
-   "ssd_capacity": null,
-   "ssd_interface": null,
-   "ram_capacity": null,
-   "image_url": "https://raw.githubusercontent.com/kwutwu/hkcompare-data/main/img/B0FBLPNJ7X.jpg",
-   "image": "img/B0FBLPNJ7X.jpg",
-   "image_fallback_url": "https://m.media-amazon.com/images/I/71lr16UBsYL._AC_SL1500_.jpg",
-   "water": {
-    "price_hkd": 892,
-    "source": "amazon",
-    "marketplace": "日本 Amazon",
-    "marketplace_code": "JP",
-    "domain": "amazon.co.jp",
-    "asin": "B0FBLPNJ7X",
-    "sku": null,
-    "url": "https://www.amazon.co.jp/dp/B0FBLPNJ7X",
-    "stock": "In stock",
-    "note": "已含運費 + 2%",
-    "match_by": null,
-    "others": []
-   },
-   "official": null,
-   "delta_hkd": null,
-   "best_price": 892,
+   "best_price": 873,
    "has_water": true,
    "has_official": false
   },
@@ -83102,7 +83014,7 @@
    "image": "img/B0DM8L87PZ.jpg",
    "image_fallback_url": "https://m.media-amazon.com/images/I/81COemAP9JL._AC_SL1500_.jpg",
    "water": {
-    "price_hkd": 924,
+    "price_hkd": 918,
     "source": "amazon",
     "marketplace": "日本 Amazon",
     "marketplace_code": "JP",
@@ -83117,7 +83029,7 @@
    },
    "official": null,
    "delta_hkd": null,
-   "best_price": 924,
+   "best_price": 918,
    "has_water": true,
    "has_official": false
   },
@@ -83141,7 +83053,7 @@
    "image": "img/B0DJS3JG12.jpg",
    "image_fallback_url": "https://m.media-amazon.com/images/I/71SVCxoST3L._AC_SL1500_.jpg",
    "water": {
-    "price_hkd": 971,
+    "price_hkd": 966,
     "source": "amazon",
     "marketplace": "日本 Amazon",
     "marketplace_code": "JP",
@@ -83156,7 +83068,7 @@
    },
    "official": null,
    "delta_hkd": null,
-   "best_price": 971,
+   "best_price": 966,
    "has_water": true,
    "has_official": false
   },
@@ -83180,7 +83092,7 @@
    "image": "img/B0GP9K7QHG.jpg",
    "image_fallback_url": "https://m.media-amazon.com/images/I/81HXKD9d0IL._AC_SL1500_.jpg",
    "water": {
-    "price_hkd": 980,
+    "price_hkd": 975,
     "source": "amazon",
     "marketplace": "日本 Amazon",
     "marketplace_code": "JP",
@@ -83195,7 +83107,7 @@
    },
    "official": null,
    "delta_hkd": null,
-   "best_price": 980,
+   "best_price": 975,
    "has_water": true,
    "has_official": false
   },
@@ -83219,7 +83131,7 @@
    "image": "img/B0BX6MRR8N.jpg",
    "image_fallback_url": "https://m.media-amazon.com/images/I/71h8kMW8nfL._AC_SL1500_.jpg",
    "water": {
-    "price_hkd": 1006,
+    "price_hkd": 1000,
     "source": "amazon",
     "marketplace": "日本 Amazon",
     "marketplace_code": "JP",
@@ -83261,7 +83173,7 @@
    },
    "official": null,
    "delta_hkd": null,
-   "best_price": 1006,
+   "best_price": 1000,
    "has_water": true,
    "has_official": false
   },
@@ -83285,7 +83197,7 @@
    "image": "img/B0BSNBHCK1.jpg",
    "image_fallback_url": "https://m.media-amazon.com/images/I/71v+QWx2bbL._AC_SL1500_.jpg",
    "water": {
-    "price_hkd": 1006,
+    "price_hkd": 1000,
     "source": "amazon",
     "marketplace": "日本 Amazon",
     "marketplace_code": "JP",
@@ -83300,46 +83212,7 @@
    },
    "official": null,
    "delta_hkd": null,
-   "best_price": 1006,
-   "has_water": true,
-   "has_official": false
-  },
-  {
-   "id": "mobo|mobo:gigabyte:B850:mATX:b850m-eagle-wifi6e-ice:ddr5:wifi:|water",
-   "category": "mobo",
-   "cooler_kind": null,
-   "brand": "Gigabyte",
-   "model_key": "mobo:gigabyte:B850:mATX:b850m-eagle-wifi6e-ice:ddr5:wifi:",
-   "part_number": null,
-   "upc": null,
-   "title": "GIGABYTE B850M EAGLE WIFI6E ICE Micro-ATX Motherboard White MB6899",
-   "spec": "B850",
-   "filter_tags": null,
-   "form_factor": "M-ATX",
-   "has_wifi": true,
-   "ssd_capacity": null,
-   "ssd_interface": null,
-   "ram_capacity": null,
-   "image_url": "https://raw.githubusercontent.com/kwutwu/hkcompare-data/main/img/B0FBML1NY9.jpg",
-   "image": "img/B0FBML1NY9.jpg",
-   "image_fallback_url": "https://m.media-amazon.com/images/I/81EpnKynmiL._AC_SL1500_.jpg",
-   "water": {
-    "price_hkd": 1027,
-    "source": "amazon",
-    "marketplace": "日本 Amazon",
-    "marketplace_code": "JP",
-    "domain": "amazon.co.jp",
-    "asin": "B0FBML1NY9",
-    "sku": null,
-    "url": "https://www.amazon.co.jp/dp/B0FBML1NY9",
-    "stock": "In stock",
-    "note": "已含運費 + 2%",
-    "match_by": null,
-    "others": []
-   },
-   "official": null,
-   "delta_hkd": null,
-   "best_price": 1027,
+   "best_price": 1000,
    "has_water": true,
    "has_official": false
   },
@@ -83363,7 +83236,7 @@
    "image": "img/B0BSLLQ72R.jpg",
    "image_fallback_url": "https://m.media-amazon.com/images/I/71-j+y36q+L._AC_SL1500_.jpg",
    "water": {
-    "price_hkd": 1079,
+    "price_hkd": 1073,
     "source": "amazon",
     "marketplace": "日本 Amazon",
     "marketplace_code": "JP",
@@ -83378,50 +83251,7 @@
    },
    "official": null,
    "delta_hkd": null,
-   "best_price": 1079,
-   "has_water": true,
-   "has_official": false
-  },
-  {
-   "id": "mobo|mobo:asus:B760:mATX:tuf-gaming-b760m-plus:ddr4:nowifi:|water",
-   "category": "mobo",
-   "cooler_kind": null,
-   "brand": "ASUS",
-   "model_key": "mobo:asus:B760:mATX:tuf-gaming-b760m-plus:ddr4:nowifi:",
-   "part_number": null,
-   "upc": null,
-   "title": "ASUS TUF GAMING B760M-PLUS D4 intel 第14・13・12世代 CPU対応 LGA1700 B760 搭載 DDR4 mATX マザーボード/…",
-   "spec": "B760（DDR4）",
-   "filter_tags": [
-    "B760",
-    "DDR4",
-    "B760-DDR4"
-   ],
-   "form_factor": "M-ATX",
-   "has_wifi": false,
-   "ssd_capacity": null,
-   "ssd_interface": null,
-   "ram_capacity": null,
-   "image_url": "https://raw.githubusercontent.com/kwutwu/hkcompare-data/main/img/B0BQH89GXJ.jpg",
-   "image": "img/B0BQH89GXJ.jpg",
-   "image_fallback_url": "https://m.media-amazon.com/images/I/51ZiksUpI5L._AC_SL1000_.jpg",
-   "water": {
-    "price_hkd": 1080,
-    "source": "amazon",
-    "marketplace": "日本 Amazon",
-    "marketplace_code": "JP",
-    "domain": "amazon.co.jp",
-    "asin": "B0BQH89GXJ",
-    "sku": null,
-    "url": "https://www.amazon.co.jp/dp/B0BQH89GXJ",
-    "stock": "In stock",
-    "note": "已含運費 + 2%",
-    "match_by": null,
-    "others": []
-   },
-   "official": null,
-   "delta_hkd": null,
-   "best_price": 1080,
+   "best_price": 1073,
    "has_water": true,
    "has_official": false
   },
@@ -83445,7 +83275,7 @@
    "image": "img/B0GWMBRZDM.jpg",
    "image_fallback_url": "https://m.media-amazon.com/images/I/810z-+UNkoL._AC_SL1500_.jpg",
    "water": {
-    "price_hkd": 1261,
+    "price_hkd": 1253,
     "source": "amazon",
     "marketplace": "日本 Amazon",
     "marketplace_code": "JP",
@@ -83460,7 +83290,7 @@
    },
    "official": null,
    "delta_hkd": null,
-   "best_price": 1261,
+   "best_price": 1253,
    "has_water": true,
    "has_official": false
   },
@@ -83484,7 +83314,7 @@
    "image": "img/B0DQK8WWYR.jpg",
    "image_fallback_url": "https://m.media-amazon.com/images/I/817j5TKTJfL._AC_SL1500_.jpg",
    "water": {
-    "price_hkd": 1329,
+    "price_hkd": 1317,
     "source": "amazon",
     "marketplace": "日本 Amazon",
     "marketplace_code": "JP",
@@ -83499,7 +83329,7 @@
    },
    "official": null,
    "delta_hkd": null,
-   "best_price": 1329,
+   "best_price": 1317,
    "has_water": true,
    "has_official": false
   },
@@ -83523,7 +83353,7 @@
    "image": "img/B0BM93FF3G.jpg",
    "image_fallback_url": "https://m.media-amazon.com/images/I/61KeMYNZguL._AC_SL1000_.jpg",
    "water": {
-    "price_hkd": 1341,
+    "price_hkd": 1333,
     "source": "amazon",
     "marketplace": "日本 Amazon",
     "marketplace_code": "JP",
@@ -83538,7 +83368,7 @@
    },
    "official": null,
    "delta_hkd": null,
-   "best_price": 1341,
+   "best_price": 1333,
    "has_water": true,
    "has_official": false
   },
@@ -83562,7 +83392,7 @@
    "image": "img/B0BJZNJYGW.jpg",
    "image_fallback_url": "https://m.media-amazon.com/images/I/51zHuqVQBnL._AC_SL1000_.jpg",
    "water": {
-    "price_hkd": 1396,
+    "price_hkd": 1097,
     "source": "amazon",
     "marketplace": "日本 Amazon",
     "marketplace_code": "JP",
@@ -83577,7 +83407,7 @@
    },
    "official": null,
    "delta_hkd": null,
-   "best_price": 1396,
+   "best_price": 1097,
    "has_water": true,
    "has_official": false
   },
@@ -83601,7 +83431,7 @@
    "image": "img/B0FXZP2GNW.jpg",
    "image_fallback_url": "https://m.media-amazon.com/images/I/714NhAkOhHL._AC_SL1500_.jpg",
    "water": {
-    "price_hkd": 1550,
+    "price_hkd": 1541,
     "source": "amazon",
     "marketplace": "日本 Amazon",
     "marketplace_code": "JP",
@@ -83616,7 +83446,7 @@
    },
    "official": null,
    "delta_hkd": null,
-   "best_price": 1550,
+   "best_price": 1541,
    "has_water": true,
    "has_official": false
   },
@@ -83640,7 +83470,7 @@
    "image": "img/B0GV3H3SKM.jpg",
    "image_fallback_url": "https://m.media-amazon.com/images/I/81UShmvUXpL._AC_SL1500_.jpg",
    "water": {
-    "price_hkd": 1482,
+    "price_hkd": 1474,
     "source": "amazon",
     "marketplace": "日本 Amazon",
     "marketplace_code": "JP",
@@ -83655,7 +83485,7 @@
    },
    "official": null,
    "delta_hkd": null,
-   "best_price": 1482,
+   "best_price": 1474,
    "has_water": true,
    "has_official": false
   },
@@ -83679,7 +83509,7 @@
    "image": "img/B083WG3727.jpg",
    "image_fallback_url": "https://m.media-amazon.com/images/I/71INVqdKHJL._AC_SL1500_.jpg",
    "water": {
-    "price_hkd": 1658,
+    "price_hkd": 1648,
     "source": "amazon",
     "marketplace": "日本 Amazon",
     "marketplace_code": "JP",
@@ -83694,7 +83524,7 @@
    },
    "official": null,
    "delta_hkd": null,
-   "best_price": 1658,
+   "best_price": 1648,
    "has_water": true,
    "has_official": false
   },
@@ -83784,7 +83614,7 @@
    "image": "img/B0BSLJY9R6.jpg",
    "image_fallback_url": "https://m.media-amazon.com/images/I/718k6uuFPwL._AC_SL1500_.jpg",
    "water": {
-    "price_hkd": 1844,
+    "price_hkd": 1834,
     "source": "amazon",
     "marketplace": "日本 Amazon",
     "marketplace_code": "JP",
@@ -83799,46 +83629,7 @@
    },
    "official": null,
    "delta_hkd": null,
-   "best_price": 1844,
-   "has_water": true,
-   "has_official": false
-  },
-  {
-   "id": "mobo|mobo:gigabyte:X870:?:x870-aorus-elite-x3d-ice:ddr5:nowifi:|water",
-   "category": "mobo",
-   "cooler_kind": null,
-   "brand": "Gigabyte",
-   "model_key": "mobo:gigabyte:X870:?:x870-aorus-elite-x3d-ice:ddr5:nowifi:",
-   "part_number": null,
-   "upc": null,
-   "title": "GIGABYTE X870 AORUS ELITE X3D ICE ATX Motherboard White MB6890",
-   "spec": "X870",
-   "filter_tags": null,
-   "form_factor": "E-ATX",
-   "has_wifi": false,
-   "ssd_capacity": null,
-   "ssd_interface": null,
-   "ram_capacity": null,
-   "image_url": "https://raw.githubusercontent.com/kwutwu/hkcompare-data/main/img/B0FRR84MKC.jpg",
-   "image": "img/B0FRR84MKC.jpg",
-   "image_fallback_url": "https://m.media-amazon.com/images/I/81cHQqSuJxL._AC_SL1500_.jpg",
-   "water": {
-    "price_hkd": 1891,
-    "source": "amazon",
-    "marketplace": "日本 Amazon",
-    "marketplace_code": "JP",
-    "domain": "amazon.co.jp",
-    "asin": "B0FRR84MKC",
-    "sku": null,
-    "url": "https://www.amazon.co.jp/dp/B0FRR84MKC",
-    "stock": "In stock",
-    "note": "已含運費 + 2%",
-    "match_by": null,
-    "others": []
-   },
-   "official": null,
-   "delta_hkd": null,
-   "best_price": 1891,
+   "best_price": 1834,
    "has_water": true,
    "has_official": false
   },
@@ -83941,7 +83732,7 @@
    "image": "img/B0GYS86T2W.jpg",
    "image_fallback_url": "https://m.media-amazon.com/images/I/81OrcoXotnL._AC_SL1500_.jpg",
    "water": {
-    "price_hkd": 2015,
+    "price_hkd": 2003,
     "source": "amazon",
     "marketplace": "日本 Amazon",
     "marketplace_code": "JP",
@@ -83956,7 +83747,7 @@
    },
    "official": null,
    "delta_hkd": null,
-   "best_price": 2015,
+   "best_price": 2003,
    "has_water": true,
    "has_official": false
   },
@@ -83980,7 +83771,7 @@
    "image": "img/B0GTTDC1QK.jpg",
    "image_fallback_url": "https://m.media-amazon.com/images/I/81gllPyiA7L._AC_SL1500_.jpg",
    "water": {
-    "price_hkd": 2087,
+    "price_hkd": 2075,
     "source": "amazon",
     "marketplace": "日本 Amazon",
     "marketplace_code": "JP",
@@ -83995,7 +83786,7 @@
    },
    "official": null,
    "delta_hkd": null,
-   "best_price": 2087,
+   "best_price": 2075,
    "has_water": true,
    "has_official": false
   },
@@ -84019,7 +83810,7 @@
    "image": "img/B0FRFKRSTV.jpg",
    "image_fallback_url": "https://m.media-amazon.com/images/I/81Tp6pgnlFL._AC_SL1500_.jpg",
    "water": {
-    "price_hkd": 2133,
+    "price_hkd": 2121,
     "source": "amazon",
     "marketplace": "日本 Amazon",
     "marketplace_code": "JP",
@@ -84034,7 +83825,7 @@
    },
    "official": null,
    "delta_hkd": null,
-   "best_price": 2133,
+   "best_price": 2121,
    "has_water": true,
    "has_official": false
   },
@@ -84058,7 +83849,7 @@
    "image": "img/B0HH88PR3W.jpg",
    "image_fallback_url": "https://m.media-amazon.com/images/I/71G2I8szQDL._AC_SL1500_.jpg",
    "water": {
-    "price_hkd": 2162,
+    "price_hkd": 2149,
     "source": "amazon",
     "marketplace": "日本 Amazon",
     "marketplace_code": "JP",
@@ -84073,7 +83864,7 @@
    },
    "official": null,
    "delta_hkd": null,
-   "best_price": 2162,
+   "best_price": 2149,
    "has_water": true,
    "has_official": false
   },
@@ -84097,7 +83888,7 @@
    "image": "img/B0BSLKWC3R.jpg",
    "image_fallback_url": "https://m.media-amazon.com/images/I/81eIq2QHPgL._AC_SL1500_.jpg",
    "water": {
-    "price_hkd": 2243,
+    "price_hkd": 2231,
     "source": "amazon",
     "marketplace": "日本 Amazon",
     "marketplace_code": "JP",
@@ -84112,7 +83903,7 @@
    },
    "official": null,
    "delta_hkd": null,
-   "best_price": 2243,
+   "best_price": 2231,
    "has_water": true,
    "has_official": false
   },
@@ -104104,7 +103895,7 @@
     "source": "amazon",
     "store_short": null,
     "marketplace": "日本 Amazon",
-    "price_hkd": 1650,
+    "price_hkd": 1640,
     "url": "https://www.amazon.co.jp/dp/B09QPWRWLY",
     "build_only": false,
     "domain": "amazon.co.jp",
@@ -104142,8 +103933,8 @@
      }
     ]
    },
-   "delta_hkd": 449,
-   "best_price": 1650,
+   "delta_hkd": 459,
+   "best_price": 1640,
    "has_water": true,
    "has_official": true
   },
@@ -105119,7 +104910,7 @@
    "image": "img/hk-8bc4415be78d2e9c.webp",
    "image_fallback_url": "https://centralfield.com/Pimg/9848.webp",
    "water": {
-    "price_hkd": 1766,
+    "price_hkd": 1756,
     "source": "amazon",
     "marketplace": "日本 Amazon",
     "marketplace_code": "JP",
@@ -105156,8 +104947,8 @@
      }
     ]
    },
-   "delta_hkd": 814,
-   "best_price": 1766,
+   "delta_hkd": 824,
+   "best_price": 1756,
    "has_water": true,
    "has_official": true
   },
@@ -105913,7 +105704,7 @@
    "image": "img/hk-1caafdec78ddac65.webp",
    "image_fallback_url": "https://centralfield.com/Pimg/5401.webp",
    "water": {
-    "price_hkd": 3550,
+    "price_hkd": 3752,
     "source": "amazon",
     "marketplace": "日本 Amazon",
     "marketplace_code": "JP",
@@ -105943,8 +105734,8 @@
      }
     ]
    },
-   "delta_hkd": 200,
-   "best_price": 3550,
+   "delta_hkd": -2,
+   "best_price": 3750,
    "has_water": true,
    "has_official": true
   },
@@ -117216,50 +117007,6 @@
    "has_official": false
   },
   {
-   "id": "ram|ram:cfd:x:16gb×2.288pin.pc5:ddr5:dimm:32:4800:black:2x16:cl?|water",
-   "category": "ram",
-   "cooler_kind": null,
-   "brand": "CFD",
-   "model_key": "ram:cfd:x:16gb×2.288pin.pc5:ddr5:dimm:32:4800:black:2x16:cl?",
-   "part_number": null,
-   "upc": null,
-   "title": "CFD Sales CFD Standard Desktop Memory DDR5 4800 (PC5-38400) 16GB×2 288pin DIMM Compatibility Guaranteed W5U4800CS-16G",
-   "spec": "DDR5-4800 · DIMM",
-   "filter_tags": [
-    "DIMM",
-    "DDR5",
-    "16×2",
-    "4800"
-   ],
-   "form_factor": null,
-   "has_wifi": null,
-   "ssd_capacity": null,
-   "ssd_interface": null,
-   "ram_capacity": null,
-   "image_url": "https://raw.githubusercontent.com/kwutwu/hkcompare-data/main/img/B0BB24D97C.jpg",
-   "image": "img/B0BB24D97C.jpg",
-   "image_fallback_url": "https://m.media-amazon.com/images/I/81zvRJGtEDL._AC_SL1500_.jpg",
-   "water": {
-    "price_hkd": 2760,
-    "source": "amazon",
-    "marketplace": "日本 Amazon",
-    "marketplace_code": "JP",
-    "domain": "amazon.co.jp",
-    "asin": "B0BB24D97C",
-    "sku": null,
-    "url": "https://www.amazon.co.jp/dp/B0BB24D97C",
-    "stock": "In stock",
-    "note": "已含運費 + 2%",
-    "match_by": null,
-    "others": []
-   },
-   "official": null,
-   "delta_hkd": null,
-   "best_price": 2760,
-   "has_water": true,
-   "has_official": false
-  },
-  {
    "id": "ram|ram:colorful:x:c38:ddr5:dimm:32:6000:black:2x16:cl?|water",
    "category": "ram",
    "cooler_kind": null,
@@ -117372,7 +117119,7 @@
    "image": "img/B0BZHTVHN5.jpg",
    "image_fallback_url": "https://m.media-amazon.com/images/I/61EVf-QxpvL._AC_SL1500_.jpg",
    "water": {
-    "price_hkd": 3568,
+    "price_hkd": 3547,
     "source": "amazon",
     "marketplace": "日本 Amazon",
     "marketplace_code": "JP",
@@ -117387,7 +117134,7 @@
    },
    "official": null,
    "delta_hkd": null,
-   "best_price": 3568,
+   "best_price": 3547,
    "has_water": true,
    "has_official": false
   },
@@ -117459,7 +117206,7 @@
    "image": "img/B0BJ37G4PS.jpg",
    "image_fallback_url": "https://m.media-amazon.com/images/I/61D2DDpDITL._AC_SL1500_.jpg",
    "water": {
-    "price_hkd": 3885,
+    "price_hkd": 3863,
     "source": "amazon",
     "marketplace": "日本 Amazon",
     "marketplace_code": "JP",
@@ -117474,7 +117221,7 @@
    },
    "official": null,
    "delta_hkd": null,
-   "best_price": 3885,
+   "best_price": 3863,
    "has_water": true,
    "has_official": false
   },
@@ -117547,7 +117294,7 @@
    "image": "img/B0BD4SRW3H.jpg",
    "image_fallback_url": "https://m.media-amazon.com/images/I/61-Ag2lc5BL._AC_SL1500_.jpg",
    "water": {
-    "price_hkd": 8020,
+    "price_hkd": 7975,
     "source": "amazon",
     "marketplace": "日本 Amazon",
     "marketplace_code": "JP",
@@ -117562,50 +117309,7 @@
    },
    "official": null,
    "delta_hkd": null,
-   "best_price": 8020,
-   "has_water": true,
-   "has_official": false
-  },
-  {
-   "id": "ram|ram:corsair:vengeancergb:ddr5:dimm:64:5200:black:2x32:cl?|water",
-   "category": "ram",
-   "cooler_kind": null,
-   "brand": "Corsair",
-   "model_key": "ram:corsair:vengeancergb:ddr5:dimm:64:5200:black:2x32:cl?",
-   "part_number": null,
-   "upc": null,
-   "title": "CORSAIR VENGEANCE RGB DDR5, 64GB (32GB x 2), Up to 5,200 MHz, AMD/Intel RAM",
-   "spec": "DDR5 · DIMM",
-   "filter_tags": [
-    "DIMM",
-    "DDR5",
-    "32×2"
-   ],
-   "form_factor": null,
-   "has_wifi": null,
-   "ssd_capacity": null,
-   "ssd_interface": null,
-   "ram_capacity": null,
-   "image_url": "https://raw.githubusercontent.com/kwutwu/hkcompare-data/main/img/B0BHVFDK3L.jpg",
-   "image": "img/B0BHVFDK3L.jpg",
-   "image_fallback_url": "https://m.media-amazon.com/images/I/71O+5BneBVL._AC_SL1500_.jpg",
-   "water": {
-    "price_hkd": 8118,
-    "source": "amazon",
-    "marketplace": "日本 Amazon",
-    "marketplace_code": "JP",
-    "domain": "amazon.co.jp",
-    "asin": "B0BHVFDK3L",
-    "sku": null,
-    "url": "https://www.amazon.co.jp/dp/B0BHVFDK3L",
-    "stock": "In stock",
-    "note": "已含運費 + 2%",
-    "match_by": null,
-    "others": []
-   },
-   "official": null,
-   "delta_hkd": null,
-   "best_price": 8118,
+   "best_price": 7975,
    "has_water": true,
    "has_official": false
   },
@@ -117634,7 +117338,7 @@
    "image": "img/B0BHVFBFMH.jpg",
    "image_fallback_url": "https://m.media-amazon.com/images/I/71O+5BneBVL._AC_SL1500_.jpg",
    "water": {
-    "price_hkd": 8185,
+    "price_hkd": 8134,
     "source": "amazon",
     "marketplace": "日本 Amazon",
     "marketplace_code": "JP",
@@ -117649,7 +117353,7 @@
    },
    "official": null,
    "delta_hkd": null,
-   "best_price": 8185,
+   "best_price": 8134,
    "has_water": true,
    "has_official": false
   },
