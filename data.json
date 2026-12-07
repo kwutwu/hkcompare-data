@@ -1,11 +1,11 @@
 {
  "schema": "hkcompare.v1",
- "generated_at": "2026-12-07T05:23:00Z",
- "generated_at_hkt": "2026-12-07 13:23 HKT",
- "price_updated_hkt": "2026-12-07 13:23 HKT",
+ "generated_at": "2026-12-07T09:35:32Z",
+ "generated_at_hkt": "2026-12-07 17:35 HKT",
+ "price_updated_hkt": "2026-12-07 17:35 HKT",
  "amazon_data_updated_hkt": "2026-12-07 09:56:33 HKT",
- "hk_data_updated_hkt": "2026-12-06 09:53–10:19 HKT",
- "hk_source": "/workspace/hk_price_cache/run_20261206/hkcompare_rows.json",
+ "hk_data_updated_hkt": "2026-12-07 09:59–10:19 HKT",
+ "hk_source": "/workspace/hk_price_cache/run_20261207/hkcompare_rows.json",
  "notes": {
   "water": "水貨價錢為 Amazon 合計港幣（已含運費 + 2% 手續費），僅列可寄香港、價格已確認、Amazon 自營／官方賣場。部分 DDR 記憶體另列京東自營到手價（CNY→HKD 中價折算；可寄香港）。香港舖頭標明「平行進口」嘅現貨亦當水貨顯示（舖頭價）。",
   "official": "行貨只比較 Sherlock 監察嘅五間香港舖：飛馬 PEGASUS、Jumbo 珍寶電腦、中田電腦 Centralfield、SE Computer、未來科技 BUYMORE（只計現貨）。",
@@ -20,13 +20,13 @@
   },
   "cpu": {
    "label": "處理器",
-   "count": 79,
+   "count": 77,
    "enabled": true,
    "note": ""
   },
   "ram": {
    "label": "記憶體",
-   "count": 383,
+   "count": 378,
    "enabled": true
   },
   "ssd": {
@@ -36,31 +36,31 @@
   },
   "psu": {
    "label": "火牛",
-   "count": 494,
+   "count": 486,
    "enabled": true,
    "note": ""
   },
   "mobo": {
    "label": "底板",
-   "count": 358,
+   "count": 355,
    "enabled": true,
    "note": ""
   },
   "cooler": {
    "label": "水冷",
-   "count": 336,
+   "count": 334,
    "enabled": true,
    "note": ""
   },
   "air_cooler": {
    "label": "風冷",
-   "count": 362,
+   "count": 353,
    "enabled": true,
    "note": ""
   },
   "case": {
    "label": "機箱",
-   "count": 612,
+   "count": 604,
    "enabled": true,
    "note": ""
   },
@@ -72,25 +72,25 @@
   }
  },
  "stats": {
-  "items": 3110,
+  "items": 3073,
   "both_sides": 126,
   "water_only": 91,
-  "official_only": 2893,
+  "official_only": 2856,
   "matched_water": 92,
-  "official_groups": 2989,
+  "official_groups": 2952,
   "gpu_chip_conflicts": {
    "count": 0,
-   "path": "/workspace/official_ingest_20261206/scratch_out/gpu_chip_conflicts.json",
+   "path": "/workspace/official_ingest_20261207/scratch_out/gpu_chip_conflicts.json",
    "kinds": {}
   },
   "id_merge": {
    "enabled": true,
    "unions_upc": 6,
-   "unions_part_number": 253,
+   "unions_part_number": 256,
    "old_cards_bridged_by_upc": 5,
-   "old_cards_bridged_by_part_number": 77,
-   "skipped_conflicts": 37,
-   "name_key_splits": 49,
+   "old_cards_bridged_by_part_number": 76,
+   "skipped_conflicts": 36,
+   "name_key_splits": 48,
    "ram_soft_unions": 14,
    "ram_soft_ambiguous": 3,
    "same_store_offers_dropped": 116,
@@ -586,74 +586,6 @@
     "store": "飛馬 PEGASUS",
     "store_short": "飛馬",
     "url": "https://shop.pegasus.hk/products/216210/ID-COOLING-DK-17-PWM-風冷散熱器",
-    "stock": "現貨",
-    "build_only": false,
-    "others": []
-   },
-   "delta_hkd": null,
-   "best_price": 99,
-   "has_water": false,
-   "has_official": true
-  },
-  {
-   "id": "air_cooler|air_cooler:valkyrie:單塔:valkyrie.aq125.風冷散熱器:black",
-   "category": "air_cooler",
-   "cooler_kind": "air",
-   "brand": "Valkyrie",
-   "model_key": "air_cooler:valkyrie:單塔:valkyrie.aq125.風冷散熱器:black",
-   "part_number": null,
-   "upc": null,
-   "title": "Valkyrie AQ125 ARGB CPU 風冷散熱器 - Black 黑色",
-   "spec": "單塔",
-   "filter_tags": null,
-   "form_factor": null,
-   "has_wifi": null,
-   "ssd_capacity": null,
-   "ssd_interface": null,
-   "ram_capacity": null,
-   "image_url": "https://raw.githubusercontent.com/kwutwu/hkcompare-data/main/img/hk-7f321b1a1730d12e.png",
-   "image": "img/hk-7f321b1a1730d12e.png",
-   "image_fallback_url": "https://pegasus.hk/cdn-cgi/imagedelivery/gTpMHUmncPYPe7GoYL67Ag/075904f0-7e12-4f39-f231-450c8f7c9d00/public",
-   "water": null,
-   "official": {
-    "price_hkd": 99,
-    "store": "飛馬 PEGASUS",
-    "store_short": "飛馬",
-    "url": "https://shop.pegasus.hk/products/225124/Valkyrie-AQ125-ARGB-CPU-風冷散熱器---Black-黑色",
-    "stock": "現貨",
-    "build_only": false,
-    "others": []
-   },
-   "delta_hkd": null,
-   "best_price": 99,
-   "has_water": false,
-   "has_official": true
-  },
-  {
-   "id": "air_cooler|air_cooler:valkyrie:單塔:valkyrie.aq125.風冷散熱器:white",
-   "category": "air_cooler",
-   "cooler_kind": "air",
-   "brand": "Valkyrie",
-   "model_key": "air_cooler:valkyrie:單塔:valkyrie.aq125.風冷散熱器:white",
-   "part_number": null,
-   "upc": null,
-   "title": "Valkyrie AQ125 ARGB CPU 風冷散熱器 - White 白色",
-   "spec": "單塔",
-   "filter_tags": null,
-   "form_factor": null,
-   "has_wifi": null,
-   "ssd_capacity": null,
-   "ssd_interface": null,
-   "ram_capacity": null,
-   "image_url": "https://pegasus.hk/cdn-cgi/imagedelivery/gTpMHUmncPYPe7GoYL67Ag/b18f6e60-a04a-4ac4-b047-9033a709ce00/public",
-   "image": "https://pegasus.hk/cdn-cgi/imagedelivery/gTpMHUmncPYPe7GoYL67Ag/b18f6e60-a04a-4ac4-b047-9033a709ce00/public",
-   "image_fallback_url": "https://pegasus.hk/cdn-cgi/imagedelivery/gTpMHUmncPYPe7GoYL67Ag/b18f6e60-a04a-4ac4-b047-9033a709ce00/public",
-   "water": null,
-   "official": {
-    "price_hkd": 99,
-    "store": "飛馬 PEGASUS",
-    "store_short": "飛馬",
-    "url": "https://shop.pegasus.hk/products/225139/Valkyrie-AQ125-ARGB-CPU-風冷散熱器---White-白色",
     "stock": "現貨",
     "build_only": false,
     "others": []
@@ -1511,40 +1443,6 @@
    "has_official": true
   },
   {
-   "id": "air_cooler|air_cooler:msi:風冷:塔散.msi.mag.corefroza.aa13:black",
-   "category": "air_cooler",
-   "cooler_kind": "air",
-   "brand": "MSI",
-   "model_key": "air_cooler:msi:風冷:塔散.msi.mag.corefroza.aa13:black",
-   "part_number": null,
-   "upc": null,
-   "title": "【塔散】MSI MAG COREFROZA AA13【黑色】[高: 152mm]",
-   "spec": "風冷",
-   "filter_tags": null,
-   "form_factor": null,
-   "has_wifi": null,
-   "ssd_capacity": null,
-   "ssd_interface": null,
-   "ram_capacity": null,
-   "image_url": null,
-   "image": null,
-   "image_fallback_url": null,
-   "water": null,
-   "official": {
-    "price_hkd": 150,
-    "store": "未來科技 BUYMORE",
-    "store_short": "未來科技",
-    "url": "https://buymore.hk/shop/goods.php?id=45609",
-    "stock": "現貨",
-    "build_only": false,
-    "others": []
-   },
-   "delta_hkd": null,
-   "best_price": 150,
-   "has_water": false,
-   "has_official": true
-  },
-  {
    "id": "air_cooler|air_cooler:thermalright:單塔:thermalright.assassin.x120.refined.se:black",
    "category": "air_cooler",
    "cooler_kind": "air",
@@ -1917,40 +1815,6 @@
     "store": "中田電腦 Centralfield",
     "store_short": "中田",
     "url": "https://centralfield.com/product/23186/deepcool-ag400-g2-argb-white-cpu-cooler",
-    "stock": "現貨",
-    "build_only": false,
-    "others": []
-   },
-   "delta_hkd": null,
-   "best_price": 169,
-   "has_water": false,
-   "has_official": true
-  },
-  {
-   "id": "air_cooler|air_cooler:deepcool:單塔:塔散.deepcool.ag400.g2.152mm:black",
-   "category": "air_cooler",
-   "cooler_kind": "air",
-   "brand": "Deepcool",
-   "model_key": "air_cooler:deepcool:單塔:塔散.deepcool.ag400.g2.152mm:black",
-   "part_number": null,
-   "upc": null,
-   "title": "【塔散】DEEPCOOL AG400 G2 ARGB【黑色】[高: 152mm]",
-   "spec": "單塔",
-   "filter_tags": null,
-   "form_factor": null,
-   "has_wifi": null,
-   "ssd_capacity": null,
-   "ssd_interface": null,
-   "ram_capacity": null,
-   "image_url": null,
-   "image": null,
-   "image_fallback_url": null,
-   "water": null,
-   "official": {
-    "price_hkd": 169,
-    "store": "未來科技 BUYMORE",
-    "store_short": "未來科技",
-    "url": "https://buymore.hk/shop/goods.php?id=47324",
     "stock": "現貨",
     "build_only": false,
     "others": []
@@ -3253,40 +3117,6 @@
    "has_official": true
   },
   {
-   "id": "air_cooler|air_cooler:gamemax:單塔:塔散.gamemax.gamma90.digital.bk:black",
-   "category": "air_cooler",
-   "cooler_kind": "air",
-   "brand": "GameMax",
-   "model_key": "air_cooler:gamemax:單塔:塔散.gamemax.gamma90.digital.bk:black",
-   "part_number": null,
-   "upc": null,
-   "title": "【塔散】GAMEMAX GAMMA 90 DIGITAL BK *溫度顯示* [黑色] [高: 132mm]",
-   "spec": "單塔",
-   "filter_tags": null,
-   "form_factor": null,
-   "has_wifi": null,
-   "ssd_capacity": null,
-   "ssd_interface": null,
-   "ram_capacity": null,
-   "image_url": null,
-   "image": null,
-   "image_fallback_url": null,
-   "water": null,
-   "official": {
-    "price_hkd": 235,
-    "store": "未來科技 BUYMORE",
-    "store_short": "未來科技",
-    "url": "https://buymore.hk/shop/goods.php?id=41756",
-    "stock": "現貨",
-    "build_only": false,
-    "others": []
-   },
-   "delta_hkd": null,
-   "best_price": 235,
-   "has_water": false,
-   "has_official": true
-  },
-  {
    "id": "air_cooler|air_cooler:deepcool:單塔:deepcool.ak400.g2.木面.th:",
    "category": "air_cooler",
    "cooler_kind": "air",
@@ -3817,40 +3647,6 @@
    },
    "delta_hkd": null,
    "best_price": 265,
-   "has_water": false,
-   "has_official": true
-  },
-  {
-   "id": "air_cooler|air_cooler:thermalright:下壓:thermalright.利民.axp120.x67.風冷散熱器:",
-   "category": "air_cooler",
-   "cooler_kind": "air",
-   "brand": "Thermalright",
-   "model_key": "air_cooler:thermalright:下壓:thermalright.利民.axp120.x67.風冷散熱器:",
-   "part_number": null,
-   "upc": null,
-   "title": "ThermalRight 利民 AXP120-X67 風冷散熱器",
-   "spec": "下壓",
-   "filter_tags": null,
-   "form_factor": null,
-   "has_wifi": null,
-   "ssd_capacity": null,
-   "ssd_interface": null,
-   "ram_capacity": null,
-   "image_url": "https://raw.githubusercontent.com/kwutwu/hkcompare-data/main/img/hk-a8f53bc1f702ad1e.png",
-   "image": "img/hk-a8f53bc1f702ad1e.png",
-   "image_fallback_url": "https://pegasus.hk/cdn-cgi/imagedelivery/gTpMHUmncPYPe7GoYL67Ag/86528b29-060a-43bb-bf5a-351336277900/public",
-   "water": null,
-   "official": {
-    "price_hkd": 268,
-    "store": "飛馬 PEGASUS",
-    "store_short": "飛馬",
-    "url": "https://shop.pegasus.hk/products/235601/ThermalRight-利民-AXP120-X67-風冷散熱器",
-    "stock": "現貨",
-    "build_only": false,
-    "others": []
-   },
-   "delta_hkd": null,
-   "best_price": 268,
    "has_water": false,
    "has_official": true
   },
@@ -4931,40 +4727,6 @@
    "has_official": true
   },
   {
-   "id": "air_cooler|air_cooler:thermalright:雙塔:thermalright.peerless.assassin120.利民雙塔式風冷散熱器.pa120:",
-   "category": "air_cooler",
-   "cooler_kind": "air",
-   "brand": "Thermalright",
-   "model_key": "air_cooler:thermalright:雙塔:thermalright.peerless.assassin120.利民雙塔式風冷散熱器.pa120:",
-   "part_number": null,
-   "upc": null,
-   "title": "Thermalright Peerless Assassin 120 利民雙塔式風冷散熱器 (PA120)(AIR) [TL-C12B 12cm PWM 節能風扇 25.6 …",
-   "spec": "雙塔",
-   "filter_tags": null,
-   "form_factor": null,
-   "has_wifi": null,
-   "ssd_capacity": null,
-   "ssd_interface": null,
-   "ram_capacity": null,
-   "image_url": "https://raw.githubusercontent.com/kwutwu/hkcompare-data/main/img/hk-68b97ad15642a394.webp",
-   "image": "img/hk-68b97ad15642a394.webp",
-   "image_fallback_url": "https://centralfield.com/Pimg/12318.webp",
-   "water": null,
-   "official": {
-    "price_hkd": 305,
-    "store": "中田電腦 Centralfield",
-    "store_short": "中田",
-    "url": "https://centralfield.com/product/12318/thermalright-peerless-assassin-120-pa120-cpu-cooler",
-    "stock": "現貨",
-    "build_only": false,
-    "others": []
-   },
-   "delta_hkd": null,
-   "best_price": 305,
-   "has_water": false,
-   "has_official": true
-  },
-  {
    "id": "air_cooler|air_cooler:thermalright:雙塔:thermalright.peerless.assassin120.se.雙塔式:white",
    "category": "air_cooler",
    "cooler_kind": "air",
@@ -5369,40 +5131,6 @@
    },
    "delta_hkd": null,
    "best_price": 319,
-   "has_water": false,
-   "has_official": true
-  },
-  {
-   "id": "air_cooler|air_cooler:thermalright:雙塔:thermalright.利民.phantom.spirit120.雙塔風冷散熱器:",
-   "category": "air_cooler",
-   "cooler_kind": "air",
-   "brand": "Thermalright",
-   "model_key": "air_cooler:thermalright:雙塔:thermalright.利民.phantom.spirit120.雙塔風冷散熱器:",
-   "part_number": null,
-   "upc": null,
-   "title": "ThermalRight 利民 Phantom Spirit 120 雙塔風冷散熱器",
-   "spec": "雙塔",
-   "filter_tags": null,
-   "form_factor": null,
-   "has_wifi": null,
-   "ssd_capacity": null,
-   "ssd_interface": null,
-   "ram_capacity": null,
-   "image_url": "https://raw.githubusercontent.com/kwutwu/hkcompare-data/main/img/hk-422492bcbf58fd9c.png",
-   "image": "img/hk-422492bcbf58fd9c.png",
-   "image_fallback_url": "https://pegasus.hk/cdn-cgi/imagedelivery/gTpMHUmncPYPe7GoYL67Ag/4f08d83c-6e86-4218-822e-726480108a00/public",
-   "water": null,
-   "official": {
-    "price_hkd": 320,
-    "store": "飛馬 PEGASUS",
-    "store_short": "飛馬",
-    "url": "https://shop.pegasus.hk/products/214045/ThermalRight-利民-Phantom-Spirit-120-雙塔風冷散熱器",
-    "stock": "現貨",
-    "build_only": false,
-    "others": []
-   },
-   "delta_hkd": null,
-   "best_price": 320,
    "has_water": false,
    "has_official": true
   },
@@ -9281,40 +9009,6 @@
    },
    "delta_hkd": null,
    "best_price": 530,
-   "has_water": false,
-   "has_official": true
-  },
-  {
-   "id": "air_cooler|air_cooler:deepcool:雙塔:塔散.deepcool.assassin.iv.164mm:white",
-   "category": "air_cooler",
-   "cooler_kind": "air",
-   "brand": "Deepcool",
-   "model_key": "air_cooler:deepcool:雙塔:塔散.deepcool.assassin.iv.164mm:white",
-   "part_number": null,
-   "upc": null,
-   "title": "【塔散】DEEPCOOL ASSASSIN IV【白色】[高: 164mm]",
-   "spec": "雙塔",
-   "filter_tags": null,
-   "form_factor": null,
-   "has_wifi": null,
-   "ssd_capacity": null,
-   "ssd_interface": null,
-   "ram_capacity": null,
-   "image_url": null,
-   "image": null,
-   "image_fallback_url": null,
-   "water": null,
-   "official": {
-    "price_hkd": 540,
-    "store": "未來科技 BUYMORE",
-    "store_short": "未來科技",
-    "url": "https://buymore.hk/shop/goods.php?id=45993",
-    "stock": "現貨",
-    "build_only": false,
-    "others": []
-   },
-   "delta_hkd": null,
-   "best_price": 540,
    "has_water": false,
    "has_official": true
   },
@@ -13889,48 +13583,6 @@
    "clearance_match": "catalog_id"
   },
   {
-   "id": "case|case:msi:mATX:msi.微星.pag.pano.m110a:black",
-   "category": "case",
-   "cooler_kind": null,
-   "brand": "MSI",
-   "model_key": "case:msi:mATX:msi.微星.pag.pano.m110a:black",
-   "part_number": "CA-MPPM11A",
-   "upc": "0824142409060",
-   "title": "MSI 微星 PAG PANO M110A 270度全景迷你塔式 Micro-ATX 機箱 (黑色) - 270度強化玻璃、5組PCIe擴充槽及前置5Gbps USB-A介面…",
-   "spec": "mATX",
-   "filter_tags": null,
-   "form_factor": null,
-   "has_wifi": null,
-   "ssd_capacity": null,
-   "ssd_interface": null,
-   "ram_capacity": null,
-   "image_url": "https://centralfield.com/Pimg/17878.webp",
-   "image": "https://centralfield.com/Pimg/17878.webp",
-   "image_fallback_url": "https://centralfield.com/Pimg/17878.webp",
-   "water": null,
-   "official": {
-    "price_hkd": 225,
-    "store": "中田電腦 Centralfield",
-    "store_short": "中田",
-    "url": "https://centralfield.com/product/17878/msi-pano-m110a-micro-atx-case-black",
-    "stock": "現貨",
-    "build_only": false,
-    "others": [
-     {
-      "store": "Jumbo 珍寶電腦",
-      "store_short": "Jumbo",
-      "price_hkd": 250,
-      "url": "https://www.jumbo-computer.com/zh-hk/products/msi-pag-pano-m110a-black-黑色-matx-case-ca-mppm11a",
-      "build_only": false
-     }
-    ]
-   },
-   "delta_hkd": null,
-   "best_price": 225,
-   "has_water": false,
-   "has_official": true
-  },
-  {
    "id": "case|case:gtr:mATX:gtr.rd850:",
    "category": "case",
    "cooler_kind": null,
@@ -14870,6 +14522,40 @@
    "clearance_form_factor": "mATX",
    "clearance_model": "Forge MB",
    "clearance_match": "catalog_id"
+  },
+  {
+   "id": "case|case:msi:mATX:msi.pag.pano.m110a.ca:black",
+   "category": "case",
+   "cooler_kind": null,
+   "brand": "MSI",
+   "model_key": "case:msi:mATX:msi.pag.pano.m110a.ca:black",
+   "part_number": "CA-MPPM11A",
+   "upc": "0824142409060",
+   "title": "MSI PAG PANO M110A BLACK 黑色 MATX Case (CA-MPPM11A)",
+   "spec": "mATX",
+   "filter_tags": null,
+   "form_factor": null,
+   "has_wifi": null,
+   "ssd_capacity": null,
+   "ssd_interface": null,
+   "ram_capacity": null,
+   "image_url": "https://cdn.shopify.com/s/files/1/0651/6670/4885/files/1024_2a80ae7d-9fb7-4102-8e94-8361c8265a9e.png?v=1763018565",
+   "image": "https://cdn.shopify.com/s/files/1/0651/6670/4885/files/1024_2a80ae7d-9fb7-4102-8e94-8361c8265a9e.png?v=1763018565",
+   "image_fallback_url": "https://cdn.shopify.com/s/files/1/0651/6670/4885/files/1024_2a80ae7d-9fb7-4102-8e94-8361c8265a9e.png?v=1763018565",
+   "water": null,
+   "official": {
+    "price_hkd": 250,
+    "store": "Jumbo 珍寶電腦",
+    "store_short": "Jumbo",
+    "url": "https://www.jumbo-computer.com/zh-hk/products/msi-pag-pano-m110a-black-黑色-matx-case-ca-mppm11a",
+    "stock": "現貨",
+    "build_only": false,
+    "others": []
+   },
+   "delta_hkd": null,
+   "best_price": 250,
+   "has_water": false,
+   "has_official": true
   },
   {
    "id": "case|case:msi:mATX:msi.微星.pag.pano.m110a:",
@@ -16693,40 +16379,6 @@
    "clearance_match": "catalog_id"
   },
   {
-   "id": "case|case:montech:mATX:montech.air.lite.緊湊型高風量.機殼:black",
-   "category": "case",
-   "cooler_kind": null,
-   "brand": "Montech",
-   "model_key": "case:montech:mATX:montech.air.lite.緊湊型高風量.機殼:black",
-   "part_number": null,
-   "upc": null,
-   "title": "Montech AIR 100 LITE 緊湊型高風量 Micro-ATX 機殼 [黑色 Black] (細孔鐵網面板/磁吸鋼化玻璃側板/預裝2把靜音風扇/君主)",
-   "spec": "mATX",
-   "filter_tags": null,
-   "form_factor": null,
-   "has_wifi": null,
-   "ssd_capacity": null,
-   "ssd_interface": null,
-   "ram_capacity": null,
-   "image_url": "https://centralfield.com/Pimg/1514.webp",
-   "image": "https://centralfield.com/Pimg/1514.webp",
-   "image_fallback_url": "https://centralfield.com/Pimg/1514.webp",
-   "water": null,
-   "official": {
-    "price_hkd": 305,
-    "store": "中田電腦 Centralfield",
-    "store_short": "中田",
-    "url": "https://centralfield.com/product/1514/montech-air-100-lite-micro-atx-case-black",
-    "stock": "現貨",
-    "build_only": false,
-    "others": []
-   },
-   "delta_hkd": null,
-   "best_price": 305,
-   "has_water": false,
-   "has_official": true
-  },
-  {
    "id": "case|case:其他:ATX:sharkoon.vs7.window:",
    "category": "case",
    "cooler_kind": null,
@@ -17492,53 +17144,6 @@
    "hk_stock_status": "in_catalog_likely",
    "clearance_form_factor": "mATX",
    "clearance_model": "AIR 100 ARGB",
-   "clearance_match": "catalog_id"
-  },
-  {
-   "id": "case|case:gamemax:ATX:gamemax.starlight.aw:white",
-   "category": "case",
-   "cooler_kind": null,
-   "brand": "GameMax",
-   "model_key": "case:gamemax:ATX:gamemax.starlight.aw:white",
-   "part_number": null,
-   "upc": null,
-   "title": "GameMax Starlight 2 AW ATX 機箱 - White 白色",
-   "spec": "ATX",
-   "filter_tags": null,
-   "form_factor": null,
-   "has_wifi": null,
-   "ssd_capacity": null,
-   "ssd_interface": null,
-   "ram_capacity": null,
-   "image_url": "https://raw.githubusercontent.com/kwutwu/hkcompare-data/main/img/hk-b2d19b1a7df9242f.png",
-   "image": "img/hk-b2d19b1a7df9242f.png",
-   "image_fallback_url": "https://pegasus.hk/cdn-cgi/imagedelivery/gTpMHUmncPYPe7GoYL67Ag/1cbbb62a-c885-4921-5436-0dd5c0ca1000/public",
-   "water": null,
-   "official": {
-    "price_hkd": 345,
-    "store": "飛馬 PEGASUS",
-    "store_short": "飛馬",
-    "url": "https://shop.pegasus.hk/products/230720/GameMax-Starlight-2-AW-ATX-機箱---White-白色-預裝6把ARGB風扇---1年保養",
-    "stock": "現貨",
-    "build_only": false,
-    "others": []
-   },
-   "delta_hkd": null,
-   "best_price": 345,
-   "has_water": false,
-   "has_official": true,
-   "cooler_max_mm": 155,
-   "gpu_max_mm": 330,
-   "width_mm": null,
-   "depth_mm": null,
-   "height_mm": null,
-   "released_year": null,
-   "radiator_top_mm": 240,
-   "radiator_front_mm": 360,
-   "radiator_side_mm": null,
-   "hk_stock_status": "in_catalog_likely",
-   "clearance_form_factor": "ATX",
-   "clearance_model": "Starlight 2 AW",
    "clearance_match": "catalog_id"
   },
   {
@@ -20022,6 +19627,40 @@
    "clearance_form_factor": "ATX",
    "clearance_model": "DS900",
    "clearance_match": "catalog_id"
+  },
+  {
+   "id": "case|case:其他:mATX:darkflash.ds900m.argb.風扇.cpu:white",
+   "category": "case",
+   "cooler_kind": null,
+   "brand": "其他",
+   "model_key": "case:其他:mATX:darkflash.ds900m.argb.風扇.cpu:white",
+   "part_number": null,
+   "upc": null,
+   "title": "【MATX】darkFlash DS900M *連6把ARGB風扇*【白色】[CPU: 170mm] [GPU: 425mm]",
+   "spec": "mATX",
+   "filter_tags": null,
+   "form_factor": null,
+   "has_wifi": null,
+   "ssd_capacity": null,
+   "ssd_interface": null,
+   "ram_capacity": null,
+   "image_url": null,
+   "image": null,
+   "image_fallback_url": null,
+   "water": null,
+   "official": {
+    "price_hkd": 419,
+    "store": "未來科技 BUYMORE",
+    "store_short": "未來科技",
+    "url": "https://buymore.hk/shop/goods.php?id=47042",
+    "stock": "現貨",
+    "build_only": false,
+    "others": []
+   },
+   "delta_hkd": null,
+   "best_price": 419,
+   "has_water": false,
+   "has_official": true
   },
   {
    "id": "case|case:deepcool:mATX:deepcool.ch260.小型機殼.支援.透側玻璃:white",
@@ -24515,40 +24154,6 @@
    "has_official": true
   },
   {
-   "id": "case|case:deepcool:mATX:deepcool.ch270.digital.小型機殼.支援:black",
-   "category": "case",
-   "cooler_kind": null,
-   "brand": "Deepcool",
-   "model_key": "case:deepcool:mATX:deepcool.ch270.digital.小型機殼.支援:black",
-   "part_number": null,
-   "upc": null,
-   "title": "DeepCool CH270 DIGITAL 小型機殼 [黑色 Black] [支援mATX / 即時數顯螢幕 / 透側玻璃] (不含風扇 / 九州風神)",
-   "spec": "mATX",
-   "filter_tags": null,
-   "form_factor": null,
-   "has_wifi": null,
-   "ssd_capacity": null,
-   "ssd_interface": null,
-   "ram_capacity": null,
-   "image_url": "https://raw.githubusercontent.com/kwutwu/hkcompare-data/main/img/hk-dfad2e7c8414f55e.webp",
-   "image": "img/hk-dfad2e7c8414f55e.webp",
-   "image_fallback_url": "https://centralfield.com/Pimg/16247.webp",
-   "water": null,
-   "official": {
-    "price_hkd": 530,
-    "store": "中田電腦 Centralfield",
-    "store_short": "中田",
-    "url": "https://centralfield.com/product/16247/deepcool-ch270-digital-micro-atx-case-black",
-    "stock": "現貨",
-    "build_only": false,
-    "others": []
-   },
-   "delta_hkd": null,
-   "best_price": 530,
-   "has_water": false,
-   "has_official": true
-  },
-  {
    "id": "case|case:lianli:mATX:lian.li.a3.cpu.165mm:black",
    "category": "case",
    "cooler_kind": null,
@@ -28115,53 +27720,6 @@
    "clearance_match": "catalog_id"
   },
   {
-   "id": "case|case:asus:ATX:asus.華碩.a31.華碩.a31:black",
-   "category": "case",
-   "cooler_kind": null,
-   "brand": "ASUS",
-   "model_key": "case:asus:ATX:asus.華碩.a31.華碩.a31:black",
-   "part_number": null,
-   "upc": null,
-   "title": "ASUS 華碩 A31 ATX 機箱 - Black 黑色",
-   "spec": "ATX",
-   "filter_tags": null,
-   "form_factor": null,
-   "has_wifi": null,
-   "ssd_capacity": null,
-   "ssd_interface": null,
-   "ram_capacity": null,
-   "image_url": "https://raw.githubusercontent.com/kwutwu/hkcompare-data/main/img/hk-3120aa3950f9fd52.png",
-   "image": "img/hk-3120aa3950f9fd52.png",
-   "image_fallback_url": "https://pegasus.hk/cdn-cgi/imagedelivery/gTpMHUmncPYPe7GoYL67Ag/2fad61fe-2bd4-42b6-f0c7-7a1d70a9da00/public",
-   "water": null,
-   "official": {
-    "price_hkd": 659,
-    "store": "飛馬 PEGASUS",
-    "store_short": "飛馬",
-    "url": "https://shop.pegasus.hk/products/224428/ASUS-華碩-A31-ATX-機箱---Black-黑色",
-    "stock": "現貨",
-    "build_only": false,
-    "others": []
-   },
-   "delta_hkd": null,
-   "best_price": 659,
-   "has_water": false,
-   "has_official": true,
-   "cooler_max_mm": 165,
-   "gpu_max_mm": 380,
-   "width_mm": 238,
-   "depth_mm": 511,
-   "height_mm": 435,
-   "released_year": 2025,
-   "radiator_top_mm": 360,
-   "radiator_front_mm": null,
-   "radiator_side_mm": null,
-   "hk_stock_status": "in_catalog_likely",
-   "clearance_form_factor": "ATX",
-   "clearance_model": "A31",
-   "clearance_match": "catalog_id"
-  },
-  {
    "id": "case|case:asus:ATX:asus.華碩.a31.華碩.a31:white",
    "category": "case",
    "cooler_kind": null,
@@ -28653,40 +28211,6 @@
     "store": "中田電腦 Centralfield",
     "store_short": "中田",
     "url": "https://centralfield.com/product/19404/antec-c6-curve-air-atx-case-black",
-    "stock": "現貨",
-    "build_only": false,
-    "others": []
-   },
-   "delta_hkd": null,
-   "best_price": 679,
-   "has_water": false,
-   "has_official": true
-  },
-  {
-   "id": "case|case:antec:E-ATX:antec.安鈦克.flux.se.靜音網孔胡桃木中塔:black",
-   "category": "case",
-   "cooler_kind": null,
-   "brand": "Antec",
-   "model_key": "case:antec:E-ATX:antec.安鈦克.flux.se.靜音網孔胡桃木中塔:black",
-   "part_number": null,
-   "upc": null,
-   "title": "Antec 安鈦克 FLUX SE 靜音網孔胡桃木中塔 E-ATX 機箱 (黑色 Black) - 雙側吸音棉側板及胡桃木金屬網孔前面板 預裝5把PWM風扇(前置3×120m…",
-   "spec": "E-ATX",
-   "filter_tags": null,
-   "form_factor": null,
-   "has_wifi": null,
-   "ssd_capacity": null,
-   "ssd_interface": null,
-   "ram_capacity": null,
-   "image_url": "https://raw.githubusercontent.com/kwutwu/hkcompare-data/main/img/hk-ffcf327810bb4a91.webp",
-   "image": "img/hk-ffcf327810bb4a91.webp",
-   "image_fallback_url": "https://centralfield.com/Pimg/12940.webp",
-   "water": null,
-   "official": {
-    "price_hkd": 679,
-    "store": "中田電腦 Centralfield",
-    "store_short": "中田",
-    "url": "https://centralfield.com/product/12940/antec-flux-se-atx-case-black-silent-5-fans",
     "stock": "現貨",
     "build_only": false,
     "others": []
@@ -30043,53 +29567,6 @@
    "best_price": 749,
    "has_water": false,
    "has_official": true
-  },
-  {
-   "id": "case|case:其他:ATX:apnx.v1:white",
-   "category": "case",
-   "cooler_kind": null,
-   "brand": "其他",
-   "model_key": "case:其他:ATX:apnx.v1:white",
-   "part_number": null,
-   "upc": null,
-   "title": "APNX V1 ATX 機箱 - White 白色",
-   "spec": "ATX",
-   "filter_tags": null,
-   "form_factor": null,
-   "has_wifi": null,
-   "ssd_capacity": null,
-   "ssd_interface": null,
-   "ram_capacity": null,
-   "image_url": "https://raw.githubusercontent.com/kwutwu/hkcompare-data/main/img/hk-96e590874d39840c.png",
-   "image": "img/hk-96e590874d39840c.png",
-   "image_fallback_url": "https://pegasus.hk/cdn-cgi/imagedelivery/gTpMHUmncPYPe7GoYL67Ag/24a75952-9b45-481c-1024-8d5d27356300/public",
-   "water": null,
-   "official": {
-    "price_hkd": 749,
-    "store": "飛馬 PEGASUS",
-    "store_short": "飛馬",
-    "url": "https://shop.pegasus.hk/products/228326/APNX-V1-ATX-機箱---White-白色-附4把PWM風扇---2年保養",
-    "stock": "現貨",
-    "build_only": false,
-    "others": []
-   },
-   "delta_hkd": null,
-   "best_price": 749,
-   "has_water": false,
-   "has_official": true,
-   "cooler_max_mm": 170,
-   "gpu_max_mm": 395,
-   "width_mm": 290,
-   "depth_mm": 500,
-   "height_mm": 486,
-   "released_year": null,
-   "radiator_top_mm": 360,
-   "radiator_front_mm": 360,
-   "radiator_side_mm": null,
-   "hk_stock_status": "in_catalog_likely",
-   "clearance_form_factor": "ATX",
-   "clearance_model": "V1",
-   "clearance_match": "catalog_id"
   },
   {
    "id": "case|case:asus:ATX:asus.華碩.prime.ap303.mesh:white",
@@ -31869,40 +31346,6 @@
    "clearance_match": "catalog_id"
   },
   {
-   "id": "case|case:corsair:ATX:corsair.3000d.rgb.airflow.中塔式:white",
-   "category": "case",
-   "cooler_kind": null,
-   "brand": "Corsair",
-   "model_key": "case:corsair:ATX:corsair.3000d.rgb.airflow.中塔式:white",
-   "part_number": null,
-   "upc": null,
-   "title": "Corsair 3000D RGB Airflow 中塔式ARGB機殼 [雪白 White] (支援ATX/高通透網孔面板/預裝ARGB風扇/海盜船)(砌機優惠$399)",
-   "spec": "ATX",
-   "filter_tags": null,
-   "form_factor": null,
-   "has_wifi": null,
-   "ssd_capacity": null,
-   "ssd_interface": null,
-   "ram_capacity": null,
-   "image_url": "https://raw.githubusercontent.com/kwutwu/hkcompare-data/main/img/hk-ca1d99f79851edc4.webp",
-   "image": "img/hk-ca1d99f79851edc4.webp",
-   "image_fallback_url": "https://centralfield.com/Pimg/1179.webp",
-   "water": null,
-   "official": {
-    "price_hkd": 859,
-    "store": "中田電腦 Centralfield",
-    "store_short": "中田",
-    "url": "https://centralfield.com/product/1179/corsair-3000d-rgb-airflow-atx-case-white",
-    "stock": "現貨",
-    "build_only": false,
-    "others": []
-   },
-   "delta_hkd": null,
-   "best_price": 859,
-   "has_water": false,
-   "has_official": true
-  },
-  {
    "id": "case|case:corsair:ATX:corsair.3000d.rgb.airflow.ar120:white",
    "category": "case",
    "cooler_kind": null,
@@ -31982,40 +31425,6 @@
    "clearance_form_factor": "ATX",
    "clearance_model": "LANCOOL 216",
    "clearance_match": "catalog_id"
-  },
-  {
-   "id": "case|case:lianli:ATX:lian.li.聯力.lancool.argb:black",
-   "category": "case",
-   "cooler_kind": null,
-   "brand": "Lian Li",
-   "model_key": "case:lianli:ATX:lian.li.聯力.lancool.argb:black",
-   "part_number": null,
-   "upc": null,
-   "title": "LIAN LI 聯力 LANCOOL 216 ARGB ATX Mid Tower 機箱 - Black 黑色",
-   "spec": "ATX",
-   "filter_tags": null,
-   "form_factor": null,
-   "has_wifi": null,
-   "ssd_capacity": null,
-   "ssd_interface": null,
-   "ram_capacity": null,
-   "image_url": "https://pegasus.hk/cdn-cgi/imagedelivery/gTpMHUmncPYPe7GoYL67Ag/1a98efd6-d055-4f6f-e879-a28e078a6800/public",
-   "image": "https://pegasus.hk/cdn-cgi/imagedelivery/gTpMHUmncPYPe7GoYL67Ag/1a98efd6-d055-4f6f-e879-a28e078a6800/public",
-   "image_fallback_url": "https://pegasus.hk/cdn-cgi/imagedelivery/gTpMHUmncPYPe7GoYL67Ag/1a98efd6-d055-4f6f-e879-a28e078a6800/public",
-   "water": null,
-   "official": {
-    "price_hkd": 880,
-    "store": "飛馬 PEGASUS",
-    "store_short": "飛馬",
-    "url": "https://shop.pegasus.hk/products/211261/LIAN-LI-聯力-LANCOOL-216-ARGB-ATX-Mid-Tower-機箱---Black-黑色",
-    "stock": "現貨",
-    "build_only": false,
-    "others": []
-   },
-   "delta_hkd": null,
-   "best_price": 880,
-   "has_water": false,
-   "has_official": true
   },
   {
    "id": "case|case:lianli:E-ATX:lian.li.聯力.lancool.rgb:black",
@@ -35874,40 +35283,6 @@
    "clearance_match": "catalog_id"
   },
   {
-   "id": "case|case:asus:E-ATX:eatx.asus.rog.strix.helios:black",
-   "category": "case",
-   "cooler_kind": null,
-   "brand": "ASUS",
-   "model_key": "case:asus:E-ATX:eatx.asus.rog.strix.helios:black",
-   "part_number": null,
-   "upc": null,
-   "title": "【EATX】ASUS ROG STRIX HELIOS GX601【黑色】[CPU: 190mm] [GPU: 450mm]",
-   "spec": "E-ATX",
-   "filter_tags": null,
-   "form_factor": null,
-   "has_wifi": null,
-   "ssd_capacity": null,
-   "ssd_interface": null,
-   "ram_capacity": null,
-   "image_url": null,
-   "image": null,
-   "image_fallback_url": null,
-   "water": null,
-   "official": {
-    "price_hkd": 1299,
-    "store": "未來科技 BUYMORE",
-    "store_short": "未來科技",
-    "url": "https://buymore.hk/shop/goods.php?id=18472",
-    "stock": "現貨",
-    "build_only": false,
-    "others": []
-   },
-   "delta_hkd": null,
-   "best_price": 1299,
-   "has_water": false,
-   "has_official": true
-  },
-  {
    "id": "case|case:arctic:ATX:arctic.xtender.vg.xtender.vg:black",
    "category": "case",
    "cooler_kind": null,
@@ -39217,40 +38592,6 @@
    "has_official": true
   },
   {
-   "id": "cooler|cooler:coolermaster:360mm:master.elite.3yr.warranty.elw:black",
-   "category": "cooler",
-   "cooler_kind": "aio",
-   "brand": "Cooler Master",
-   "model_key": "cooler:coolermaster:360mm:master.elite.3yr.warranty.elw:black",
-   "part_number": "ELW-D36M-A21DA-R1",
-   "upc": null,
-   "title": "Cooler Master Elite Liquid 360 ARGB 黑色 AIO Liquid Cooler (3yr warranty, ELW-D36M-A21DA-R1)",
-   "spec": "360mm",
-   "filter_tags": null,
-   "form_factor": null,
-   "has_wifi": null,
-   "ssd_capacity": null,
-   "ssd_interface": null,
-   "ram_capacity": null,
-   "image_url": "https://cdn.secomputer.com.hk/uploads/products/cover/thumb_29345cb19a86260907aa9e38036e40cb.webp",
-   "image": "https://cdn.secomputer.com.hk/uploads/products/cover/thumb_29345cb19a86260907aa9e38036e40cb.webp",
-   "image_fallback_url": "https://cdn.secomputer.com.hk/uploads/products/cover/thumb_29345cb19a86260907aa9e38036e40cb.webp",
-   "water": null,
-   "official": {
-    "price_hkd": 339,
-    "store": "SE Computer",
-    "store_short": "SE",
-    "url": "https://secomputer.com.hk/products/62673",
-    "stock": "現貨",
-    "build_only": false,
-    "others": []
-   },
-   "delta_hkd": null,
-   "best_price": 339,
-   "has_water": false,
-   "has_official": true
-  },
-  {
    "id": "cooler|cooler:coolermaster:360mm:master.elite.水冷散熱器.elite.水冷散熱器:black",
    "category": "cooler",
    "cooler_kind": "aio",
@@ -39417,40 +38758,6 @@
    },
    "delta_hkd": null,
    "best_price": 369,
-   "has_water": false,
-   "has_official": true
-  },
-  {
-   "id": "cooler|cooler:alseye:360mm:alseye.infinity.i360w.一體式水冷散熱器.優惠:white",
-   "category": "cooler",
-   "cooler_kind": "aio",
-   "brand": "ALSEYE",
-   "model_key": "cooler:alseye:360mm:alseye.infinity.i360w.一體式水冷散熱器.優惠:white",
-   "part_number": null,
-   "upc": null,
-   "title": "ALSEYE Infinity i360W ARGB 360mm 一體式水冷散熱器 (AIO) 白色 (優惠)",
-   "spec": "360mm",
-   "filter_tags": null,
-   "form_factor": null,
-   "has_wifi": null,
-   "ssd_capacity": null,
-   "ssd_interface": null,
-   "ram_capacity": null,
-   "image_url": "https://raw.githubusercontent.com/kwutwu/hkcompare-data/main/img/hk-fc44a2ae5f237a75.webp",
-   "image": "img/hk-fc44a2ae5f237a75.webp",
-   "image_fallback_url": "https://centralfield.com/Pimg/1837.webp",
-   "water": null,
-   "official": {
-    "price_hkd": 380,
-    "store": "中田電腦 Centralfield",
-    "store_short": "中田",
-    "url": "https://centralfield.com/product/1837/alseye-infinity-i360w-argb-white-aio-cooler",
-    "stock": "現貨",
-    "build_only": false,
-    "others": []
-   },
-   "delta_hkd": null,
-   "best_price": 380,
    "has_water": false,
    "has_official": true
   },
@@ -50623,14 +49930,14 @@
    "has_official": true
   },
   {
-   "id": "cpu|cpu|amd ryzen 3 3400g|am4",
+   "id": "cpu|cpu|amd ryzen 5 3400g|am4",
    "category": "cpu",
    "cooler_kind": null,
    "brand": "AMD",
-   "model_key": "cpu|amd ryzen 3 3400g|am4",
+   "model_key": "cpu|amd ryzen 5 3400g|am4",
    "part_number": "YD3400C5M4MFH",
    "upc": null,
-   "title": "AMD Ryzen 3 3400G",
+   "title": "AMD Ryzen 5 3400G",
    "spec": "AM4",
    "filter_tags": null,
    "form_factor": null,
@@ -50638,9 +49945,9 @@
    "ssd_capacity": null,
    "ssd_interface": null,
    "ram_capacity": null,
-   "image_url": "https://raw.githubusercontent.com/kwutwu/hkcompare-data/main/img/hk-8356f2835d0f59b2.webp",
-   "image": "img/hk-8356f2835d0f59b2.webp",
-   "image_fallback_url": "https://centralfield.com/Pimg/20861.webp",
+   "image_url": "https://raw.githubusercontent.com/kwutwu/hkcompare-data/main/img/hk-c01b693bcdf07d90.jpg",
+   "image": "img/hk-c01b693bcdf07d90.jpg",
+   "image_fallback_url": "https://pegasus.hk/cdn-cgi/imagedelivery/gTpMHUmncPYPe7GoYL67Ag/def4f1de-b07d-428f-e92e-7635419a0600/public",
    "water": null,
    "official": {
     "price_hkd": 495,
@@ -50649,7 +49956,22 @@
     "url": "https://centralfield.com/product/20861/amd-ryzen-3-3400g-processor",
     "stock": "現貨",
     "build_only": false,
-    "others": []
+    "others": [
+     {
+      "store": "SE Computer",
+      "store_short": "SE（散裝）",
+      "price_hkd": 499,
+      "url": "https://secomputer.com.hk/products/32234",
+      "build_only": false
+     },
+     {
+      "store": "飛馬 PEGASUS",
+      "store_short": "飛馬（散裝）",
+      "price_hkd": 549,
+      "url": "https://shop.pegasus.hk/products/230647/AMD-Ryzen-5-3400G-4核心8線程-Tray-不含散熱器---3年保養",
+      "build_only": false
+     }
+    ]
    },
    "delta_hkd": null,
    "best_price": 495,
@@ -50695,48 +50017,6 @@
    },
    "delta_hkd": null,
    "best_price": 498,
-   "has_water": false,
-   "has_official": true
-  },
-  {
-   "id": "cpu|cpu|amd ryzen 5 3400g|am4",
-   "category": "cpu",
-   "cooler_kind": null,
-   "brand": "AMD",
-   "model_key": "cpu|amd ryzen 5 3400g|am4",
-   "part_number": null,
-   "upc": null,
-   "title": "AMD Ryzen 5 3400G",
-   "spec": "AM4",
-   "filter_tags": null,
-   "form_factor": null,
-   "has_wifi": null,
-   "ssd_capacity": null,
-   "ssd_interface": null,
-   "ram_capacity": null,
-   "image_url": "https://raw.githubusercontent.com/kwutwu/hkcompare-data/main/img/hk-c01b693bcdf07d90.jpg",
-   "image": "img/hk-c01b693bcdf07d90.jpg",
-   "image_fallback_url": "https://pegasus.hk/cdn-cgi/imagedelivery/gTpMHUmncPYPe7GoYL67Ag/def4f1de-b07d-428f-e92e-7635419a0600/public",
-   "water": null,
-   "official": {
-    "price_hkd": 499,
-    "store": "SE Computer",
-    "store_short": "SE（散裝）",
-    "url": "https://secomputer.com.hk/products/32234",
-    "stock": "現貨",
-    "build_only": false,
-    "others": [
-     {
-      "store": "飛馬 PEGASUS",
-      "store_short": "飛馬（散裝）",
-      "price_hkd": 549,
-      "url": "https://shop.pegasus.hk/products/230647/AMD-Ryzen-5-3400G-4核心8線程-Tray-不含散熱器---3年保養",
-      "build_only": false
-     }
-    ]
-   },
-   "delta_hkd": null,
-   "best_price": 499,
    "has_water": false,
    "has_official": true
   },
@@ -51536,13 +50816,6 @@
       "build_only": false
      },
      {
-      "store": "未來科技 BUYMORE",
-      "store_short": "未來科技（散裝）",
-      "price_hkd": 990,
-      "url": "https://buymore.hk/shop/goods.php?id=38048",
-      "build_only": false
-     },
-     {
       "store": "SE Computer",
       "store_short": "SE（散裝）",
       "price_hkd": 1030,
@@ -51660,13 +50933,6 @@
       "store_short": "中田（散裝）",
       "price_hkd": 1040,
       "url": "https://centralfield.com/product/21536/amd-ryzen-7-5700x-processor",
-      "build_only": false
-     },
-     {
-      "store": "SE Computer",
-      "store_short": "SE（散裝）",
-      "price_hkd": 1050,
-      "url": "https://secomputer.com.hk/products/62738",
       "build_only": false
      },
      {
@@ -51964,6 +51230,13 @@
       "price_hkd": 1170,
       "url": "https://secomputer.com.hk/products/52661",
       "build_only": false
+     },
+     {
+      "store": "飛馬 PEGASUS",
+      "store_short": "飛馬（散裝）",
+      "price_hkd": 1199,
+      "url": "https://shop.pegasus.hk/products/216797/Intel-Core-i5-14400-10核心16線程-Tray-不含散熱器---3年保養",
+      "build_only": false
      }
     ]
    },
@@ -51988,25 +51261,18 @@
    "ssd_capacity": null,
    "ssd_interface": null,
    "ram_capacity": null,
-   "image_url": "https://centralfield.com/Pimg/12039.webp",
-   "image": "https://centralfield.com/Pimg/12039.webp",
-   "image_fallback_url": "https://centralfield.com/Pimg/12039.webp",
+   "image_url": "https://pegasus.hk/cdn-cgi/imagedelivery/gTpMHUmncPYPe7GoYL67Ag/c4007f54-0fe6-488b-cb11-7c74dd2fc200/public",
+   "image": "https://pegasus.hk/cdn-cgi/imagedelivery/gTpMHUmncPYPe7GoYL67Ag/c4007f54-0fe6-488b-cb11-7c74dd2fc200/public",
+   "image_fallback_url": "https://pegasus.hk/cdn-cgi/imagedelivery/gTpMHUmncPYPe7GoYL67Ag/c4007f54-0fe6-488b-cb11-7c74dd2fc200/public",
    "water": null,
    "official": {
-    "price_hkd": 1145,
-    "store": "中田電腦 Centralfield",
-    "store_short": "中田（散裝）",
-    "url": "https://centralfield.com/product/12039/amd-ryzen-5-5600gt",
+    "price_hkd": 1149,
+    "store": "飛馬 PEGASUS",
+    "store_short": "飛馬（散裝）",
+    "url": "https://shop.pegasus.hk/products/228469/AMD-Ryzen-5-5600GT-6核心12線程-Tray-不含散熱器---3年保養",
     "stock": "現貨",
     "build_only": false,
     "others": [
-     {
-      "store": "飛馬 PEGASUS",
-      "store_short": "飛馬（散裝）",
-      "price_hkd": 1149,
-      "url": "https://shop.pegasus.hk/products/228469/AMD-Ryzen-5-5600GT-6核心12線程-Tray-不含散熱器---3年保養",
-      "build_only": false
-     },
      {
       "store": "SE Computer",
       "store_short": "SE（散裝）",
@@ -52017,7 +51283,7 @@
     ]
    },
    "delta_hkd": null,
-   "best_price": 1145,
+   "best_price": 1149,
    "has_water": false,
    "has_official": true
   },
@@ -52101,40 +51367,6 @@
    },
    "delta_hkd": null,
    "best_price": 1199,
-   "has_water": false,
-   "has_official": true
-  },
-  {
-   "id": "cpu|cpu|intel core i5-13400f (13th gen)|lga1700",
-   "category": "cpu",
-   "cooler_kind": null,
-   "brand": "Intel",
-   "model_key": "cpu|intel core i5-13400f (13th gen)|lga1700",
-   "part_number": null,
-   "upc": null,
-   "title": "Intel Core i5-13400F (13th Gen)",
-   "spec": "LGA1700（Intel 12–14 代）",
-   "filter_tags": null,
-   "form_factor": null,
-   "has_wifi": null,
-   "ssd_capacity": null,
-   "ssd_interface": null,
-   "ram_capacity": null,
-   "image_url": null,
-   "image": null,
-   "image_fallback_url": null,
-   "water": null,
-   "official": {
-    "price_hkd": 1230,
-    "store": "未來科技 BUYMORE",
-    "store_short": "未來科技（散裝）",
-    "url": "https://buymore.hk/shop/goods.php?id=32869",
-    "stock": "現貨",
-    "build_only": false,
-    "others": []
-   },
-   "delta_hkd": null,
-   "best_price": 1230,
    "has_water": false,
    "has_official": true
   },
@@ -52520,77 +51752,6 @@
    "has_official": true
   },
   {
-   "id": "cpu|cpu|intel core i5-14600kf (14th gen)|lga1700",
-   "category": "cpu",
-   "cooler_kind": null,
-   "brand": "Intel",
-   "model_key": "cpu|intel core i5-14600kf (14th gen)|lga1700",
-   "part_number": null,
-   "upc": null,
-   "title": "Intel Core i5-14600KF (14th Gen)",
-   "spec": "LGA1700（Intel 12–14 代）",
-   "filter_tags": [
-    "LGA1700"
-   ],
-   "form_factor": null,
-   "has_wifi": null,
-   "ssd_capacity": null,
-   "ssd_interface": null,
-   "ram_capacity": null,
-   "image_url": "https://raw.githubusercontent.com/kwutwu/hkcompare-data/main/img/hk-fdf1f86bddcbf344.jpg",
-   "image": "img/hk-fdf1f86bddcbf344.jpg",
-   "image_fallback_url": "https://pegasus.hk/cdn-cgi/imagedelivery/gTpMHUmncPYPe7GoYL67Ag/3050cfc7-0b9a-4eed-4c87-477657cd5100/public",
-   "water": {
-    "price_hkd": 1651,
-    "source": "jd",
-    "marketplace": "京東自營",
-    "marketplace_code": "JD",
-    "domain": "jd.com",
-    "asin": null,
-    "sku": "100069427196",
-    "url": "https://item.jd.com/100069427196.html",
-    "stock": "In stock",
-    "note": "上述標價對應優惠規則(滿贈) 原價¥1399",
-    "match_by": "model key cpu|intel core i5-14600kf (14th gen)|lga1700",
-    "others": []
-   },
-   "official": {
-    "price_hkd": 1598,
-    "store": "中田電腦 Centralfield",
-    "store_short": "中田（散裝）",
-    "url": "https://centralfield.com/product/1002/intel-core-i5-14600kf-lga1700-cpu",
-    "stock": "現貨",
-    "build_only": false,
-    "others": [
-     {
-      "store": "SE Computer",
-      "store_short": "SE（盒裝）",
-      "price_hkd": 1680,
-      "url": "https://secomputer.com.hk/products/51182",
-      "build_only": false
-     },
-     {
-      "store": "飛馬 PEGASUS",
-      "store_short": "飛馬（散裝）",
-      "price_hkd": 1760,
-      "url": "https://shop.pegasus.hk/products/215319/Intel-Core-i5-14600KF-14核心20線程-Tray-不含散熱器---3年保養",
-      "build_only": false
-     },
-     {
-      "store": "飛馬 PEGASUS",
-      "store_short": "飛馬（盒裝）",
-      "price_hkd": 1799,
-      "url": "https://shop.pegasus.hk/products/215320/Intel-Core-i5-14600KF-14核心20線程-Box-不含散熱器---3年保養",
-      "build_only": false
-     }
-    ]
-   },
-   "delta_hkd": -53,
-   "best_price": 1598,
-   "has_water": true,
-   "has_official": true
-  },
-  {
    "id": "cpu|cpu|amd ryzen 7 9700x|am5",
    "category": "cpu",
    "cooler_kind": null,
@@ -52883,6 +52044,70 @@
    },
    "delta_hkd": -30,
    "best_price": 1680,
+   "has_water": true,
+   "has_official": true
+  },
+  {
+   "id": "cpu|cpu|intel core i5-14600kf (14th gen)|lga1700",
+   "category": "cpu",
+   "cooler_kind": null,
+   "brand": "Intel",
+   "model_key": "cpu|intel core i5-14600kf (14th gen)|lga1700",
+   "part_number": null,
+   "upc": null,
+   "title": "Intel Core i5-14600KF (14th Gen)",
+   "spec": "LGA1700（Intel 12–14 代）",
+   "filter_tags": [
+    "LGA1700"
+   ],
+   "form_factor": null,
+   "has_wifi": null,
+   "ssd_capacity": null,
+   "ssd_interface": null,
+   "ram_capacity": null,
+   "image_url": "https://raw.githubusercontent.com/kwutwu/hkcompare-data/main/img/hk-fdf1f86bddcbf344.jpg",
+   "image": "img/hk-fdf1f86bddcbf344.jpg",
+   "image_fallback_url": "https://pegasus.hk/cdn-cgi/imagedelivery/gTpMHUmncPYPe7GoYL67Ag/3050cfc7-0b9a-4eed-4c87-477657cd5100/public",
+   "water": {
+    "price_hkd": 1651,
+    "source": "jd",
+    "marketplace": "京東自營",
+    "marketplace_code": "JD",
+    "domain": "jd.com",
+    "asin": null,
+    "sku": "100069427196",
+    "url": "https://item.jd.com/100069427196.html",
+    "stock": "In stock",
+    "note": "上述標價對應優惠規則(滿贈) 原價¥1399",
+    "match_by": "model key cpu|intel core i5-14600kf (14th gen)|lga1700",
+    "others": []
+   },
+   "official": {
+    "price_hkd": 1680,
+    "store": "SE Computer",
+    "store_short": "SE（盒裝）",
+    "url": "https://secomputer.com.hk/products/51182",
+    "stock": "現貨",
+    "build_only": false,
+    "others": [
+     {
+      "store": "飛馬 PEGASUS",
+      "store_short": "飛馬（散裝）",
+      "price_hkd": 1760,
+      "url": "https://shop.pegasus.hk/products/215319/Intel-Core-i5-14600KF-14核心20線程-Tray-不含散熱器---3年保養",
+      "build_only": false
+     },
+     {
+      "store": "飛馬 PEGASUS",
+      "store_short": "飛馬（盒裝）",
+      "price_hkd": 1799,
+      "url": "https://shop.pegasus.hk/products/215320/Intel-Core-i5-14600KF-14核心20線程-Box-不含散熱器---3年保養",
+      "build_only": false
+     }
+    ]
+   },
+   "delta_hkd": 29,
+   "best_price": 1651,
    "has_water": true,
    "has_official": true
   },
@@ -53495,13 +52720,6 @@
     "stock": "現貨",
     "build_only": false,
     "others": [
-     {
-      "store": "SE Computer",
-      "store_short": "SE（散裝）",
-      "price_hkd": 2510,
-      "url": "https://secomputer.com.hk/products/61944",
-      "build_only": false
-     },
      {
       "store": "中田電腦 Centralfield",
       "store_short": "中田（散裝）",
@@ -55452,7 +54670,7 @@
    "model_key": "colorful:5060:oc+ultra",
    "part_number": null,
    "upc": null,
-   "title": "Colorful 七彩虹 iGame Geforce RTX 5060 Ultra DUO OC 8GB GDDR7 顯示卡超頻版",
+   "title": "Colorful iGame GeForce RTX5060 Ultra OC 8GB-V (CF-212600000088)",
    "spec": "RTX 5060",
    "filter_tags": null,
    "form_factor": null,
@@ -55472,13 +54690,6 @@
     "stock": "現貨",
     "build_only": false,
     "others": [
-     {
-      "store": "中田電腦 Centralfield",
-      "store_short": "中田",
-      "price_hkd": 4060,
-      "url": "https://centralfield.com/product/23788/colorful-igame-rtx-5060-ultra-duo-oc-8gb-gddr7",
-      "build_only": false
-     },
      {
       "store": "PC Plus",
       "store_short": "PC Plus",
@@ -55806,19 +55017,12 @@
    "water": null,
    "official": {
     "price_hkd": 4099,
-    "store": "未來科技 BUYMORE",
-    "store_short": "未來科技",
-    "url": "https://buymore.hk/shop/goods.php?id=45802",
+    "store": "飛馬 PEGASUS",
+    "store_short": "飛馬",
+    "url": "https://shop.pegasus.hk/products/227175/ASUS-華碩-Dual-GeForce-RTX-5060-OC-WHITE-8GB-顯示卡---3年保養",
     "stock": "現貨",
     "build_only": false,
     "others": [
-     {
-      "store": "飛馬 PEGASUS",
-      "store_short": "飛馬",
-      "price_hkd": 4099,
-      "url": "https://shop.pegasus.hk/products/227175/ASUS-華碩-Dual-GeForce-RTX-5060-OC-WHITE-8GB-顯示卡---3年保養",
-      "build_only": false
-     },
      {
       "store": "SE Computer",
       "store_short": "SE",
@@ -56429,6 +55633,13 @@
     "stock": "現貨",
     "build_only": false,
     "others": [
+     {
+      "store": "未來科技 BUYMORE",
+      "store_short": "未來科技",
+      "price_hkd": 4200,
+      "url": "https://buymore.hk/shop/goods.php?id=44769",
+      "build_only": false
+     },
      {
       "store": "PC Plus",
       "store_short": "PC Plus",
@@ -57632,7 +56843,7 @@
    "model_key": "inno3d:5060ti8:3x+oc",
    "part_number": null,
    "upc": null,
-   "title": "【RTX5060Ti 8GB】INNO3D RTX5060Ti X3 OC 8GB [黑色] [長: 300mm]",
+   "title": "INNO3D GeForce RTX 5060 Ti X3 8G OC 顯示卡",
    "spec": "RTX 5060 Ti 8GB",
    "filter_tags": null,
    "form_factor": null,
@@ -57651,15 +56862,7 @@
     "url": "https://shop.pegasus.hk/products/225299/INNO3D-GeForce-RTX-5060-Ti-X3-8G-OC-顯示卡---3年保養",
     "stock": "現貨",
     "build_only": false,
-    "others": [
-     {
-      "store": "未來科技 BUYMORE",
-      "store_short": "未來科技",
-      "price_hkd": 5100,
-      "url": "https://buymore.hk/shop/goods.php?id=44627",
-      "build_only": false
-     }
-    ]
+    "others": []
    },
    "delta_hkd": null,
    "best_price": 4799,
@@ -57835,13 +57038,6 @@
       "store_short": "SE",
       "price_hkd": 4999,
       "url": "https://secomputer.com.hk/products/57933",
-      "build_only": false
-     },
-     {
-      "store": "未來科技 BUYMORE",
-      "store_short": "未來科技",
-      "price_hkd": 5000,
-      "url": "https://buymore.hk/shop/goods.php?id=44771",
       "build_only": false
      },
      {
@@ -58211,48 +57407,6 @@
    "has_official": true
   },
   {
-   "id": "gpu|sapphire:9060xt16:oc+pulse",
-   "category": "gpu",
-   "cooler_kind": null,
-   "brand": "Sapphire",
-   "model_key": "sapphire:9060xt16:oc+pulse",
-   "part_number": null,
-   "upc": null,
-   "title": "SAPPHIRE 藍寶石 AMD Pulse Radeon RX 9060XT OC 16GB GDDR6 顯示卡雙風扇超頻版",
-   "spec": "RX 9060 XT 16GB",
-   "filter_tags": null,
-   "form_factor": null,
-   "has_wifi": null,
-   "ssd_capacity": null,
-   "ssd_interface": null,
-   "ram_capacity": null,
-   "image_url": "https://raw.githubusercontent.com/kwutwu/hkcompare-data/main/img/hk-04118b59e3fc05cd.webp",
-   "image": "img/hk-04118b59e3fc05cd.webp",
-   "image_fallback_url": "https://centralfield.com/Pimg/13454.webp",
-   "water": null,
-   "official": {
-    "price_hkd": 5180,
-    "store": "中田電腦 Centralfield",
-    "store_short": "中田",
-    "url": "https://centralfield.com/product/13454/sapphire-rx-9060xt-oc-16gb-gddr6",
-    "stock": "現貨",
-    "build_only": false,
-    "others": [
-     {
-      "store": "PC Plus",
-      "store_short": "PC Plus",
-      "price_hkd": 6499,
-      "url": "https://pc.plus/product/skuvgsap00009",
-      "build_only": false
-     }
-    ]
-   },
-   "delta_hkd": null,
-   "best_price": 5180,
-   "has_water": false,
-   "has_official": true
-  },
-  {
    "id": "gpu|amd:9070gre:",
    "category": "gpu",
    "cooler_kind": null,
@@ -58294,7 +57448,7 @@
    "model_key": "asus:5060ti8:dual+oc",
    "part_number": null,
    "upc": null,
-   "title": "【RTX5060Ti 8GB】ASUS DUAL RTX5060Ti OC 8GB【黑色】[長: 229mm]",
+   "title": "ASUS 華碩 Dual GeForce RTX 5060Ti OC 8GB GDDR7 顯示卡雙風扇超頻版",
    "spec": "RTX 5060 Ti 8GB",
    "filter_tags": null,
    "form_factor": null,
@@ -58314,13 +57468,6 @@
     "stock": "現貨",
     "build_only": false,
     "others": [
-     {
-      "store": "未來科技 BUYMORE",
-      "store_short": "未來科技",
-      "price_hkd": 5499,
-      "url": "https://buymore.hk/shop/goods.php?id=44294",
-      "build_only": false
-     },
      {
       "store": "中田電腦 Centralfield",
       "store_short": "中田",
@@ -58363,13 +57510,6 @@
     "stock": "現貨",
     "build_only": false,
     "others": [
-     {
-      "store": "未來科技 BUYMORE",
-      "store_short": "未來科技",
-      "price_hkd": 5450,
-      "url": "https://buymore.hk/shop/goods.php?id=47957",
-      "build_only": false
-     },
      {
       "store": "PC Plus",
       "store_short": "PC Plus",
@@ -58983,13 +58123,6 @@
     "build_only": false,
     "others": [
      {
-      "store": "未來科技 BUYMORE",
-      "store_short": "未來科技",
-      "price_hkd": 6150,
-      "url": "https://buymore.hk/shop/goods.php?id=44768",
-      "build_only": false
-     },
-     {
       "store": "飛馬 PEGASUS",
       "store_short": "飛馬",
       "price_hkd": 6499,
@@ -59489,13 +58622,6 @@
       "build_only": false
      },
      {
-      "store": "未來科技 BUYMORE",
-      "store_short": "未來科技",
-      "price_hkd": 7000,
-      "url": "https://buymore.hk/shop/goods.php?id=44283",
-      "build_only": false
-     },
-     {
       "store": "中田電腦 Centralfield",
       "store_short": "中田",
       "price_hkd": 7050,
@@ -59542,6 +58668,13 @@
       "store_short": "中田",
       "price_hkd": 6498,
       "url": "https://centralfield.com/product/17886/colorful-geforce-rtx-5060-ti-16gb-gaming-duo",
+      "build_only": false
+     },
+     {
+      "store": "未來科技 BUYMORE",
+      "store_short": "未來科技",
+      "price_hkd": 7000,
+      "url": "https://buymore.hk/shop/goods.php?id=47863",
       "build_only": false
      },
      {
@@ -59623,6 +58756,40 @@
    },
    "delta_hkd": null,
    "best_price": 6399,
+   "has_water": false,
+   "has_official": true
+  },
+  {
+   "id": "gpu|sapphire:9060xt16:nitro",
+   "category": "gpu",
+   "cooler_kind": null,
+   "brand": "Sapphire",
+   "model_key": "sapphire:9060xt16:nitro",
+   "part_number": null,
+   "upc": null,
+   "title": "【RX9060XT 16GB】SAPPHIRE NITRO+ RX9060XT 16GB [長: 300mm]",
+   "spec": "RX 9060 XT 16GB",
+   "filter_tags": null,
+   "form_factor": null,
+   "has_wifi": null,
+   "ssd_capacity": null,
+   "ssd_interface": null,
+   "ram_capacity": null,
+   "image_url": null,
+   "image": null,
+   "image_fallback_url": null,
+   "water": null,
+   "official": {
+    "price_hkd": 6400,
+    "store": "未來科技 BUYMORE",
+    "store_short": "未來科技",
+    "url": "https://buymore.hk/shop/goods.php?id=44912",
+    "stock": "現貨",
+    "build_only": false,
+    "others": []
+   },
+   "delta_hkd": null,
+   "best_price": 6400,
    "has_water": false,
    "has_official": true
   },
@@ -59745,6 +58912,40 @@
       "build_only": false
      }
     ]
+   },
+   "delta_hkd": null,
+   "best_price": 6499,
+   "has_water": false,
+   "has_official": true
+  },
+  {
+   "id": "gpu|sapphire:9060xt16:oc+pulse",
+   "category": "gpu",
+   "cooler_kind": null,
+   "brand": "Sapphire",
+   "model_key": "sapphire:9060xt16:oc+pulse",
+   "part_number": null,
+   "upc": null,
+   "title": "SAPPHIRE PULSE AMD Radeon™ RX 9060 XT OC 16GB",
+   "spec": "RX 9060 XT 16GB",
+   "filter_tags": null,
+   "form_factor": null,
+   "has_wifi": null,
+   "ssd_capacity": null,
+   "ssd_interface": null,
+   "ram_capacity": null,
+   "image_url": "https://raw.githubusercontent.com/kwutwu/hkcompare-data/main/img/hk-04118b59e3fc05cd.webp",
+   "image": "img/hk-04118b59e3fc05cd.webp",
+   "image_fallback_url": "https://centralfield.com/Pimg/13454.webp",
+   "water": null,
+   "official": {
+    "price_hkd": 6499,
+    "store": "PC Plus",
+    "store_short": "PC Plus",
+    "url": "https://pc.plus/product/skuvgsap00009",
+    "stock": "現貨",
+    "build_only": false,
+    "others": []
    },
    "delta_hkd": null,
    "best_price": 6499,
@@ -60668,6 +59869,13 @@
       "price_hkd": 7099,
       "url": "https://secomputer.com.hk/products/58437",
       "build_only": false
+     },
+     {
+      "store": "未來科技 BUYMORE",
+      "store_short": "未來科技",
+      "price_hkd": 7099,
+      "url": "https://buymore.hk/shop/goods.php?id=45077",
+      "build_only": false
      }
     ]
    },
@@ -61019,13 +60227,6 @@
       "price_hkd": 7650,
       "url": "https://centralfield.com/product/11582/inno3d-rtx-5070-x2-12gb-gddr7",
       "build_only": false
-     },
-     {
-      "store": "未來科技 BUYMORE",
-      "store_short": "未來科技",
-      "price_hkd": 8400,
-      "url": "https://buymore.hk/shop/goods.php?id=43920",
-      "build_only": false
      }
     ]
    },
@@ -61075,13 +60276,6 @@
       "price_hkd": 7910,
       "url": "https://centralfield.com/product/13042/asus-dual-geforce-rtx-5070-oc-12gb",
       "build_only": true
-     },
-     {
-      "store": "未來科技 BUYMORE",
-      "store_short": "未來科技",
-      "price_hkd": 7999,
-      "url": "https://buymore.hk/shop/goods.php?id=44586",
-      "build_only": false
      },
      {
       "store": "SE Computer",
@@ -61165,6 +60359,13 @@
       "price_hkd": 7500,
       "url": "https://buymore.hk/shop/goods.php?id=48027",
       "build_only": true
+     },
+     {
+      "store": "未來科技 BUYMORE",
+      "store_short": "未來科技",
+      "price_hkd": 8000,
+      "url": "https://buymore.hk/shop/goods.php?id=44377",
+      "build_only": false
      }
     ]
    },
@@ -61235,6 +60436,13 @@
     "stock": "現貨",
     "build_only": false,
     "others": [
+     {
+      "store": "未來科技 BUYMORE",
+      "store_short": "未來科技",
+      "price_hkd": 7680,
+      "url": "https://buymore.hk/shop/goods.php?id=46389",
+      "build_only": false
+     },
      {
       "store": "PC Plus",
       "store_short": "PC Plus",
@@ -61366,13 +60574,6 @@
       "price_hkd": 7999,
       "url": "https://centralfield.com/product/23795/gainward-geforce-rtx-5070-python-iii-12gb",
       "build_only": true
-     },
-     {
-      "store": "未來科技 BUYMORE",
-      "store_short": "未來科技",
-      "price_hkd": 7999,
-      "url": "https://buymore.hk/shop/goods.php?id=48016",
-      "build_only": false
      }
     ]
    },
@@ -62390,13 +61591,6 @@
       "build_only": false
      },
      {
-      "store": "未來科技 BUYMORE",
-      "store_short": "未來科技",
-      "price_hkd": 7950,
-      "url": "https://buymore.hk/shop/goods.php?id=44011",
-      "build_only": false
-     },
-     {
       "store": "PC Plus",
       "store_short": "PC Plus",
       "price_hkd": 8399,
@@ -62669,48 +61863,6 @@
       "store_short": "PC Plus",
       "price_hkd": 8699,
       "url": "https://pc.plus/product/skuvgcol00013",
-      "build_only": false
-     }
-    ]
-   },
-   "delta_hkd": null,
-   "best_price": 7850,
-   "has_water": false,
-   "has_official": true
-  },
-  {
-   "id": "gpu|powercolor:9070xt:hellhound",
-   "category": "gpu",
-   "cooler_kind": null,
-   "brand": "PowerColor",
-   "model_key": "powercolor:9070xt:hellhound",
-   "part_number": null,
-   "upc": null,
-   "title": "【RX9070XT】POWERCOLOR RX9070XT HELLHOUND 16GB [黑色] [長: 327mm]",
-   "spec": "RX 9070 XT",
-   "filter_tags": null,
-   "form_factor": null,
-   "has_wifi": null,
-   "ssd_capacity": null,
-   "ssd_interface": null,
-   "ram_capacity": null,
-   "image_url": null,
-   "image": null,
-   "image_fallback_url": null,
-   "water": null,
-   "official": {
-    "price_hkd": 7850,
-    "store": "未來科技 BUYMORE",
-    "store_short": "未來科技",
-    "url": "https://buymore.hk/shop/goods.php?id=44100",
-    "stock": "現貨",
-    "build_only": false,
-    "others": [
-     {
-      "store": "PC Plus",
-      "store_short": "PC Plus",
-      "price_hkd": 8299,
-      "url": "https://pc.plus/product/skuvgpoc00012",
       "build_only": false
      }
     ]
@@ -63030,13 +62182,6 @@
       "build_only": false
      },
      {
-      "store": "未來科技 BUYMORE",
-      "store_short": "未來科技",
-      "price_hkd": 8650,
-      "url": "https://buymore.hk/shop/goods.php?id=43936",
-      "build_only": false
-     },
-     {
       "store": "飛馬 PEGASUS",
       "store_short": "飛馬",
       "price_hkd": 8999,
@@ -63051,40 +62196,6 @@
       "build_only": false
      }
     ]
-   },
-   "delta_hkd": null,
-   "best_price": 7999,
-   "has_water": false,
-   "has_official": true
-  },
-  {
-   "id": "gpu|zotac:5070:amp+white",
-   "category": "gpu",
-   "cooler_kind": null,
-   "brand": "Zotac",
-   "model_key": "zotac:5070:amp+white",
-   "part_number": null,
-   "upc": null,
-   "title": "【RTX5070】ZOTAC RTX5070 AMP WHITE EDITION【白色】[長:304.4mm]",
-   "spec": "RTX 5070",
-   "filter_tags": null,
-   "form_factor": null,
-   "has_wifi": null,
-   "ssd_capacity": null,
-   "ssd_interface": null,
-   "ram_capacity": null,
-   "image_url": null,
-   "image": null,
-   "image_fallback_url": null,
-   "water": null,
-   "official": {
-    "price_hkd": 7999,
-    "store": "未來科技 BUYMORE",
-    "store_short": "未來科技",
-    "url": "https://buymore.hk/shop/goods.php?id=44353",
-    "stock": "現貨",
-    "build_only": false,
-    "others": []
    },
    "delta_hkd": null,
    "best_price": 7999,
@@ -63131,7 +62242,15 @@
     "url": "https://centralfield.com/product/11572/asus-prime-rtx-5070-oc-12gb",
     "stock": "現貨",
     "build_only": true,
-    "others": []
+    "others": [
+     {
+      "store": "未來科技 BUYMORE",
+      "store_short": "未來科技",
+      "price_hkd": 8399,
+      "url": "https://buymore.hk/shop/goods.php?id=43902",
+      "build_only": false
+     }
+    ]
    },
    "delta_hkd": 758,
    "best_price": 7292,
@@ -63380,6 +62499,40 @@
    "has_official": true
   },
   {
+   "id": "gpu|powercolor:9070xt:hellhound",
+   "category": "gpu",
+   "cooler_kind": null,
+   "brand": "PowerColor",
+   "model_key": "powercolor:9070xt:hellhound",
+   "part_number": null,
+   "upc": null,
+   "title": "PowerColor Hellhound AMD Radeon™ RX 9070 XT 16GB GDDR6",
+   "spec": "RX 9070 XT",
+   "filter_tags": null,
+   "form_factor": null,
+   "has_wifi": null,
+   "ssd_capacity": null,
+   "ssd_interface": null,
+   "ram_capacity": null,
+   "image_url": null,
+   "image": null,
+   "image_fallback_url": null,
+   "water": null,
+   "official": {
+    "price_hkd": 8299,
+    "store": "PC Plus",
+    "store_short": "PC Plus",
+    "url": "https://pc.plus/product/skuvgpoc00012",
+    "stock": "現貨",
+    "build_only": false,
+    "others": []
+   },
+   "delta_hkd": null,
+   "best_price": 8299,
+   "has_water": false,
+   "has_official": true
+  },
+  {
    "id": "gpu|sapphire:9070xt:gaming oc",
    "category": "gpu",
    "cooler_kind": null,
@@ -63510,7 +62663,7 @@
    "model_key": "asus:9070xt:oc+prime+white",
    "part_number": null,
    "upc": null,
-   "title": "【RX9070XT】ASUS PRIME RX9070XT OC 16GB【白色】[長: 312mm...",
+   "title": "ASUS 華碩 Prime Radeon RX 9070 XT OC White 16GB 顯示卡",
    "spec": "RX 9070 XT",
    "filter_tags": null,
    "form_factor": null,
@@ -63529,15 +62682,7 @@
     "url": "https://shop.pegasus.hk/products/227177/ASUS-華碩-Prime-Radeon-RX-9070-XT-OC-White-16GB-顯示卡---3年保養",
     "stock": "現貨",
     "build_only": false,
-    "others": [
-     {
-      "store": "未來科技 BUYMORE",
-      "store_short": "未來科技",
-      "price_hkd": 9099,
-      "url": "https://buymore.hk/shop/goods.php?id=45841",
-      "build_only": false
-     }
-    ]
+    "others": []
    },
    "delta_hkd": null,
    "best_price": 8499,
@@ -63901,6 +63046,13 @@
       "build_only": false
      },
      {
+      "store": "未來科技 BUYMORE",
+      "store_short": "未來科技",
+      "price_hkd": 9299,
+      "url": "https://buymore.hk/shop/goods.php?id=43965",
+      "build_only": false
+     },
+     {
       "store": "PC Plus",
       "store_short": "PC Plus",
       "price_hkd": 9399,
@@ -64059,6 +63211,13 @@
     "stock": "現貨",
     "build_only": false,
     "others": [
+     {
+      "store": "未來科技 BUYMORE",
+      "store_short": "未來科技",
+      "price_hkd": 8799,
+      "url": "https://buymore.hk/shop/goods.php?id=43967",
+      "build_only": false
+     },
      {
       "store": "飛馬 PEGASUS",
       "store_short": "飛馬",
@@ -65651,6 +64810,13 @@
       "build_only": false
      },
      {
+      "store": "未來科技 BUYMORE",
+      "store_short": "未來科技",
+      "price_hkd": 13999,
+      "url": "https://buymore.hk/shop/goods.php?id=43775",
+      "build_only": false
+     },
+     {
       "store": "SE Computer",
       "store_short": "SE",
       "price_hkd": 14999,
@@ -65837,76 +65003,6 @@
    "has_official": true
   },
   {
-   "id": "gpu|galax:5080:oc",
-   "category": "gpu",
-   "cooler_kind": null,
-   "brand": "GALAX",
-   "model_key": "galax:5080:oc",
-   "part_number": "58NZN6MDBBOC",
-   "upc": "4895147158174",
-   "title": "GALAX GeForce RTX5080 1-Click OC 16GB GDDR7 (GA-DCN-RTX5080-1CLICKOC-BK, 58NZN6MDBBOC)",
-   "spec": "RTX 5080",
-   "filter_tags": null,
-   "form_factor": null,
-   "has_wifi": null,
-   "ssd_capacity": null,
-   "ssd_interface": null,
-   "ram_capacity": null,
-   "image_url": "https://raw.githubusercontent.com/kwutwu/hkcompare-data/main/img/hk-b399d3fb37718529.webp",
-   "image": "img/hk-b399d3fb37718529.webp",
-   "image_fallback_url": "https://centralfield.com/Pimg/10569.webp",
-   "water": null,
-   "official": {
-    "price_hkd": 14000,
-    "store": "未來科技 BUYMORE",
-    "store_short": "未來科技",
-    "url": "https://buymore.hk/shop/goods.php?id=48022",
-    "stock": "現貨",
-    "build_only": true,
-    "others": [
-     {
-      "store": "未來科技 BUYMORE",
-      "store_short": "未來科技",
-      "price_hkd": 14800,
-      "url": "https://buymore.hk/shop/goods.php?id=43499",
-      "build_only": false
-     },
-     {
-      "store": "中田電腦 Centralfield",
-      "store_short": "中田",
-      "price_hkd": 14999,
-      "url": "https://centralfield.com/product/10569/galax-rtx-5080-1-click-oc-16gb-gddr7-sff-ready",
-      "build_only": true
-     },
-     {
-      "store": "Jumbo 珍寶電腦",
-      "store_short": "Jumbo",
-      "price_hkd": 15900,
-      "url": "https://www.jumbo-computer.com/zh-hk/products/galax-geforce-rtx-5080-1-click-oc-16gb-gddr7",
-      "build_only": false
-     },
-     {
-      "store": "飛馬 PEGASUS",
-      "store_short": "飛馬",
-      "price_hkd": 15999,
-      "url": "https://shop.pegasus.hk/products/223037/Galax-GeForce-RTX-5080-1-Click-OC-Black-16G-顯示卡---3年保養",
-      "build_only": true
-     },
-     {
-      "store": "SE Computer",
-      "store_short": "SE",
-      "price_hkd": 16880,
-      "url": "https://secomputer.com.hk/products/56200",
-      "build_only": false
-     }
-    ]
-   },
-   "delta_hkd": null,
-   "best_price": 14000,
-   "has_water": false,
-   "has_official": true
-  },
-  {
    "id": "gpu|gigabyte:5070ti:aorus+master",
    "category": "gpu",
    "cooler_kind": null,
@@ -66010,6 +65106,69 @@
     "stock": "現貨",
     "build_only": false,
     "others": []
+   },
+   "delta_hkd": null,
+   "best_price": 14999,
+   "has_water": false,
+   "has_official": true
+  },
+  {
+   "id": "gpu|galax:5080:oc",
+   "category": "gpu",
+   "cooler_kind": null,
+   "brand": "GALAX",
+   "model_key": "galax:5080:oc",
+   "part_number": "58NZN6MDBBOC",
+   "upc": "4895147158174",
+   "title": "GALAX GeForce RTX5080 1-Click OC 16GB GDDR7 (GA-DCN-RTX5080-1CLICKOC-BK, 58NZN6MDBBOC)",
+   "spec": "RTX 5080",
+   "filter_tags": null,
+   "form_factor": null,
+   "has_wifi": null,
+   "ssd_capacity": null,
+   "ssd_interface": null,
+   "ram_capacity": null,
+   "image_url": "https://raw.githubusercontent.com/kwutwu/hkcompare-data/main/img/hk-b399d3fb37718529.webp",
+   "image": "img/hk-b399d3fb37718529.webp",
+   "image_fallback_url": "https://centralfield.com/Pimg/10569.webp",
+   "water": null,
+   "official": {
+    "price_hkd": 14999,
+    "store": "中田電腦 Centralfield",
+    "store_short": "中田",
+    "url": "https://centralfield.com/product/10569/galax-rtx-5080-1-click-oc-16gb-gddr7-sff-ready",
+    "stock": "現貨",
+    "build_only": true,
+    "others": [
+     {
+      "store": "Jumbo 珍寶電腦",
+      "store_short": "Jumbo",
+      "price_hkd": 15900,
+      "url": "https://www.jumbo-computer.com/zh-hk/products/galax-geforce-rtx-5080-1-click-oc-16gb-gddr7",
+      "build_only": false
+     },
+     {
+      "store": "未來科技 BUYMORE",
+      "store_short": "未來科技",
+      "price_hkd": 15999,
+      "url": "https://buymore.hk/shop/goods.php?id=43499",
+      "build_only": false
+     },
+     {
+      "store": "飛馬 PEGASUS",
+      "store_short": "飛馬",
+      "price_hkd": 15999,
+      "url": "https://shop.pegasus.hk/products/223037/Galax-GeForce-RTX-5080-1-Click-OC-Black-16G-顯示卡---3年保養",
+      "build_only": true
+     },
+     {
+      "store": "SE Computer",
+      "store_short": "SE",
+      "price_hkd": 16880,
+      "url": "https://secomputer.com.hk/products/56200",
+      "build_only": false
+     }
+    ]
    },
    "delta_hkd": null,
    "best_price": 14999,
@@ -66527,7 +65686,15 @@
     "url": "https://secomputer.com.hk/products/63472",
     "stock": "現貨",
     "build_only": false,
-    "others": []
+    "others": [
+     {
+      "store": "未來科技 BUYMORE",
+      "store_short": "未來科技",
+      "price_hkd": 16999,
+      "url": "https://buymore.hk/shop/goods.php?id=47790",
+      "build_only": false
+     }
+    ]
    },
    "delta_hkd": null,
    "best_price": 15999,
@@ -66982,6 +66149,13 @@
     "stock": "現貨",
     "build_only": true,
     "others": [
+     {
+      "store": "未來科技 BUYMORE",
+      "store_short": "未來科技",
+      "price_hkd": 18299,
+      "url": "https://buymore.hk/shop/goods.php?id=46497",
+      "build_only": false
+     },
      {
       "store": "飛馬 PEGASUS",
       "store_short": "飛馬",
@@ -69154,7 +68328,7 @@
    "model_key": "mobo:asrock:B650:mATX:b650m-pro-x3d-wifi:ddr5:wifi:",
    "part_number": null,
    "upc": null,
-   "title": "ASRock 華擎 B650M Pro X3D WiFi Micro-ATX 主機板 (DDR5)",
+   "title": "ASRock 華擎 B650M Pro X3D WiFi Micro-ATX 主機板 [B650 / 主流商務 / PCIe 5.0 / DDR5 / Wi-Fi 6E + …",
    "spec": "B650",
    "filter_tags": null,
    "form_factor": "M-ATX",
@@ -69173,7 +68347,15 @@
     "url": "https://shop.pegasus.hk/products/235491/ASRock-華擎-B650M-Pro-X3D-WiFi-Micro-ATX-主機板-DDR5---3年保養",
     "stock": "現貨",
     "build_only": false,
-    "others": []
+    "others": [
+     {
+      "store": "中田電腦 Centralfield",
+      "store_short": "中田",
+      "price_hkd": 898,
+      "url": "https://centralfield.com/product/20795/asrock-b650m-pro-x3d-wifi-matx",
+      "build_only": false
+     }
+    ]
    },
    "delta_hkd": null,
    "best_price": 599,
@@ -70074,40 +69256,6 @@
     "store": "SE Computer",
     "store_short": "SE",
     "url": "https://secomputer.com.hk/products/35079",
-    "stock": "現貨",
-    "build_only": false,
-    "others": []
-   },
-   "delta_hkd": null,
-   "best_price": 780,
-   "has_water": false,
-   "has_official": true
-  },
-  {
-   "id": "mobo|mobo:colorful:B850:mATX:b850m:ddr5:wifi:",
-   "category": "mobo",
-   "cooler_kind": null,
-   "brand": "Colorful",
-   "model_key": "mobo:colorful:B850:mATX:b850m:ddr5:wifi:",
-   "part_number": null,
-   "upc": null,
-   "title": "Colorful Battle AX B850M-T WiFi V14 Micro-ATX 七彩虹主機板 (DDR5/Wi-Fi 6E/藍牙/AM5)",
-   "spec": "B850",
-   "filter_tags": null,
-   "form_factor": "M-ATX",
-   "has_wifi": true,
-   "ssd_capacity": null,
-   "ssd_interface": null,
-   "ram_capacity": null,
-   "image_url": "https://raw.githubusercontent.com/kwutwu/hkcompare-data/main/img/hk-2bf6544b40049a9c.webp",
-   "image": "img/hk-2bf6544b40049a9c.webp",
-   "image_fallback_url": "https://centralfield.com/Pimg/19492.webp",
-   "water": null,
-   "official": {
-    "price_hkd": 780,
-    "store": "中田電腦 Centralfield",
-    "store_short": "中田",
-    "url": "https://centralfield.com/product/19492/colorful-battle-ax-b850m-t-wifi-v14-matx-motherboard",
     "stock": "現貨",
     "build_only": false,
     "others": []
@@ -71667,6 +70815,13 @@
       "price_hkd": 1099,
       "url": "https://shop.pegasus.hk/products/224956/ASUS-華碩-B850M-AYW-GAMING-WIFI-主機板-DDR5---3年保養",
       "build_only": false
+     },
+     {
+      "store": "未來科技 BUYMORE",
+      "store_short": "未來科技",
+      "price_hkd": 1120,
+      "url": "https://buymore.hk/shop/goods.php?id=44546",
+      "build_only": false
      }
     ]
    },
@@ -72833,40 +71988,6 @@
    "has_official": true
   },
   {
-   "id": "mobo|mobo:sapphire:B850:mATX:b850m-nitro-wifi:ddr5:wifi:",
-   "category": "mobo",
-   "cooler_kind": null,
-   "brand": "Sapphire",
-   "model_key": "mobo:sapphire:B850:mATX:b850m-nitro-wifi:ddr5:wifi:",
-   "part_number": null,
-   "upc": null,
-   "title": "SAPPHIRE 藍寶石 B850M NITRO+ WiFi Micro-ATX 主機板 (DDR5 x4/Wi-Fi/藍牙/AM5)",
-   "spec": "B850",
-   "filter_tags": null,
-   "form_factor": "M-ATX",
-   "has_wifi": true,
-   "ssd_capacity": null,
-   "ssd_interface": null,
-   "ram_capacity": null,
-   "image_url": "https://raw.githubusercontent.com/kwutwu/hkcompare-data/main/img/hk-47c42a629bf62bee.webp",
-   "image": "img/hk-47c42a629bf62bee.webp",
-   "image_fallback_url": "https://centralfield.com/Pimg/15027.webp",
-   "water": null,
-   "official": {
-    "price_hkd": 1299,
-    "store": "中田電腦 Centralfield",
-    "store_short": "中田",
-    "url": "https://centralfield.com/product/15027/sapphire-b850m-nitro-wifi-micro-atx-motherboard",
-    "stock": "現貨",
-    "build_only": false,
-    "others": []
-   },
-   "delta_hkd": null,
-   "best_price": 1299,
-   "has_water": false,
-   "has_official": true
-  },
-  {
    "id": "mobo|mobo:msi:B850:mATX:pro-b850m-p-wifi:ddr5:wifi:",
    "category": "mobo",
    "cooler_kind": null,
@@ -73659,40 +72780,6 @@
    "has_official": true
   },
   {
-   "id": "mobo|mobo:gigabyte:B850:mATX:b850m-aorus-stealth-ice:ddr5:nowifi:",
-   "category": "mobo",
-   "cooler_kind": null,
-   "brand": "Gigabyte",
-   "model_key": "mobo:gigabyte:B850:mATX:b850m-aorus-stealth-ice:ddr5:nowifi:",
-   "part_number": null,
-   "upc": null,
-   "title": "GIGABYTE 技嘉 B850M AORUS STEALTH ICE MATX 主機板 (DDR5)",
-   "spec": "B850",
-   "filter_tags": null,
-   "form_factor": "M-ATX",
-   "has_wifi": false,
-   "ssd_capacity": null,
-   "ssd_interface": null,
-   "ram_capacity": null,
-   "image_url": "https://raw.githubusercontent.com/kwutwu/hkcompare-data/main/img/hk-ab700aa3df78b826.png",
-   "image": "img/hk-ab700aa3df78b826.png",
-   "image_fallback_url": "https://pegasus.hk/cdn-cgi/imagedelivery/gTpMHUmncPYPe7GoYL67Ag/0f2a2021-a8cb-4b5b-d2f2-dc35f07d1d00/public",
-   "water": null,
-   "official": {
-    "price_hkd": 1549,
-    "store": "飛馬 PEGASUS",
-    "store_short": "飛馬",
-    "url": "https://shop.pegasus.hk/products/233479/GIGABYTE-技嘉-B850M-AORUS-STEALTH-ICE-MATX-主機板-DDR5---3-年-網上登記延長至-5-年保養",
-    "stock": "現貨",
-    "build_only": false,
-    "others": []
-   },
-   "delta_hkd": null,
-   "best_price": 1549,
-   "has_water": false,
-   "has_official": true
-  },
-  {
    "id": "mobo|mobo:asus:B860:?:prime-b860-plus-wifi-csm:ddr5:wifi:",
    "category": "mobo",
    "cooler_kind": null,
@@ -74054,13 +73141,6 @@
       "store_short": "Jumbo",
       "price_hkd": 1600,
       "url": "https://www.jumbo-computer.com/zh-hk/products/asus-tuf-gaming-b850m-e-wifi-ddr5-socket-am5-matx-motherboard",
-      "build_only": false
-     },
-     {
-      "store": "未來科技 BUYMORE",
-      "store_short": "未來科技",
-      "price_hkd": 1620,
-      "url": "https://buymore.hk/shop/goods.php?id=46204",
       "build_only": false
      },
      {
@@ -76875,88 +75955,6 @@
    "has_official": true
   },
   {
-   "id": "mobo|mobo:msi:B850:ATX:mag-b850-tomahawk-max-wifi-ii:ddr5:wifi:",
-   "category": "mobo",
-   "cooler_kind": null,
-   "brand": "MSI",
-   "model_key": "mobo:msi:B850:ATX:mag-b850-tomahawk-max-wifi-ii:ddr5:wifi:",
-   "part_number": null,
-   "upc": null,
-   "title": "MSI 微星 MAG B850 TOMAHAWK MAX WIFI II ATX 主機板 [B850 / 戰斧導彈主流電競 / PCIe 5.0 / DDR5 / Wi-Fi…",
-   "spec": "B850",
-   "filter_tags": null,
-   "form_factor": "ATX",
-   "has_wifi": true,
-   "ssd_capacity": null,
-   "ssd_interface": null,
-   "ram_capacity": null,
-   "image_url": "https://raw.githubusercontent.com/kwutwu/hkcompare-data/main/img/hk-9443caed260d8e61.webp",
-   "image": "img/hk-9443caed260d8e61.webp",
-   "image_fallback_url": "https://cdn.secomputer.com.hk/uploads/products/cover/thumb_ca6240348f0ea385e7f2b595fd45d679.webp",
-   "water": {
-    "price_hkd": 2313,
-    "source": "amazon",
-    "marketplace": "西班牙 Amazon",
-    "marketplace_code": "ES",
-    "domain": "amazon.es",
-    "asin": "B0GPD5XHFW",
-    "sku": null,
-    "url": "https://www.amazon.es/dp/B0GPD5XHFW",
-    "stock": "In stock",
-    "note": "產品頁估算：貨價＋香港運費 × 匯率 × 1.02；未經結帳核實，未獨立核實 VAT／進口稅；無自行扣 VAT",
-    "match_by": "reviewed exact catalog identity; Europe sidecar ES-B0GPD5XHFW",
-    "others": [
-     {
-      "price_hkd": 2353,
-      "source": "amazon",
-      "marketplace": "德國 Amazon",
-      "marketplace_code": "DE",
-      "domain": "amazon.de",
-      "asin": "B0GPD5XHFW",
-      "sku": null,
-      "url": "https://www.amazon.de/dp/B0GPD5XHFW",
-      "stock": "In stock",
-      "note": "產品頁估算：貨價＋香港運費 × 匯率 × 1.02；未經結帳核實，未獨立核實 VAT／進口稅；無自行扣 VAT。德國站頁面顯示港幣，並非已確認原生 EUR／GBP",
-      "match_by": "reviewed exact catalog identity; Europe sidecar DE-B0GPD5XHFW"
-     },
-     {
-      "price_hkd": 2722,
-      "source": "amazon",
-      "marketplace": "意大利 Amazon",
-      "marketplace_code": "IT",
-      "domain": "amazon.it",
-      "asin": "B0GPD5XHFW",
-      "sku": null,
-      "url": "https://www.amazon.it/dp/B0GPD5XHFW",
-      "stock": "In stock",
-      "note": "產品頁估算：貨價＋香港運費 × 匯率 × 1.02；未經結帳核實，未獨立核實 VAT／進口稅；無自行扣 VAT",
-      "match_by": "reviewed exact catalog identity; Europe sidecar IT-B0GPD5XHFW"
-     }
-    ]
-   },
-   "official": {
-    "price_hkd": 2099,
-    "store": "SE Computer",
-    "store_short": "SE",
-    "url": "https://secomputer.com.hk/products/61800",
-    "stock": "現貨",
-    "build_only": false,
-    "others": [
-     {
-      "store": "中田電腦 Centralfield",
-      "store_short": "中田",
-      "price_hkd": 2150,
-      "url": "https://centralfield.com/product/20369/msi-b850-tomahawk-max-wifi-ii-atx-motherboard",
-      "build_only": false
-     }
-    ]
-   },
-   "delta_hkd": -214,
-   "best_price": 2099,
-   "has_water": true,
-   "has_official": true
-  },
-  {
    "id": "mobo|mobo:msi:X870:ATX:mag-x870e-gaming-max-wifi:ddr5:wifi:",
    "category": "mobo",
    "cooler_kind": null,
@@ -77257,6 +76255,80 @@
    "delta_hkd": null,
    "best_price": 2150,
    "has_water": false,
+   "has_official": true
+  },
+  {
+   "id": "mobo|mobo:msi:B850:ATX:mag-b850-tomahawk-max-wifi-ii:ddr5:wifi:",
+   "category": "mobo",
+   "cooler_kind": null,
+   "brand": "MSI",
+   "model_key": "mobo:msi:B850:ATX:mag-b850-tomahawk-max-wifi-ii:ddr5:wifi:",
+   "part_number": null,
+   "upc": null,
+   "title": "MSI 微星 MAG B850 TOMAHAWK MAX WIFI II ATX 主機板 [B850 / 戰斧導彈主流電競 / PCIe 5.0 / DDR5 / Wi-Fi…",
+   "spec": "B850",
+   "filter_tags": null,
+   "form_factor": "ATX",
+   "has_wifi": true,
+   "ssd_capacity": null,
+   "ssd_interface": null,
+   "ram_capacity": null,
+   "image_url": "https://raw.githubusercontent.com/kwutwu/hkcompare-data/main/img/hk-9443caed260d8e61.webp",
+   "image": "img/hk-9443caed260d8e61.webp",
+   "image_fallback_url": "https://cdn.secomputer.com.hk/uploads/products/cover/thumb_ca6240348f0ea385e7f2b595fd45d679.webp",
+   "water": {
+    "price_hkd": 2313,
+    "source": "amazon",
+    "marketplace": "西班牙 Amazon",
+    "marketplace_code": "ES",
+    "domain": "amazon.es",
+    "asin": "B0GPD5XHFW",
+    "sku": null,
+    "url": "https://www.amazon.es/dp/B0GPD5XHFW",
+    "stock": "In stock",
+    "note": "產品頁估算：貨價＋香港運費 × 匯率 × 1.02；未經結帳核實，未獨立核實 VAT／進口稅；無自行扣 VAT",
+    "match_by": "reviewed exact catalog identity; Europe sidecar ES-B0GPD5XHFW",
+    "others": [
+     {
+      "price_hkd": 2353,
+      "source": "amazon",
+      "marketplace": "德國 Amazon",
+      "marketplace_code": "DE",
+      "domain": "amazon.de",
+      "asin": "B0GPD5XHFW",
+      "sku": null,
+      "url": "https://www.amazon.de/dp/B0GPD5XHFW",
+      "stock": "In stock",
+      "note": "產品頁估算：貨價＋香港運費 × 匯率 × 1.02；未經結帳核實，未獨立核實 VAT／進口稅；無自行扣 VAT。德國站頁面顯示港幣，並非已確認原生 EUR／GBP",
+      "match_by": "reviewed exact catalog identity; Europe sidecar DE-B0GPD5XHFW"
+     },
+     {
+      "price_hkd": 2722,
+      "source": "amazon",
+      "marketplace": "意大利 Amazon",
+      "marketplace_code": "IT",
+      "domain": "amazon.it",
+      "asin": "B0GPD5XHFW",
+      "sku": null,
+      "url": "https://www.amazon.it/dp/B0GPD5XHFW",
+      "stock": "In stock",
+      "note": "產品頁估算：貨價＋香港運費 × 匯率 × 1.02；未經結帳核實，未獨立核實 VAT／進口稅；無自行扣 VAT",
+      "match_by": "reviewed exact catalog identity; Europe sidecar IT-B0GPD5XHFW"
+     }
+    ]
+   },
+   "official": {
+    "price_hkd": 2150,
+    "store": "中田電腦 Centralfield",
+    "store_short": "中田",
+    "url": "https://centralfield.com/product/20369/msi-b850-tomahawk-max-wifi-ii-atx-motherboard",
+    "stock": "現貨",
+    "build_only": false,
+    "others": []
+   },
+   "delta_hkd": -163,
+   "best_price": 2150,
+   "has_water": true,
    "has_official": true
   },
   {
@@ -79116,6 +78188,13 @@
     "build_only": false,
     "others": [
      {
+      "store": "未來科技 BUYMORE",
+      "store_short": "未來科技",
+      "price_hkd": 2750,
+      "url": "https://buymore.hk/shop/goods.php?id=46875",
+      "build_only": false
+     },
+     {
       "store": "SE Computer",
       "store_short": "SE",
       "price_hkd": 2780,
@@ -80120,13 +79199,6 @@
       "store_short": "飛馬",
       "price_hkd": 3280,
       "url": "https://shop.pegasus.hk/products/223335/ASUS-華碩-ROG-STRIX-B850-E-GAMING-WIFI-ATX-主機板-DDR5---3年保養",
-      "build_only": false
-     },
-     {
-      "store": "未來科技 BUYMORE",
-      "store_short": "未來科技",
-      "price_hkd": 3290,
-      "url": "https://buymore.hk/shop/goods.php?id=43175",
       "build_only": false
      },
      {
@@ -82460,6 +81532,63 @@
    "has_official": false
   },
   {
+   "id": "mobo|mobo:asus:B760:ATX:prime-b760-plus:ddr4:nowifi:|water",
+   "category": "mobo",
+   "cooler_kind": null,
+   "brand": "ASUS",
+   "model_key": "mobo:asus:B760:ATX:prime-b760-plus:ddr4:nowifi:",
+   "part_number": null,
+   "upc": null,
+   "title": "ASUS PRIME B760-PLUS D4 Intel 14th/13th/12th Generation CPU Compatible with LGA1700 B760 DDR4 ATX Motherboard",
+   "spec": "B760（DDR4）",
+   "filter_tags": [
+    "B760",
+    "DDR4",
+    "B760-DDR4"
+   ],
+   "form_factor": "ATX",
+   "has_wifi": false,
+   "ssd_capacity": null,
+   "ssd_interface": null,
+   "ram_capacity": null,
+   "image_url": "https://raw.githubusercontent.com/kwutwu/hkcompare-data/main/img/B0BQH92RQS.jpg",
+   "image": "img/B0BQH92RQS.jpg",
+   "image_fallback_url": "https://m.media-amazon.com/images/I/61fOx1+PsML._AC_SL1000_.jpg",
+   "water": {
+    "price_hkd": 760,
+    "source": "amazon",
+    "marketplace": "日本 Amazon",
+    "marketplace_code": "JP",
+    "domain": "amazon.co.jp",
+    "asin": "B0BQH92RQS",
+    "sku": null,
+    "url": "https://www.amazon.co.jp/dp/B0BQH92RQS",
+    "stock": "In stock",
+    "note": "已含運費 + 2%",
+    "match_by": "model key mobo:asus:B760:ATX:prime-b760-plus:ddr4:nowifi:",
+    "others": [
+     {
+      "price_hkd": 972,
+      "source": "amazon",
+      "marketplace": "西班牙 Amazon",
+      "marketplace_code": "ES",
+      "domain": "amazon.es",
+      "asin": "B0BNQDVLGN",
+      "sku": null,
+      "url": "https://www.amazon.es/dp/B0BNQDVLGN",
+      "stock": "In stock",
+      "note": "產品頁估算：貨價＋香港運費 × 匯率 × 1.02；未經結帳核實，未獨立核實 VAT／進口稅；無自行扣 VAT",
+      "match_by": "reviewed exact catalog identity; Europe sidecar ES-B0BNQDVLGN"
+     }
+    ]
+   },
+   "official": null,
+   "delta_hkd": null,
+   "best_price": 760,
+   "has_water": true,
+   "has_official": false
+  },
+  {
    "id": "mobo|mobo:asrock:B860:ATX:b860-pro-rs-wifi:ddr5:wifi:|water",
    "category": "mobo",
    "cooler_kind": null,
@@ -82620,63 +81749,6 @@
    "official": null,
    "delta_hkd": null,
    "best_price": 965,
-   "has_water": true,
-   "has_official": false
-  },
-  {
-   "id": "mobo|mobo:asus:B760:ATX:prime-b760-plus:ddr4:nowifi:|water",
-   "category": "mobo",
-   "cooler_kind": null,
-   "brand": "ASUS",
-   "model_key": "mobo:asus:B760:ATX:prime-b760-plus:ddr4:nowifi:",
-   "part_number": null,
-   "upc": null,
-   "title": "ASUS PRIME B760-PLUS D4 Intel 14th/13th/12th Generation CPU Compatible with LGA1700 B760 DDR4 ATX Motherboard",
-   "spec": "B760（DDR4）",
-   "filter_tags": [
-    "B760",
-    "DDR4",
-    "B760-DDR4"
-   ],
-   "form_factor": "ATX",
-   "has_wifi": false,
-   "ssd_capacity": null,
-   "ssd_interface": null,
-   "ram_capacity": null,
-   "image_url": "https://raw.githubusercontent.com/kwutwu/hkcompare-data/main/img/B0BQH92RQS.jpg",
-   "image": "img/B0BQH92RQS.jpg",
-   "image_fallback_url": "https://m.media-amazon.com/images/I/61fOx1+PsML._AC_SL1000_.jpg",
-   "water": {
-    "price_hkd": 760,
-    "source": "amazon",
-    "marketplace": "日本 Amazon",
-    "marketplace_code": "JP",
-    "domain": "amazon.co.jp",
-    "asin": "B0BQH92RQS",
-    "sku": null,
-    "url": "https://www.amazon.co.jp/dp/B0BQH92RQS",
-    "stock": "In stock",
-    "note": "已含運費 + 2%",
-    "match_by": "model key mobo:asus:B760:ATX:prime-b760-plus:ddr4:nowifi:",
-    "others": [
-     {
-      "price_hkd": 972,
-      "source": "amazon",
-      "marketplace": "西班牙 Amazon",
-      "marketplace_code": "ES",
-      "domain": "amazon.es",
-      "asin": "B0BNQDVLGN",
-      "sku": null,
-      "url": "https://www.amazon.es/dp/B0BNQDVLGN",
-      "stock": "In stock",
-      "note": "產品頁估算：貨價＋香港運費 × 匯率 × 1.02；未經結帳核實，未獨立核實 VAT／進口稅；無自行扣 VAT",
-      "match_by": "reviewed exact catalog identity; Europe sidecar ES-B0BNQDVLGN"
-     }
-    ]
-   },
-   "official": null,
-   "delta_hkd": null,
-   "best_price": 760,
    "has_water": true,
    "has_official": false
   },
@@ -83098,72 +82170,6 @@
    "has_official": false
   },
   {
-   "id": "mobo|mobo:asus:B850:ATX:rog-strix-b850a-gaming-wifi:ddr5:wifi:white",
-   "category": "mobo",
-   "cooler_kind": null,
-   "brand": "ASUS",
-   "model_key": "mobo:asus:B850:ATX:rog-strix-b850a-gaming-wifi:ddr5:wifi:white",
-   "part_number": null,
-   "upc": null,
-   "title": "ASUS 華碩 ROG STRIX B850-A GAMING WIFI ATX 白色主機板 (DDR5)",
-   "spec": "B850",
-   "filter_tags": null,
-   "form_factor": "ATX",
-   "has_wifi": true,
-   "ssd_capacity": null,
-   "ssd_interface": null,
-   "ram_capacity": null,
-   "image_url": "https://raw.githubusercontent.com/kwutwu/hkcompare-data/main/img/hk-14257aedf93f4b40.jpg",
-   "image": "img/hk-14257aedf93f4b40.jpg",
-   "image_fallback_url": "https://pegasus.hk/cdn-cgi/imagedelivery/gTpMHUmncPYPe7GoYL67Ag/3e2ce0d0-c6b8-440b-17a3-d73b4f79df00/public",
-   "water": {
-    "price_hkd": 1901,
-    "source": "amazon",
-    "marketplace": "德國 Amazon",
-    "marketplace_code": "DE",
-    "domain": "amazon.de",
-    "asin": "B0DP5FBV4P",
-    "sku": null,
-    "url": "https://www.amazon.de/dp/B0DP5FBV4P",
-    "stock": "In stock",
-    "note": "產品頁估算：貨價＋香港運費 × 匯率 × 1.02；未經結帳核實，未獨立核實 VAT／進口稅；無自行扣 VAT。德國站頁面顯示港幣，並非已確認原生 EUR／GBP",
-    "match_by": "reviewed exact catalog identity; Europe sidecar DE-B0DP5FBV4P",
-    "others": [
-     {
-      "price_hkd": 1978,
-      "source": "amazon",
-      "marketplace": "西班牙 Amazon",
-      "marketplace_code": "ES",
-      "domain": "amazon.es",
-      "asin": "B0DP5FBV4P",
-      "sku": null,
-      "url": "https://www.amazon.es/dp/B0DP5FBV4P",
-      "stock": "In stock",
-      "note": "產品頁估算：貨價＋香港運費 × 匯率 × 1.02；未經結帳核實，未獨立核實 VAT／進口稅；無自行扣 VAT",
-      "match_by": "reviewed exact catalog identity; Europe sidecar ES-B0DP5FBV4P"
-     },
-     {
-      "price_hkd": 2064,
-      "source": "amazon",
-      "marketplace": "意大利 Amazon",
-      "marketplace_code": "IT",
-      "domain": "amazon.it",
-      "asin": "B0DP5FBV4P",
-      "sku": null,
-      "url": "https://www.amazon.it/dp/B0DP5FBV4P",
-      "stock": "In stock",
-      "note": "產品頁估算：貨價＋香港運費 × 匯率 × 1.02；未經結帳核實，未獨立核實 VAT／進口稅；無自行扣 VAT",
-      "match_by": "reviewed exact catalog identity; Europe sidecar IT-B0DP5FBV4P"
-     }
-    ]
-   },
-   "official": null,
-   "delta_hkd": null,
-   "best_price": 1901,
-   "has_water": true,
-   "has_official": false
-  },
-  {
    "id": "mobo|mobo:msi:Z890:?:pro-z890s-wifi-pz:ddr5:wifi:|water",
    "category": "mobo",
    "cooler_kind": null,
@@ -83238,6 +82244,72 @@
    "official": null,
    "delta_hkd": null,
    "best_price": 1879,
+   "has_water": true,
+   "has_official": false
+  },
+  {
+   "id": "mobo|mobo:asus:B850:ATX:rog-strix-b850a-gaming-wifi:ddr5:wifi:white",
+   "category": "mobo",
+   "cooler_kind": null,
+   "brand": "ASUS",
+   "model_key": "mobo:asus:B850:ATX:rog-strix-b850a-gaming-wifi:ddr5:wifi:white",
+   "part_number": null,
+   "upc": null,
+   "title": "ASUS 華碩 ROG STRIX B850-A GAMING WIFI ATX 白色主機板 (DDR5)",
+   "spec": "B850",
+   "filter_tags": null,
+   "form_factor": "ATX",
+   "has_wifi": true,
+   "ssd_capacity": null,
+   "ssd_interface": null,
+   "ram_capacity": null,
+   "image_url": "https://raw.githubusercontent.com/kwutwu/hkcompare-data/main/img/hk-14257aedf93f4b40.jpg",
+   "image": "img/hk-14257aedf93f4b40.jpg",
+   "image_fallback_url": "https://pegasus.hk/cdn-cgi/imagedelivery/gTpMHUmncPYPe7GoYL67Ag/3e2ce0d0-c6b8-440b-17a3-d73b4f79df00/public",
+   "water": {
+    "price_hkd": 1901,
+    "source": "amazon",
+    "marketplace": "德國 Amazon",
+    "marketplace_code": "DE",
+    "domain": "amazon.de",
+    "asin": "B0DP5FBV4P",
+    "sku": null,
+    "url": "https://www.amazon.de/dp/B0DP5FBV4P",
+    "stock": "In stock",
+    "note": "產品頁估算：貨價＋香港運費 × 匯率 × 1.02；未經結帳核實，未獨立核實 VAT／進口稅；無自行扣 VAT。德國站頁面顯示港幣，並非已確認原生 EUR／GBP",
+    "match_by": "reviewed exact catalog identity; Europe sidecar DE-B0DP5FBV4P",
+    "others": [
+     {
+      "price_hkd": 1978,
+      "source": "amazon",
+      "marketplace": "西班牙 Amazon",
+      "marketplace_code": "ES",
+      "domain": "amazon.es",
+      "asin": "B0DP5FBV4P",
+      "sku": null,
+      "url": "https://www.amazon.es/dp/B0DP5FBV4P",
+      "stock": "In stock",
+      "note": "產品頁估算：貨價＋香港運費 × 匯率 × 1.02；未經結帳核實，未獨立核實 VAT／進口稅；無自行扣 VAT",
+      "match_by": "reviewed exact catalog identity; Europe sidecar ES-B0DP5FBV4P"
+     },
+     {
+      "price_hkd": 2064,
+      "source": "amazon",
+      "marketplace": "意大利 Amazon",
+      "marketplace_code": "IT",
+      "domain": "amazon.it",
+      "asin": "B0DP5FBV4P",
+      "sku": null,
+      "url": "https://www.amazon.it/dp/B0DP5FBV4P",
+      "stock": "In stock",
+      "note": "產品頁估算：貨價＋香港運費 × 匯率 × 1.02；未經結帳核實，未獨立核實 VAT／進口稅；無自行扣 VAT",
+      "match_by": "reviewed exact catalog identity; Europe sidecar IT-B0DP5FBV4P"
+     }
+    ]
+   },
+   "official": null,
+   "delta_hkd": null,
+   "best_price": 1901,
    "has_water": true,
    "has_official": false
   },
@@ -85809,40 +84881,6 @@
    "has_official": true
   },
   {
-   "id": "psu|psu:asus:650:prime:bronze:black",
-   "category": "psu",
-   "cooler_kind": null,
-   "brand": "ASUS",
-   "model_key": "psu:asus:650:prime:bronze:black",
-   "part_number": null,
-   "upc": null,
-   "title": "【650W銅牌】ASUS PRIME 650W【黑色】",
-   "spec": "650W",
-   "filter_tags": null,
-   "form_factor": null,
-   "has_wifi": null,
-   "ssd_capacity": null,
-   "ssd_interface": null,
-   "ram_capacity": null,
-   "image_url": null,
-   "image": null,
-   "image_fallback_url": null,
-   "water": null,
-   "official": {
-    "price_hkd": 490,
-    "store": "未來科技 BUYMORE",
-    "store_short": "未來科技",
-    "url": "https://buymore.hk/shop/goods.php?id=44366",
-    "stock": "現貨",
-    "build_only": false,
-    "others": []
-   },
-   "delta_hkd": null,
-   "best_price": 490,
-   "has_water": false,
-   "has_official": true
-  },
-  {
    "id": "psu|psu:corsair:650:cx650:gold:white",
    "category": "psu",
    "cooler_kind": null,
@@ -86223,40 +85261,6 @@
     "store": "Jumbo 珍寶電腦",
     "store_short": "Jumbo",
     "url": "https://www.jumbo-computer.com/zh-hk/products/thermalright-850w-kg850-pcie-5-1-atx-3-1-80plus-gold-full-modular-power-supply-tr-kg850",
-    "stock": "現貨",
-    "build_only": false,
-    "others": []
-   },
-   "delta_hkd": null,
-   "best_price": 499,
-   "has_water": false,
-   "has_official": true
-  },
-  {
-   "id": "psu|psu:thermalright:850:利民.kg.金牌全模組黑色火牛.原生:gold:black",
-   "category": "psu",
-   "cooler_kind": null,
-   "brand": "Thermalright",
-   "model_key": "psu:thermalright:850:利民.kg.金牌全模組黑色火牛.原生:gold:black",
-   "part_number": null,
-   "upc": null,
-   "title": "Thermalright 利民 KG-850 850W 金牌全模組黑色火牛 ATX3.1 80+ Gold PCIe5.1 原生12V-2x6 全黑線 7年保 (KG-850)",
-   "spec": "850W",
-   "filter_tags": null,
-   "form_factor": null,
-   "has_wifi": null,
-   "ssd_capacity": null,
-   "ssd_interface": null,
-   "ram_capacity": null,
-   "image_url": "https://centralfield.com/Pimg/12755.webp",
-   "image": "https://centralfield.com/Pimg/12755.webp",
-   "image_fallback_url": "https://centralfield.com/Pimg/12755.webp",
-   "water": null,
-   "official": {
-    "price_hkd": 499,
-    "store": "中田電腦 Centralfield",
-    "store_short": "中田",
-    "url": "https://centralfield.com/product/12755/thermalright-kg-850-850w-atx3-1-gold-psu",
     "stock": "現貨",
     "build_only": false,
     "others": []
@@ -87601,40 +86605,6 @@
    "has_official": true
   },
   {
-   "id": "psu|psu:pccooler:850:超頻三.kn850.全模組火牛.12v:gold:",
-   "category": "psu",
-   "cooler_kind": null,
-   "brand": "PCCOOLER",
-   "model_key": "psu:pccooler:850:超頻三.kn850.全模組火牛.12v:gold:",
-   "part_number": null,
-   "upc": null,
-   "title": "PCCooler 超頻三 KN850 850W 80PLUS 金牌 全模組火牛 ATX 3.1 (12V-2x6) [5年保用]",
-   "spec": "850W",
-   "filter_tags": null,
-   "form_factor": null,
-   "has_wifi": null,
-   "ssd_capacity": null,
-   "ssd_interface": null,
-   "ram_capacity": null,
-   "image_url": "https://raw.githubusercontent.com/kwutwu/hkcompare-data/main/img/hk-5e71bee6b1888711.webp",
-   "image": "img/hk-5e71bee6b1888711.webp",
-   "image_fallback_url": "https://centralfield.com/Pimg/15464.webp",
-   "water": null,
-   "official": {
-    "price_hkd": 599,
-    "store": "中田電腦 Centralfield",
-    "store_short": "中田",
-    "url": "https://centralfield.com/product/15464/pccooler-kn850-850w-atx-3-1-gold-psu",
-    "stock": "現貨",
-    "build_only": false,
-    "others": []
-   },
-   "delta_hkd": null,
-   "best_price": 599,
-   "has_water": false,
-   "has_official": true
-  },
-  {
    "id": "psu|psu:thermalright:1200:利民.kg:gold:black",
    "category": "psu",
    "cooler_kind": null,
@@ -87761,40 +86731,6 @@
     "store": "中田電腦 Centralfield",
     "store_short": "中田",
     "url": "https://centralfield.com/product/19918/fsp-vic-gm-650-atx-3-1-gold-psu",
-    "stock": "現貨",
-    "build_only": false,
-    "others": []
-   },
-   "delta_hkd": null,
-   "best_price": 600,
-   "has_water": false,
-   "has_official": true
-  },
-  {
-   "id": "psu|psu:fsp:650:全漢.vic.gm:gold:",
-   "category": "psu",
-   "cooler_kind": null,
-   "brand": "FSP",
-   "model_key": "psu:fsp:650:全漢.vic.gm:gold:",
-   "part_number": null,
-   "upc": null,
-   "title": "FSP 全漢 VIC GM 650W 80Plus Gold 金牌 全模組 火牛",
-   "spec": "650W",
-   "filter_tags": null,
-   "form_factor": null,
-   "has_wifi": null,
-   "ssd_capacity": null,
-   "ssd_interface": null,
-   "ram_capacity": null,
-   "image_url": "https://raw.githubusercontent.com/kwutwu/hkcompare-data/main/img/hk-ff32711ea0c4d0f6.png",
-   "image": "img/hk-ff32711ea0c4d0f6.png",
-   "image_fallback_url": "https://pegasus.hk/cdn-cgi/imagedelivery/gTpMHUmncPYPe7GoYL67Ag/41ad80e2-7986-4b9e-70f0-a0446d67b600/public",
-   "water": null,
-   "official": {
-    "price_hkd": 600,
-    "store": "飛馬 PEGASUS",
-    "store_short": "飛馬",
-    "url": "https://shop.pegasus.hk/products/231301/FSP-全漢-VIC-GM-650W-80Plus-Gold-金牌-全模組-火牛---5年保養",
     "stock": "現貨",
     "build_only": false,
     "others": []
@@ -91337,40 +90273,6 @@
    "has_official": true
   },
   {
-   "id": "psu|psu:thermaltake:1000:toughpower.gt:gold:white",
-   "category": "psu",
-   "cooler_kind": null,
-   "brand": "Thermaltake",
-   "model_key": "psu:thermaltake:1000:toughpower.gt:gold:white",
-   "part_number": null,
-   "upc": null,
-   "title": "【1000W金牌全模組GEN5】THERMALTAKE TOUGHPOWER GT 1000W【白色...",
-   "spec": "1000W+",
-   "filter_tags": null,
-   "form_factor": null,
-   "has_wifi": null,
-   "ssd_capacity": null,
-   "ssd_interface": null,
-   "ram_capacity": null,
-   "image_url": null,
-   "image": null,
-   "image_fallback_url": null,
-   "water": null,
-   "official": {
-    "price_hkd": 899,
-    "store": "未來科技 BUYMORE",
-    "store_short": "未來科技",
-    "url": "https://buymore.hk/shop/goods.php?id=47948",
-    "stock": "現貨",
-    "build_only": false,
-    "others": []
-   },
-   "delta_hkd": null,
-   "best_price": 899,
-   "has_water": false,
-   "has_official": true
-  },
-  {
    "id": "psu|psu:bequiet!:1000:be.quiet!.pure.power.13m:gold:",
    "category": "psu",
    "cooler_kind": null,
@@ -92175,6 +91077,40 @@
     "store": "SE Computer",
     "store_short": "SE",
     "url": "https://secomputer.com.hk/products/60859",
+    "stock": "現貨",
+    "build_only": false,
+    "others": []
+   },
+   "delta_hkd": null,
+   "best_price": 999,
+   "has_water": false,
+   "has_official": true
+  },
+  {
+   "id": "psu|psu:fsp:1000:vita.gm:gold:black",
+   "category": "psu",
+   "cooler_kind": null,
+   "brand": "FSP",
+   "model_key": "psu:fsp:1000:vita.gm:gold:black",
+   "part_number": null,
+   "upc": null,
+   "title": "【1000W金牌全模組GEN5】FSP VITA GM 1000W【黑色】[ATX3.1]",
+   "spec": "1000W+",
+   "filter_tags": null,
+   "form_factor": null,
+   "has_wifi": null,
+   "ssd_capacity": null,
+   "ssd_interface": null,
+   "ram_capacity": null,
+   "image_url": null,
+   "image": null,
+   "image_fallback_url": null,
+   "water": null,
+   "official": {
+    "price_hkd": 999,
+    "store": "未來科技 BUYMORE",
+    "store_short": "未來科技",
+    "url": "https://buymore.hk/shop/goods.php?id=41585",
     "stock": "現貨",
     "build_only": false,
     "others": []
@@ -93119,40 +92055,6 @@
    "has_official": true
   },
   {
-   "id": "psu|psu:coolermaster:1000:鉑金牌全模組.cooler.master.elite:platinum:black",
-   "category": "psu",
-   "cooler_kind": null,
-   "brand": "Cooler Master",
-   "model_key": "psu:coolermaster:1000:鉑金牌全模組.cooler.master.elite:platinum:black",
-   "part_number": null,
-   "upc": null,
-   "title": "【1000W鉑金牌全模組】COOLER MASTER ELITE PLATINUM 1000W【黑色】【PCIE5.1】",
-   "spec": "1000W+",
-   "filter_tags": null,
-   "form_factor": null,
-   "has_wifi": null,
-   "ssd_capacity": null,
-   "ssd_interface": null,
-   "ram_capacity": null,
-   "image_url": null,
-   "image": null,
-   "image_fallback_url": null,
-   "water": null,
-   "official": {
-    "price_hkd": 1099,
-    "store": "未來科技 BUYMORE",
-    "store_short": "未來科技",
-    "url": "https://buymore.hk/shop/goods.php?id=47429",
-    "stock": "現貨",
-    "build_only": false,
-    "others": []
-   },
-   "delta_hkd": null,
-   "best_price": 1099,
-   "has_water": false,
-   "has_official": true
-  },
-  {
    "id": "psu|psu:corsair:750:sf750:platinum:",
    "category": "psu",
    "cooler_kind": null,
@@ -93539,6 +92441,40 @@
     "store": "飛馬 PEGASUS",
     "store_short": "飛馬",
     "url": "https://shop.pegasus.hk/products/220115/LIAN-LI-聯力-EDGE-850W-80Plus-Platinum-鉑金牌-全模組-火牛---Black-黑色---10年保養",
+    "stock": "現貨",
+    "build_only": false,
+    "others": []
+   },
+   "delta_hkd": null,
+   "best_price": 1149,
+   "has_water": false,
+   "has_official": true
+  },
+  {
+   "id": "psu|psu:msi:1000:鉑金全模組.mag.a1000pls:platinum:black",
+   "category": "psu",
+   "cooler_kind": null,
+   "brand": "MSI",
+   "model_key": "psu:msi:1000:鉑金全模組.mag.a1000pls:platinum:black",
+   "part_number": null,
+   "upc": null,
+   "title": "【1000W鉑金全模組GEN5】MSI MAG A1000PLS PCIE5【黑色】",
+   "spec": "1000W+",
+   "filter_tags": null,
+   "form_factor": null,
+   "has_wifi": null,
+   "ssd_capacity": null,
+   "ssd_interface": null,
+   "ram_capacity": null,
+   "image_url": null,
+   "image": null,
+   "image_fallback_url": null,
+   "water": null,
+   "official": {
+    "price_hkd": 1149,
+    "store": "未來科技 BUYMORE",
+    "store_short": "未來科技",
+    "url": "https://buymore.hk/shop/goods.php?id=47041",
     "stock": "現貨",
     "build_only": false,
     "others": []
@@ -94606,40 +93542,6 @@
     "store": "SE Computer",
     "store_short": "SE",
     "url": "https://secomputer.com.hk/products/59675",
-    "stock": "現貨",
-    "build_only": false,
-    "others": []
-   },
-   "delta_hkd": null,
-   "best_price": 1200,
-   "has_water": false,
-   "has_official": true
-  },
-  {
-   "id": "psu|psu:lianli:1000:lian.li.聯力.sx:platinum:black",
-   "category": "psu",
-   "cooler_kind": null,
-   "brand": "Lian Li",
-   "model_key": "psu:lianli:1000:lian.li.聯力.sx:platinum:black",
-   "part_number": null,
-   "upc": null,
-   "title": "LIAN LI 聯力 SX PLATINUM 1000W 80Plus Platinum 鉑金牌 全模組 火牛 - Black 黑色",
-   "spec": "1000W+",
-   "filter_tags": null,
-   "form_factor": null,
-   "has_wifi": null,
-   "ssd_capacity": null,
-   "ssd_interface": null,
-   "ram_capacity": null,
-   "image_url": "https://raw.githubusercontent.com/kwutwu/hkcompare-data/main/img/hk-64180716c9d16807.png",
-   "image": "img/hk-64180716c9d16807.png",
-   "image_fallback_url": "https://pegasus.hk/cdn-cgi/imagedelivery/gTpMHUmncPYPe7GoYL67Ag/117787bf-5b2f-4385-556b-794d8acb1400/public",
-   "water": null,
-   "official": {
-    "price_hkd": 1200,
-    "store": "飛馬 PEGASUS",
-    "store_short": "飛馬",
-    "url": "https://shop.pegasus.hk/products/227276/LIAN-LI-聯力-SX-PLATINUM-1000W-80Plus-Platinum-鉑金牌-全模組-火牛---Black-黑色---10年保養",
     "stock": "現貨",
     "build_only": false,
     "others": []
@@ -96441,40 +95343,6 @@
    "has_official": true
   },
   {
-   "id": "psu|psu:antec:1200:gsk1200:gold:black",
-   "category": "psu",
-   "cooler_kind": null,
-   "brand": "Antec",
-   "model_key": "psu:antec:1200:gsk1200:gold:black",
-   "part_number": null,
-   "upc": null,
-   "title": "Antec GSK1200 ATX3.1 1200W 80Plus Gold 金牌 全模組 火牛 - Black 黑色",
-   "spec": "1000W+",
-   "filter_tags": null,
-   "form_factor": null,
-   "has_wifi": null,
-   "ssd_capacity": null,
-   "ssd_interface": null,
-   "ram_capacity": null,
-   "image_url": "https://raw.githubusercontent.com/kwutwu/hkcompare-data/main/img/hk-1decaef768bc3745.png",
-   "image": "img/hk-1decaef768bc3745.png",
-   "image_fallback_url": "https://pegasus.hk/cdn-cgi/imagedelivery/gTpMHUmncPYPe7GoYL67Ag/ac311491-4c36-423f-a76b-e3c413185400/public",
-   "water": null,
-   "official": {
-    "price_hkd": 1380,
-    "store": "飛馬 PEGASUS",
-    "store_short": "飛馬",
-    "url": "https://shop.pegasus.hk/products/229099/Antec-GSK1200-ATX31-1200W-80Plus-Gold-金牌-全模組-火牛---Black-黑色---10年保養",
-    "stock": "現貨",
-    "build_only": false,
-    "others": []
-   },
-   "delta_hkd": null,
-   "best_price": 1380,
-   "has_water": false,
-   "has_official": true
-  },
-  {
    "id": "psu|psu:antec:1300:neoeco:gold:",
    "category": "psu",
    "cooler_kind": null,
@@ -97179,48 +96047,6 @@
    "has_official": true
   },
   {
-   "id": "psu|psu:seasonic:1000:focusgx1000:gold:white",
-   "category": "psu",
-   "cooler_kind": null,
-   "brand": "Seasonic",
-   "model_key": "psu:seasonic:1000:focusgx1000:gold:white",
-   "part_number": null,
-   "upc": null,
-   "title": "Seasonic 海韻 Focus GX-1000 1000W 80PLUS 金牌 全模組火牛 白色版 (2024) ATX 3.1 (12V-2x6) [10年保用]",
-   "spec": "1000W+",
-   "filter_tags": null,
-   "form_factor": null,
-   "has_wifi": null,
-   "ssd_capacity": null,
-   "ssd_interface": null,
-   "ram_capacity": null,
-   "image_url": "https://raw.githubusercontent.com/kwutwu/hkcompare-data/main/img/hk-7c6d5e0c2063ddef.webp",
-   "image": "img/hk-7c6d5e0c2063ddef.webp",
-   "image_fallback_url": "https://centralfield.com/Pimg/1238.webp",
-   "water": null,
-   "official": {
-    "price_hkd": 1450,
-    "store": "未來科技 BUYMORE",
-    "store_short": "未來科技",
-    "url": "https://buymore.hk/shop/goods.php?id=36844",
-    "stock": "現貨",
-    "build_only": false,
-    "others": [
-     {
-      "store": "中田電腦 Centralfield",
-      "store_short": "中田",
-      "price_hkd": 1498,
-      "url": "https://centralfield.com/product/1238/seasonic-focus-gx-1000-v4-atx-3-1-1000w-white-psu",
-      "build_only": false
-     }
-    ]
-   },
-   "delta_hkd": null,
-   "best_price": 1450,
-   "has_water": false,
-   "has_official": true
-  },
-  {
    "id": "psu|psu:seasonic:1000:focusgx1000:gold:black",
    "category": "psu",
    "cooler_kind": null,
@@ -97569,14 +96395,14 @@
    "has_official": true
   },
   {
-   "id": "psu|psu:asrock:1200:steel.legend.sl.1200gw:gold:white",
+   "id": "psu|psu:seasonic:1000:focusgx1000:gold:white",
    "category": "psu",
    "cooler_kind": null,
-   "brand": "ASRock",
-   "model_key": "psu:asrock:1200:steel.legend.sl.1200gw:gold:white",
+   "brand": "Seasonic",
+   "model_key": "psu:seasonic:1000:focusgx1000:gold:white",
    "part_number": null,
    "upc": null,
-   "title": "ASRock Steel Legend SL-1200GW 1200W 80PLUS 華擎金牌 全模組火牛 白色版 ATX 3.1 (12V-2x6) [10年保用]",
+   "title": "Seasonic 海韻 Focus GX-1000 1000W 80PLUS 金牌 全模組火牛 白色版 (2024) ATX 3.1 (12V-2x6) [10年保用]",
    "spec": "1000W+",
    "filter_tags": null,
    "form_factor": null,
@@ -97584,21 +96410,21 @@
    "ssd_capacity": null,
    "ssd_interface": null,
    "ram_capacity": null,
-   "image_url": "https://raw.githubusercontent.com/kwutwu/hkcompare-data/main/img/hk-7463a1ed00844d34.webp",
-   "image": "img/hk-7463a1ed00844d34.webp",
-   "image_fallback_url": "https://centralfield.com/Pimg/24097.webp",
+   "image_url": "https://raw.githubusercontent.com/kwutwu/hkcompare-data/main/img/hk-7c6d5e0c2063ddef.webp",
+   "image": "img/hk-7c6d5e0c2063ddef.webp",
+   "image_fallback_url": "https://centralfield.com/Pimg/1238.webp",
    "water": null,
    "official": {
-    "price_hkd": 1499,
+    "price_hkd": 1498,
     "store": "中田電腦 Centralfield",
     "store_short": "中田",
-    "url": "https://centralfield.com/product/24097/asrock-steel-legend-sl-1200gw-1200w-80plus-gold-psu-white",
+    "url": "https://centralfield.com/product/1238/seasonic-focus-gx-1000-v4-atx-3-1-1000w-white-psu",
     "stock": "現貨",
     "build_only": false,
     "others": []
    },
    "delta_hkd": null,
-   "best_price": 1499,
+   "best_price": 1498,
    "has_water": false,
    "has_official": true
   },
@@ -98427,40 +97253,6 @@
    },
    "delta_hkd": null,
    "best_price": 1650,
-   "has_water": false,
-   "has_official": true
-  },
-  {
-   "id": "psu|psu:superflower:1200:leadexviiiplatinumpro:platinum:black",
-   "category": "psu",
-   "cooler_kind": null,
-   "brand": "Super Flower",
-   "model_key": "psu:superflower:1200:leadexviiiplatinumpro:platinum:black",
-   "part_number": null,
-   "upc": null,
-   "title": "Super Flower 振華 Leadex VIII Platinum Pro 1200W Cybenetics 白金牌 全模組火牛 黑色版 ATX 3.1 [10年保用]",
-   "spec": "1000W+",
-   "filter_tags": null,
-   "form_factor": null,
-   "has_wifi": null,
-   "ssd_capacity": null,
-   "ssd_interface": null,
-   "ram_capacity": null,
-   "image_url": "https://raw.githubusercontent.com/kwutwu/hkcompare-data/main/img/hk-ab867709ee9b4687.webp",
-   "image": "img/hk-ab867709ee9b4687.webp",
-   "image_fallback_url": "https://centralfield.com/Pimg/17288.webp",
-   "water": null,
-   "official": {
-    "price_hkd": 1658,
-    "store": "中田電腦 Centralfield",
-    "store_short": "中田",
-    "url": "https://centralfield.com/product/17288/super-flower-leadex-viii-platinum-pro-1200w",
-    "stock": "現貨",
-    "build_only": false,
-    "others": []
-   },
-   "delta_hkd": null,
-   "best_price": 1658,
    "has_water": false,
    "has_official": true
   },
@@ -101391,44 +100183,6 @@
    "has_official": true
   },
   {
-   "id": "ram|ram:lexar:x:3200c16:ddr4:dimm:16:3200:grey:1x16:cl?",
-   "category": "ram",
-   "cooler_kind": null,
-   "brand": "Lexar",
-   "model_key": "ram:lexar:x:3200c16:ddr4:dimm:16:3200:grey:1x16:cl?",
-   "part_number": "LD4BU016G-R3200GSXG",
-   "upc": null,
-   "title": "Lexar THORS 16GB 灰色單條裝 (1x16GB) D4-3200C16 (LD4BU016G-R3200GSXG)(RM-LT4D16)",
-   "spec": "DDR4 · DIMM",
-   "filter_tags": [
-    "DIMM",
-    "DDR4",
-    "16×1"
-   ],
-   "form_factor": null,
-   "has_wifi": null,
-   "ssd_capacity": null,
-   "ssd_interface": null,
-   "ram_capacity": null,
-   "image_url": null,
-   "image": null,
-   "image_fallback_url": null,
-   "water": null,
-   "official": {
-    "price_hkd": 999,
-    "store": "中田電腦 Centralfield",
-    "store_short": "中田",
-    "url": "https://centralfield.com/product/24154/lexar-thors-16gb-ddr4-3200-c16",
-    "stock": "現貨",
-    "build_only": false,
-    "others": []
-   },
-   "delta_hkd": null,
-   "best_price": 999,
-   "has_water": false,
-   "has_official": true
-  },
-  {
    "id": "ram|ram:lexar:x:3200c16:ddr4:dimm:16:3200:grey:2x8:cl?",
    "category": "ram",
    "cooler_kind": null,
@@ -101457,44 +100211,6 @@
     "store": "中田電腦 Centralfield",
     "store_short": "中田",
     "url": "https://centralfield.com/product/24153/lexar-thors-16gb-ddr4-3200mhz-c16-ram-kit",
-    "stock": "現貨",
-    "build_only": false,
-    "others": []
-   },
-   "delta_hkd": null,
-   "best_price": 999,
-   "has_water": false,
-   "has_official": true
-  },
-  {
-   "id": "ram|ram:netac:x?:ddr4.16gb.3200mhz.netac.basic.16gbx1.cl16:ddr4:dimm:16:3200:black:1x16:cl16",
-   "category": "ram",
-   "cooler_kind": null,
-   "brand": "Netac",
-   "model_key": "ram:netac:x?:ddr4.16gb.3200mhz.netac.basic.16gbx1.cl16:ddr4:dimm:16:3200:black:1x16:cl16",
-   "part_number": null,
-   "upc": null,
-   "title": "【DDR4 16GB 3200MHz】NETAC BASIC 16GBx1 CL16",
-   "spec": "DDR4 · DIMM",
-   "filter_tags": [
-    "DIMM",
-    "DDR4",
-    "16×1"
-   ],
-   "form_factor": null,
-   "has_wifi": null,
-   "ssd_capacity": null,
-   "ssd_interface": null,
-   "ram_capacity": null,
-   "image_url": null,
-   "image": null,
-   "image_fallback_url": null,
-   "water": null,
-   "official": {
-    "price_hkd": 999,
-    "store": "未來科技 BUYMORE",
-    "store_short": "未來科技",
-    "url": "https://buymore.hk/shop/goods.php?id=29952",
     "stock": "現貨",
     "build_only": false,
     "others": []
@@ -103077,45 +101793,6 @@
    "has_official": true
   },
   {
-   "id": "ram|ram:acer:x?:acer.predator.pallas.ii.ddr5.16gb.6000mhz.cl36:ddr5:dimm:16:6000:black:?:cl36",
-   "category": "ram",
-   "cooler_kind": null,
-   "brand": "Acer",
-   "model_key": "ram:acer:x?:acer.predator.pallas.ii.ddr5.16gb.6000mhz.cl36:ddr5:dimm:16:6000:black:?:cl36",
-   "part_number": null,
-   "upc": null,
-   "title": "Acer Predator PALLAS II DDR5 16GB 6000MHz CL36",
-   "spec": "DDR5-6000 · DIMM",
-   "filter_tags": [
-    "DIMM",
-    "DDR5",
-    "16×1",
-    "6000"
-   ],
-   "form_factor": null,
-   "has_wifi": null,
-   "ssd_capacity": null,
-   "ssd_interface": null,
-   "ram_capacity": null,
-   "image_url": "https://raw.githubusercontent.com/kwutwu/hkcompare-data/main/img/hk-a80c6e9c598419e0.png",
-   "image": "img/hk-a80c6e9c598419e0.png",
-   "image_fallback_url": "https://pegasus.hk/cdn-cgi/imagedelivery/gTpMHUmncPYPe7GoYL67Ag/e71485e6-b91f-46c6-f6ee-7e98f65fb400/public",
-   "water": null,
-   "official": {
-    "price_hkd": 1899,
-    "store": "飛馬 PEGASUS",
-    "store_short": "飛馬",
-    "url": "https://shop.pegasus.hk/products/230697/Acer-Predator-PALLAS-II-DDR5-16GB-6000MHz-CL36-BL9BWWR710---Limited-Lifetime保養",
-    "stock": "現貨",
-    "build_only": false,
-    "others": []
-   },
-   "delta_hkd": null,
-   "best_price": 1899,
-   "has_water": false,
-   "has_official": true
-  },
-  {
    "id": "ram|ram:kingbank:x?:kingbank.kjxs.ddr5.6000mhz.16gb.silver.heatsink.cl36:ddr5:dimm:16:6000:black:?:cl36",
    "category": "ram",
    "cooler_kind": null,
@@ -103608,44 +102285,6 @@
     "store": "中田電腦 Centralfield",
     "store_short": "中田",
     "url": "https://centralfield.com/product/22108/lexar-24gb-ddr5-5600-sodimm-ram",
-    "stock": "現貨",
-    "build_only": false,
-    "others": []
-   },
-   "delta_hkd": null,
-   "best_price": 1999,
-   "has_water": false,
-   "has_official": true
-  },
-  {
-   "id": "ram|ram:pny:x:xlr8:ddr4:dimm:32:3600:black:2x16:cl18",
-   "category": "ram",
-   "cooler_kind": null,
-   "brand": "PNY",
-   "model_key": "ram:pny:x:xlr8:ddr4:dimm:32:3600:black:2x16:cl18",
-   "part_number": null,
-   "upc": null,
-   "title": "【DDR4 32GB 3600Mhz】PNY XLR8 GAMING EPIC-X RGB 32GB (16GBx2) CL18",
-   "spec": "DDR4 · DIMM",
-   "filter_tags": [
-    "DIMM",
-    "DDR4",
-    "16×2"
-   ],
-   "form_factor": null,
-   "has_wifi": null,
-   "ssd_capacity": null,
-   "ssd_interface": null,
-   "ram_capacity": null,
-   "image_url": null,
-   "image": null,
-   "image_fallback_url": null,
-   "water": null,
-   "official": {
-    "price_hkd": 1999,
-    "store": "未來科技 BUYMORE",
-    "store_short": "未來科技",
-    "url": "https://buymore.hk/shop/goods.php?id=47982",
     "stock": "現貨",
     "build_only": false,
     "others": []
@@ -106969,45 +105608,6 @@
     "store": "中田電腦 Centralfield",
     "store_short": "中田",
     "url": "https://centralfield.com/product/15278/klevv-fit-v-32gb-ddr5-6000c28-white-ram",
-    "stock": "現貨",
-    "build_only": false,
-    "others": []
-   },
-   "delta_hkd": null,
-   "best_price": 3999,
-   "has_water": false,
-   "has_official": true
-  },
-  {
-   "id": "ram|ram:klevv:fitv:ddr5:dimm:32:6000:black:2x16:cl28#2",
-   "category": "ram",
-   "cooler_kind": null,
-   "brand": "Klevv",
-   "model_key": "ram:klevv:fitv:ddr5:dimm:32:6000:black:2x16:cl28",
-   "part_number": "KD5AGU880-60B280L",
-   "upc": null,
-   "title": "Klevv 科賦 FIT V 32GB 黑色套裝 (2x16GB) D5-6000C28 (KD5AGU880-60B280L)(XMP/EXPO)",
-   "spec": "DDR5-6000 · DIMM",
-   "filter_tags": [
-    "DIMM",
-    "DDR5",
-    "16×2",
-    "6000"
-   ],
-   "form_factor": null,
-   "has_wifi": null,
-   "ssd_capacity": null,
-   "ssd_interface": null,
-   "ram_capacity": null,
-   "image_url": "https://raw.githubusercontent.com/kwutwu/hkcompare-data/main/img/hk-03c57fb9bab843b4.webp",
-   "image": "img/hk-03c57fb9bab843b4.webp",
-   "image_fallback_url": "https://centralfield.com/Pimg/15279.webp",
-   "water": null,
-   "official": {
-    "price_hkd": 3999,
-    "store": "中田電腦 Centralfield",
-    "store_short": "中田",
-    "url": "https://centralfield.com/product/15279/klevv-fit-v-32gb-ddr5-6000c28",
     "stock": "現貨",
     "build_only": false,
     "others": []
@@ -111151,45 +109751,6 @@
    "has_official": true
   },
   {
-   "id": "ram|ram:g.skill:tz5royalneo:ddr5:dimm:32:8000:black:2x16:cl38",
-   "category": "ram",
-   "cooler_kind": null,
-   "brand": "G.Skill",
-   "model_key": "ram:g.skill:tz5royalneo:ddr5:dimm:32:8000:black:2x16:cl38",
-   "part_number": "F5-8000J3848H16GX2-TR5NG",
-   "upc": null,
-   "title": "G.Skill Trident Z5 Royal Neo 32GB 金色皇家戟套裝 (2x16GB) D5-8000C38 (F5-8000J3848H16GX2-TR5NG…",
-   "spec": "DDR5-6400以上 · DIMM",
-   "filter_tags": [
-    "DIMM",
-    "DDR5",
-    "16×2",
-    "6400以上"
-   ],
-   "form_factor": null,
-   "has_wifi": null,
-   "ssd_capacity": null,
-   "ssd_interface": null,
-   "ram_capacity": null,
-   "image_url": "https://raw.githubusercontent.com/kwutwu/hkcompare-data/main/img/hk-f340b995263a2c93.webp",
-   "image": "img/hk-f340b995263a2c93.webp",
-   "image_fallback_url": "https://centralfield.com/Pimg/3535.webp",
-   "water": null,
-   "official": {
-    "price_hkd": 5000,
-    "store": "中田電腦 Centralfield",
-    "store_short": "中田",
-    "url": "https://centralfield.com/product/3535/gskill-trident-z5-royal-neo-32gb-ddr5-8000c38-amd-expo",
-    "stock": "現貨",
-    "build_only": false,
-    "others": []
-   },
-   "delta_hkd": null,
-   "best_price": 5000,
-   "has_water": false,
-   "has_official": true
-  },
-  {
    "id": "ram|ram:corsair:dominatortitanium:ddr5:dimm:32:6000:grey:2x16:cl30",
    "category": "ram",
    "cooler_kind": null,
@@ -111584,6 +110145,45 @@
    },
    "delta_hkd": null,
    "best_price": 5199,
+   "has_water": false,
+   "has_official": true
+  },
+  {
+   "id": "ram|ram:g.skill:tz5royalneo:ddr5:dimm:32:8000:black:2x16:cl38",
+   "category": "ram",
+   "cooler_kind": null,
+   "brand": "G.Skill",
+   "model_key": "ram:g.skill:tz5royalneo:ddr5:dimm:32:8000:black:2x16:cl38",
+   "part_number": "F5-8000J3848H16GX2-TR5NG",
+   "upc": null,
+   "title": "G.Skill Trident Z5 Royal Neo 32GB 金色皇家戟套裝 (2x16GB) D5-8000C38 (F5-8000J3848H16GX2-TR5NG…",
+   "spec": "DDR5-6400以上 · DIMM",
+   "filter_tags": [
+    "DIMM",
+    "DDR5",
+    "16×2",
+    "6400以上"
+   ],
+   "form_factor": null,
+   "has_wifi": null,
+   "ssd_capacity": null,
+   "ssd_interface": null,
+   "ram_capacity": null,
+   "image_url": "https://raw.githubusercontent.com/kwutwu/hkcompare-data/main/img/hk-f340b995263a2c93.webp",
+   "image": "img/hk-f340b995263a2c93.webp",
+   "image_fallback_url": "https://centralfield.com/Pimg/3535.webp",
+   "water": null,
+   "official": {
+    "price_hkd": 5200,
+    "store": "中田電腦 Centralfield",
+    "store_short": "中田",
+    "url": "https://centralfield.com/product/3535/gskill-trident-z5-royal-neo-32gb-ddr5-8000c38-amd-expo",
+    "stock": "現貨",
+    "build_only": false,
+    "others": []
+   },
+   "delta_hkd": null,
+   "best_price": 5200,
    "has_water": false,
    "has_official": true
   },
@@ -119961,6 +118561,13 @@
       "price_hkd": 1605,
       "url": "https://www.jumbo-computer.com/zh-hk/products/zhitai-ti600-2tb-pcie-4-0-x4-nvme-2-0-qlc-m-2-ssd-r-7000-w-6000",
       "build_only": false
+     },
+     {
+      "store": "未來科技 BUYMORE",
+      "store_short": "未來科技",
+      "price_hkd": 1780,
+      "url": "https://buymore.hk/shop/goods.php?id=36939",
+      "build_only": false
      }
     ]
    },
@@ -120725,6 +119332,13 @@
       "price_hkd": 1980,
       "url": "https://centralfield.com/product/17040/zhitai-tiplus7100-2tb-gen4-m2-ssd",
       "build_only": false
+     },
+     {
+      "store": "未來科技 BUYMORE",
+      "store_short": "未來科技",
+      "price_hkd": 2399,
+      "url": "https://buymore.hk/shop/goods.php?id=45561",
+      "build_only": false
      }
     ]
    },
@@ -120798,7 +119412,7 @@
      {
       "store": "中田電腦 Centralfield",
       "store_short": "中田",
-      "price_hkd": 1950,
+      "price_hkd": 1970,
       "url": "https://centralfield.com/product/22892/zhitai-ti600s-2tb-gen4-m2-ssd",
       "build_only": false
      }
@@ -120806,62 +119420,6 @@
    },
    "delta_hkd": null,
    "best_price": 1880,
-   "has_water": false,
-   "has_official": true
-  },
-  {
-   "id": "ssd|ssd:adata:legend860:2000:nohs:",
-   "category": "ssd",
-   "cooler_kind": null,
-   "brand": "ADATA",
-   "model_key": "ssd:adata:legend860:2000:nohs:",
-   "part_number": "SLEG-860-2000GCS",
-   "upc": null,
-   "title": "ADATA 2TB LEGEND 860 SLEG-860-2000GCS M.2 2280 PCIe Gen4 x4 SSD (R:6,000 MB/s / W:5,000…",
-   "spec": "2TB NVMe PCIe Gen4",
-   "filter_tags": null,
-   "form_factor": null,
-   "has_wifi": null,
-   "ssd_capacity": "2TB",
-   "ssd_interface": "PCIe",
-   "ram_capacity": null,
-   "image_url": "https://raw.githubusercontent.com/kwutwu/hkcompare-data/main/img/hk-18a3d26d11bfc995.png",
-   "image": "img/hk-18a3d26d11bfc995.png",
-   "image_fallback_url": "https://pegasus.hk/cdn-cgi/imagedelivery/gTpMHUmncPYPe7GoYL67Ag/0a1e9b64-5f9a-4d1e-c3d5-0d96eddbf200/public",
-   "water": null,
-   "official": {
-    "price_hkd": 1890,
-    "store": "飛馬 PEGASUS",
-    "store_short": "飛馬",
-    "url": "https://shop.pegasus.hk/products/222175/ADATA-Legend-860-2TB-PCIe-40-NVMe-M2-SSD-SLEG-860-2000GCS---5年保養",
-    "stock": "現貨",
-    "build_only": false,
-    "others": [
-     {
-      "store": "PC Plus",
-      "store_short": "PC Plus",
-      "price_hkd": 1980,
-      "url": "https://pc.plus/product/skusdada00006",
-      "build_only": false
-     },
-     {
-      "store": "中田電腦 Centralfield",
-      "store_short": "中田",
-      "price_hkd": 1998,
-      "url": "https://centralfield.com/product/14235/adata-legend-860-2tb-gen4-m2-ssd",
-      "build_only": false
-     },
-     {
-      "store": "Jumbo 珍寶電腦",
-      "store_short": "Jumbo",
-      "price_hkd": 2600,
-      "url": "https://www.jumbo-computer.com/zh-hk/products/adata-2tb-legend-860-sleg-860-2000gcs-m-2-2280-pcie-gen4-x4-ssd",
-      "build_only": false
-     }
-    ]
-   },
-   "delta_hkd": null,
-   "best_price": 1890,
    "has_water": false,
    "has_official": true
   },
@@ -121066,6 +119624,62 @@
    },
    "delta_hkd": null,
    "best_price": 1950,
+   "has_water": false,
+   "has_official": true
+  },
+  {
+   "id": "ssd|ssd:adata:legend860:2000:nohs:",
+   "category": "ssd",
+   "cooler_kind": null,
+   "brand": "ADATA",
+   "model_key": "ssd:adata:legend860:2000:nohs:",
+   "part_number": "SLEG-860-2000GCS",
+   "upc": null,
+   "title": "ADATA 2TB LEGEND 860 SLEG-860-2000GCS M.2 2280 PCIe Gen4 x4 SSD (R:6,000 MB/s / W:5,000…",
+   "spec": "2TB NVMe PCIe Gen4",
+   "filter_tags": null,
+   "form_factor": null,
+   "has_wifi": null,
+   "ssd_capacity": "2TB",
+   "ssd_interface": "PCIe",
+   "ram_capacity": null,
+   "image_url": "https://raw.githubusercontent.com/kwutwu/hkcompare-data/main/img/hk-18a3d26d11bfc995.png",
+   "image": "img/hk-18a3d26d11bfc995.png",
+   "image_fallback_url": "https://pegasus.hk/cdn-cgi/imagedelivery/gTpMHUmncPYPe7GoYL67Ag/0a1e9b64-5f9a-4d1e-c3d5-0d96eddbf200/public",
+   "water": null,
+   "official": {
+    "price_hkd": 1980,
+    "store": "PC Plus",
+    "store_short": "PC Plus",
+    "url": "https://pc.plus/product/skusdada00006",
+    "stock": "現貨",
+    "build_only": false,
+    "others": [
+     {
+      "store": "中田電腦 Centralfield",
+      "store_short": "中田",
+      "price_hkd": 1998,
+      "url": "https://centralfield.com/product/14235/adata-legend-860-2tb-gen4-m2-ssd",
+      "build_only": false
+     },
+     {
+      "store": "未來科技 BUYMORE",
+      "store_short": "未來科技",
+      "price_hkd": 2099,
+      "url": "https://buymore.hk/shop/goods.php?id=43140",
+      "build_only": false
+     },
+     {
+      "store": "Jumbo 珍寶電腦",
+      "store_short": "Jumbo",
+      "price_hkd": 2600,
+      "url": "https://www.jumbo-computer.com/zh-hk/products/adata-2tb-legend-860-sleg-860-2000gcs-m-2-2280-pcie-gen4-x4-ssd",
+      "build_only": false
+     }
+    ]
+   },
+   "delta_hkd": null,
+   "best_price": 1980,
    "has_water": false,
    "has_official": true
   },
@@ -121714,7 +120328,7 @@
    "image_fallback_url": "https://centralfield.com/Pimg/2660.webp",
    "water": null,
    "official": {
-    "price_hkd": 2220,
+    "price_hkd": 2200,
     "store": "中田電腦 Centralfield",
     "store_short": "中田",
     "url": "https://centralfield.com/product/2660/wd-pc-sn740-2tb-gen4-m2-2230-ssd-2",
@@ -121731,7 +120345,7 @@
     ]
    },
    "delta_hkd": null,
-   "best_price": 2220,
+   "best_price": 2200,
    "has_water": false,
    "has_official": true
   },
@@ -123216,6 +121830,48 @@
    "has_official": true
   },
   {
+   "id": "ssd|ssd:corsair:mp600elite:2000:hs:",
+   "category": "ssd",
+   "cooler_kind": null,
+   "brand": "Corsair",
+   "model_key": "ssd:corsair:mp600elite:2000:hs:",
+   "part_number": "CSSD-F2000GBMP600EHS",
+   "upc": null,
+   "title": "Corsair MP600 ELITE 2TB Gen 4 M.2 SSD (散熱器)(PS5 Ready)(黑色)(固態硬碟)(CSSD-F2000GBMP600EHS)",
+   "spec": "2TB NVMe PCIe Gen4",
+   "filter_tags": null,
+   "form_factor": null,
+   "has_wifi": null,
+   "ssd_capacity": "2TB",
+   "ssd_interface": "PCIe",
+   "ram_capacity": null,
+   "image_url": "https://raw.githubusercontent.com/kwutwu/hkcompare-data/main/img/hk-772a8fa096ef25f6.webp",
+   "image": "img/hk-772a8fa096ef25f6.webp",
+   "image_fallback_url": "https://centralfield.com/Pimg/2457.webp",
+   "water": null,
+   "official": {
+    "price_hkd": 2999,
+    "store": "未來科技 BUYMORE",
+    "store_short": "未來科技",
+    "url": "https://buymore.hk/shop/goods.php?id=47062",
+    "stock": "現貨",
+    "build_only": false,
+    "others": [
+     {
+      "store": "中田電腦 Centralfield",
+      "store_short": "中田",
+      "price_hkd": 3150,
+      "url": "https://centralfield.com/product/2457/corsair-mp600-elite-2tb-gen4-m2-ssd-ps5-ready",
+      "build_only": false
+     }
+    ]
+   },
+   "delta_hkd": null,
+   "best_price": 2999,
+   "has_water": false,
+   "has_official": true
+  },
+  {
    "id": "ssd|ssd:corsair:mp600elite:2000:nohs:",
    "category": "ssd",
    "cooler_kind": null,
@@ -123317,40 +121973,6 @@
    },
    "delta_hkd": null,
    "best_price": 3050,
-   "has_water": false,
-   "has_official": true
-  },
-  {
-   "id": "ssd|ssd:corsair:mp600elite:2000:hs:",
-   "category": "ssd",
-   "cooler_kind": null,
-   "brand": "Corsair",
-   "model_key": "ssd:corsair:mp600elite:2000:hs:",
-   "part_number": "CSSD-F2000GBMP600EHS",
-   "upc": null,
-   "title": "Corsair MP600 ELITE 2TB Gen 4 M.2 SSD (散熱器)(PS5 Ready)(黑色)(固態硬碟)(CSSD-F2000GBMP600EHS)",
-   "spec": "2TB NVMe PCIe Gen4",
-   "filter_tags": null,
-   "form_factor": null,
-   "has_wifi": null,
-   "ssd_capacity": "2TB",
-   "ssd_interface": "PCIe",
-   "ram_capacity": null,
-   "image_url": "https://raw.githubusercontent.com/kwutwu/hkcompare-data/main/img/hk-772a8fa096ef25f6.webp",
-   "image": "img/hk-772a8fa096ef25f6.webp",
-   "image_fallback_url": "https://centralfield.com/Pimg/2457.webp",
-   "water": null,
-   "official": {
-    "price_hkd": 3150,
-    "store": "中田電腦 Centralfield",
-    "store_short": "中田",
-    "url": "https://centralfield.com/product/2457/corsair-mp600-elite-2tb-gen4-m2-ssd-ps5-ready",
-    "stock": "現貨",
-    "build_only": false,
-    "others": []
-   },
-   "delta_hkd": null,
-   "best_price": 3150,
    "has_water": false,
    "has_official": true
   },
@@ -123667,6 +122289,13 @@
       "store_short": "SE",
       "price_hkd": 4490,
       "url": "https://secomputer.com.hk/products/41500",
+      "build_only": false
+     },
+     {
+      "store": "中田電腦 Centralfield",
+      "store_short": "中田",
+      "price_hkd": 4490,
+      "url": "https://centralfield.com/product/7095/samsung-870evo-2tb-sata-ssd",
       "build_only": false
      }
     ]
