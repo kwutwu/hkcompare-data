@@ -1,9 +1,9 @@
 {
  "schema": "hkcompare.v1",
- "generated_at": "2026-12-08T09:29:31Z",
- "generated_at_hkt": "2026-12-08 17:29 HKT",
- "price_updated_hkt": "2026-12-08 17:29 HKT",
- "amazon_data_updated_hkt": "2026-12-08 15:56:45 HKT",
+ "generated_at": "2026-12-08T11:29:20Z",
+ "generated_at_hkt": "2026-12-08 19:29 HKT",
+ "price_updated_hkt": "2026-12-08 19:29 HKT",
+ "amazon_data_updated_hkt": "2026-12-08 19:04:19 HKT",
  "hk_data_updated_hkt": "2026-12-07 09:59–10:19 HKT",
  "hk_source": "/workspace/hk_price_cache/run_20261207/hkcompare_rows.json",
  "notes": {
@@ -26,7 +26,7 @@
   },
   "ram": {
    "label": "記憶體",
-   "count": 376,
+   "count": 378,
    "enabled": true
   },
   "ssd": {
@@ -72,9 +72,9 @@
   }
  },
  "stats": {
-  "items": 3073,
+  "items": 3075,
   "both_sides": 125,
-  "water_only": 91,
+  "water_only": 93,
   "official_only": 2857,
   "matched_water": 92,
   "official_groups": 2952,
@@ -70675,7 +70675,7 @@
    "image": "img/hk-e3ae09aaf7396c66.png",
    "image_fallback_url": "https://cdn.shopify.com/s/files/1/0651/6670/4885/files/AsusTUFGAMINGB650EM-EWIFIP4.webp?v=1762241126",
    "water": {
-    "price_hkd": 1385,
+    "price_hkd": 1301,
     "source": "amazon",
     "marketplace": "日本 Amazon",
     "marketplace_code": "JP",
@@ -70697,7 +70697,7 @@
     "build_only": false,
     "others": []
    },
-   "delta_hkd": -340,
+   "delta_hkd": -256,
    "best_price": 1045,
    "has_water": true,
    "has_official": true
@@ -72436,7 +72436,7 @@
    "image": "img/hk-60260e07ab1ab079.png",
    "image_fallback_url": "https://pegasus.hk/cdn-cgi/imagedelivery/gTpMHUmncPYPe7GoYL67Ag/75cc4327-70b3-4253-e294-5550e68aa200/public",
    "water": {
-    "price_hkd": 1101,
+    "price_hkd": 1157,
     "source": "amazon",
     "marketplace": "日本 Amazon",
     "marketplace_code": "JP",
@@ -72458,8 +72458,8 @@
     "build_only": false,
     "others": []
    },
-   "delta_hkd": 358,
-   "best_price": 1101,
+   "delta_hkd": 302,
+   "best_price": 1157,
    "has_water": true,
    "has_official": true
   },
@@ -82081,7 +82081,7 @@
    "image": "img/B0DQK8WWYR.jpg",
    "image_fallback_url": "https://m.media-amazon.com/images/I/817j5TKTJfL._AC_SL1500_.jpg",
    "water": {
-    "price_hkd": 1484,
+    "price_hkd": 1526,
     "source": "amazon",
     "marketplace": "日本 Amazon",
     "marketplace_code": "JP",
@@ -82096,7 +82096,7 @@
    },
    "official": null,
    "delta_hkd": null,
-   "best_price": 1484,
+   "best_price": 1526,
    "has_water": true,
    "has_official": false
   },
@@ -115618,6 +115618,92 @@
    "official": null,
    "delta_hkd": null,
    "best_price": 3859,
+   "has_water": true,
+   "has_official": false
+  },
+  {
+   "id": "ram|ram:corsair:vengeancergb:ddr5:dimm:32:5200:black:2x16:cl?|water",
+   "category": "ram",
+   "cooler_kind": null,
+   "brand": "Corsair",
+   "model_key": "ram:corsair:vengeancergb:ddr5:dimm:32:5200:black:2x16:cl?",
+   "part_number": null,
+   "upc": null,
+   "title": "CORSAIR VENGEANCE RGB DDR5 32GB (2x16GB) Supports up to 5200MHz Intel RAM",
+   "spec": "DDR5 · DIMM",
+   "filter_tags": [
+    "DIMM",
+    "DDR5",
+    "16×2"
+   ],
+   "form_factor": null,
+   "has_wifi": null,
+   "ssd_capacity": null,
+   "ssd_interface": null,
+   "ram_capacity": null,
+   "image_url": "https://raw.githubusercontent.com/kwutwu/hkcompare-data/main/img/B0B62YRGSJ.jpg",
+   "image": "img/B0B62YRGSJ.jpg",
+   "image_fallback_url": "https://m.media-amazon.com/images/I/61fJwCBAX6L._AC_SL1500_.jpg",
+   "water": {
+    "price_hkd": 3972,
+    "source": "amazon",
+    "marketplace": "日本 Amazon",
+    "marketplace_code": "JP",
+    "domain": "amazon.co.jp",
+    "asin": "B0B62YRGSJ",
+    "sku": null,
+    "url": "https://www.amazon.co.jp/dp/B0B62YRGSJ",
+    "stock": "In stock",
+    "note": "已含運費 + 2%",
+    "match_by": null,
+    "others": []
+   },
+   "official": null,
+   "delta_hkd": null,
+   "best_price": 3972,
+   "has_water": true,
+   "has_official": false
+  },
+  {
+   "id": "ram|ram:corsair:vengeance:ddr5:dimm:32:5200:black:2x16:cl40|water",
+   "category": "ram",
+   "cooler_kind": null,
+   "brand": "Corsair",
+   "model_key": "ram:corsair:vengeance:ddr5:dimm:32:5200:black:2x16:cl40",
+   "part_number": null,
+   "upc": null,
+   "title": "CORSAIR VENGEANCE DDR5 Memory 32GB (2x16GB) up to 5200MHz, Intel XMP, CL40 Desktop PC, Black, CMK32GX5M2B5200C40",
+   "spec": "DDR5 · DIMM",
+   "filter_tags": [
+    "DIMM",
+    "DDR5",
+    "16×2"
+   ],
+   "form_factor": null,
+   "has_wifi": null,
+   "ssd_capacity": null,
+   "ssd_interface": null,
+   "ram_capacity": null,
+   "image_url": "https://raw.githubusercontent.com/kwutwu/hkcompare-data/main/img/B09NCPTVX5.jpg",
+   "image": "img/B09NCPTVX5.jpg",
+   "image_fallback_url": "https://m.media-amazon.com/images/I/61h-qpBh05L._AC_SL1500_.jpg",
+   "water": {
+    "price_hkd": 4037,
+    "source": "amazon",
+    "marketplace": "日本 Amazon",
+    "marketplace_code": "JP",
+    "domain": "amazon.co.jp",
+    "asin": "B09NCPTVX5",
+    "sku": null,
+    "url": "https://www.amazon.co.jp/dp/B09NCPTVX5",
+    "stock": "In stock",
+    "note": "已含運費 + 2%",
+    "match_by": null,
+    "others": []
+   },
+   "official": null,
+   "delta_hkd": null,
+   "best_price": 4037,
    "has_water": true,
    "has_official": false
   },
