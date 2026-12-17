@@ -1,9 +1,9 @@
 {
  "schema": "hkcompare.v1",
- "generated_at": "2026-12-17T05:49:00Z",
- "generated_at_hkt": "2026-12-17 13:49 HKT",
- "price_updated_hkt": "2026-12-17 13:49 HKT",
- "amazon_data_updated_hkt": "2026-12-17 11:56:16 HKT",
+ "generated_at": "2026-12-17T07:54:19Z",
+ "generated_at_hkt": "2026-12-17 15:54 HKT",
+ "price_updated_hkt": "2026-12-17 15:54 HKT",
+ "amazon_data_updated_hkt": "2026-12-17 15:49:20 HKT",
  "hk_data_updated_hkt": "2026-12-16 09:50–14:45 HKT",
  "hk_source": "/workspace/hk_price_cache/run_20261216/hkcompare_rows.json",
  "notes": {
@@ -73,9 +73,9 @@
  },
  "stats": {
   "items": 3039,
-  "both_sides": 101,
+  "both_sides": 99,
   "water_only": 85,
-  "official_only": 2853,
+  "official_only": 2855,
   "matched_water": 92,
   "official_groups": 2922,
   "gpu_chip_conflicts": {
@@ -58124,30 +58124,18 @@
    "image": "img/hk-741a5188d839173c.png",
    "image_fallback_url": "https://pegasus.hk/cdn-cgi/imagedelivery/gTpMHUmncPYPe7GoYL67Ag/3c6fdc4a-3d92-4cae-d6e4-eb081dcba400/public",
    "water": {
-    "price_hkd": 6814,
+    "price_hkd": 6877,
     "source": "amazon",
-    "marketplace": "德國 Amazon",
-    "marketplace_code": "DE",
-    "domain": "amazon.de",
+    "marketplace": "法國 Amazon",
+    "marketplace_code": "FR",
+    "domain": "amazon.fr",
     "asin": "B0F8KJKC9Y",
     "sku": null,
-    "url": "https://www.amazon.de/dp/B0F8KJKC9Y",
+    "url": "https://www.amazon.fr/dp/B0F8KJKC9Y",
     "stock": "In stock",
     "note": "已含運費 + 2%",
     "match_by": "model key asus:5070:dual+oc",
     "others": [
-     {
-      "price_hkd": 6877,
-      "source": "amazon",
-      "marketplace": "法國 Amazon",
-      "marketplace_code": "FR",
-      "domain": "amazon.fr",
-      "asin": "B0F8KJKC9Y",
-      "sku": null,
-      "url": "https://www.amazon.fr/dp/B0F8KJKC9Y",
-      "stock": "In stock",
-      "note": "已含運費 + 2%"
-     },
      {
       "price_hkd": 7228,
       "source": "amazon",
@@ -58157,6 +58145,18 @@
       "asin": "B0F8KJKC9Y",
       "sku": null,
       "url": "https://www.amazon.it/dp/B0F8KJKC9Y",
+      "stock": "In stock",
+      "note": "已含運費 + 2%"
+     },
+     {
+      "price_hkd": 6866,
+      "source": "amazon",
+      "marketplace": "德國 Amazon",
+      "marketplace_code": "DE",
+      "domain": "amazon.de",
+      "asin": "B0F8KJKC9Y",
+      "sku": null,
+      "url": "https://www.amazon.de/dp/B0F8KJKC9Y",
       "stock": "In stock",
       "note": "已含運費 + 2%"
      }
@@ -58193,8 +58193,8 @@
      }
     ]
    },
-   "delta_hkd": 536,
-   "best_price": 6814,
+   "delta_hkd": 473,
+   "best_price": 6877,
    "has_water": true,
    "has_official": true
   },
@@ -59058,30 +59058,18 @@
    "image": "img/hk-42c4c26f150981bc.png",
    "image_fallback_url": "https://pegasus.hk/cdn-cgi/imagedelivery/gTpMHUmncPYPe7GoYL67Ag/2e31c37f-e513-4b28-e71b-4d4672847000/public",
    "water": {
-    "price_hkd": 7495,
+    "price_hkd": 8045,
     "source": "amazon",
-    "marketplace": "德國 Amazon",
-    "marketplace_code": "DE",
-    "domain": "amazon.de",
+    "marketplace": "西班牙 Amazon",
+    "marketplace_code": "ES",
+    "domain": "amazon.es",
     "asin": "B0DTGM4QSD",
     "sku": null,
-    "url": "https://www.amazon.de/dp/B0DTGM4QSD",
+    "url": "https://www.amazon.es/dp/B0DTGM4QSD",
     "stock": "In stock",
     "note": "已含運費 + 2%",
     "match_by": "model key gigabyte:5070:eagle+ice+oc+sff",
     "others": [
-     {
-      "price_hkd": 8045,
-      "source": "amazon",
-      "marketplace": "西班牙 Amazon",
-      "marketplace_code": "ES",
-      "domain": "amazon.es",
-      "asin": "B0DTGM4QSD",
-      "sku": null,
-      "url": "https://www.amazon.es/dp/B0DTGM4QSD",
-      "stock": "In stock",
-      "note": "已含運費 + 2%"
-     },
      {
       "price_hkd": 8372,
       "source": "amazon",
@@ -59105,6 +59093,18 @@
       "url": "https://www.amazon.it/dp/B0DTGM4QSD",
       "stock": "In stock",
       "note": "已含運費 + 2%"
+     },
+     {
+      "price_hkd": 7648,
+      "source": "amazon",
+      "marketplace": "德國 Amazon",
+      "marketplace_code": "DE",
+      "domain": "amazon.de",
+      "asin": "B0DTGM4QSD",
+      "sku": null,
+      "url": "https://www.amazon.de/dp/B0DTGM4QSD",
+      "stock": "In stock",
+      "note": "已含運費 + 2%"
      }
     ]
    },
@@ -59117,8 +59117,8 @@
     "build_only": false,
     "others": []
    },
-   "delta_hkd": 204,
-   "best_price": 7495,
+   "delta_hkd": -346,
+   "best_price": 7699,
    "has_water": true,
    "has_official": true
   },
@@ -59142,56 +59142,20 @@
    "image": "img/hk-62ebe09d897a26e5.png",
    "image_fallback_url": "https://cdn.shopify.com/s/files/1/0651/6670/4885/files/600_ba623e63-33ec-4b72-ab84-533621303a90.png?v=1741838312",
    "water": {
-    "price_hkd": 7195,
+    "price_hkd": 6887,
     "source": "amazon",
-    "marketplace": "西班牙 Amazon",
-    "marketplace_code": "ES",
-    "domain": "amazon.es",
+    "marketplace": "日本 Amazon",
+    "marketplace_code": "JP",
+    "domain": "amazon.co.jp",
     "asin": "B0DX7JJ87N",
     "sku": null,
-    "url": "https://www.amazon.es/dp/B0DX7JJ87N",
-    "stock": "In stock",
+    "url": "https://www.amazon.co.jp/dp/B0DX7JJ87N",
+    "stock": "In Stock",
     "note": "已含運費 + 2%",
     "match_by": "model key msi:5070:2x+oc+ventus",
     "others": [
      {
-      "price_hkd": 7621,
-      "source": "amazon",
-      "marketplace": "法國 Amazon",
-      "marketplace_code": "FR",
-      "domain": "amazon.fr",
-      "asin": "B0DX7JJ87N",
-      "sku": null,
-      "url": "https://www.amazon.fr/dp/B0DX7JJ87N",
-      "stock": "In stock",
-      "note": "已含運費 + 2%"
-     },
-     {
-      "price_hkd": 7795,
-      "source": "amazon",
-      "marketplace": "意大利 Amazon",
-      "marketplace_code": "IT",
-      "domain": "amazon.it",
-      "asin": "B0DX7JJ87N",
-      "sku": null,
-      "url": "https://www.amazon.it/dp/B0DX7JJ87N",
-      "stock": "Only 1 left in stock.",
-      "note": "已含運費 + 2%"
-     },
-     {
-      "price_hkd": 6887,
-      "source": "amazon",
-      "marketplace": "日本 Amazon",
-      "marketplace_code": "JP",
-      "domain": "amazon.co.jp",
-      "asin": "B0DX7JJ87N",
-      "sku": null,
-      "url": "https://www.amazon.co.jp/dp/B0DX7JJ87N",
-      "stock": "In Stock",
-      "note": "已含運費 + 2%"
-     },
-     {
-      "price_hkd": 7309,
+      "price_hkd": 7306,
       "source": "amazon",
       "marketplace": "英國 Amazon",
       "marketplace_code": "UK",
@@ -59199,18 +59163,6 @@
       "asin": "B0DX7JJ87N",
       "sku": null,
       "url": "https://www.amazon.co.uk/dp/B0DX7JJ87N",
-      "stock": "In stock",
-      "note": "已含運費 + 2%"
-     },
-     {
-      "price_hkd": 7434,
-      "source": "amazon",
-      "marketplace": "美國 Amazon",
-      "marketplace_code": "US",
-      "domain": "amazon.com",
-      "asin": "B0DYGDT9YD",
-      "sku": null,
-      "url": "https://www.amazon.com/dp/B0DYGDT9YD",
       "stock": "In stock",
       "note": "已含運費 + 2%"
      }
@@ -59261,8 +59213,8 @@
      }
     ]
    },
-   "delta_hkd": 504,
-   "best_price": 7195,
+   "delta_hkd": 812,
+   "best_price": 6887,
    "has_water": true,
    "has_official": true
   },
@@ -59698,32 +59650,7 @@
    "image_url": "https://raw.githubusercontent.com/kwutwu/hkcompare-data/main/img/hk-9e0e66f1d7b9fb42.png",
    "image": "img/hk-9e0e66f1d7b9fb42.png",
    "image_fallback_url": "https://pegasus.hk/cdn-cgi/imagedelivery/gTpMHUmncPYPe7GoYL67Ag/782b0949-3349-46a7-f54d-3c03865a6d00/public",
-   "water": {
-    "price_hkd": 8058,
-    "source": "amazon",
-    "marketplace": "西班牙 Amazon",
-    "marketplace_code": "ES",
-    "domain": "amazon.es",
-    "asin": "B0DTGNTQ3C",
-    "sku": null,
-    "url": "https://www.amazon.es/dp/B0DTGNTQ3C",
-    "stock": "In stock",
-    "note": "已含運費 + 2%",
-    "others": [
-     {
-      "price_hkd": 6714,
-      "source": "amazon",
-      "marketplace": "美國 Amazon",
-      "marketplace_code": "US",
-      "domain": "amazon.com",
-      "asin": "B0DTR3JK3Y",
-      "sku": null,
-      "url": "https://www.amazon.com/dp/B0DTR3JK3Y",
-      "stock": "In stock",
-      "note": "已含運費 + 2%"
-     }
-    ]
-   },
+   "water": null,
    "official": {
     "price_hkd": 7999,
     "store": "飛馬 PEGASUS",
@@ -59733,9 +59660,9 @@
     "build_only": true,
     "others": []
    },
-   "delta_hkd": -59,
+   "delta_hkd": null,
    "best_price": 7999,
-   "has_water": true,
+   "has_water": false,
    "has_official": true
   },
   {
@@ -59758,30 +59685,18 @@
    "image": "img/hk-d25a75a17c5bd6d4.png",
    "image_fallback_url": "https://cdn.shopify.com/s/files/1/0651/6670/4885/files/1024_2823280e-9eae-4b56-9c71-f30e9469a1f0.png?v=1741177070",
    "water": {
-    "price_hkd": 7351,
+    "price_hkd": 7773,
     "source": "amazon",
-    "marketplace": "德國 Amazon",
-    "marketplace_code": "DE",
-    "domain": "amazon.de",
+    "marketplace": "法國 Amazon",
+    "marketplace_code": "FR",
+    "domain": "amazon.fr",
     "asin": "B0DX7GSX7B",
     "sku": null,
-    "url": "https://www.amazon.de/dp/B0DX7GSX7B",
+    "url": "https://www.amazon.fr/dp/B0DX7GSX7B",
     "stock": "In stock",
     "note": "已含運費 + 2%",
     "match_by": "model key msi:5070:gaming trio+oc",
     "others": [
-     {
-      "price_hkd": 7806,
-      "source": "amazon",
-      "marketplace": "法國 Amazon",
-      "marketplace_code": "FR",
-      "domain": "amazon.fr",
-      "asin": "B0DX7GSX7B",
-      "sku": null,
-      "url": "https://www.amazon.fr/dp/B0DX7GSX7B",
-      "stock": "In stock",
-      "note": "已含運費 + 2%"
-     },
      {
       "price_hkd": 7849,
       "source": "amazon",
@@ -59795,7 +59710,19 @@
       "note": "已含運費 + 2%"
      },
      {
-      "price_hkd": 7878,
+      "price_hkd": 7364,
+      "source": "amazon",
+      "marketplace": "德國 Amazon",
+      "marketplace_code": "DE",
+      "domain": "amazon.de",
+      "asin": "B0DX7GSX7B",
+      "sku": null,
+      "url": "https://www.amazon.de/dp/B0DX7GSX7B",
+      "stock": "In stock",
+      "note": "已含運費 + 2%"
+     },
+     {
+      "price_hkd": 7874,
       "source": "amazon",
       "marketplace": "英國 Amazon",
       "marketplace_code": "UK",
@@ -59815,7 +59742,7 @@
       "asin": "B0DX7GSX7B",
       "sku": null,
       "url": "https://www.amazon.co.jp/dp/B0DX7GSX7B",
-      "stock": "Only 3 left in stock - order soon.",
+      "stock": "Only 2 left in stock - order soon.",
       "note": "已含運費 + 2%"
      }
     ]
@@ -59851,8 +59778,8 @@
      }
     ]
    },
-   "delta_hkd": 648,
-   "best_price": 7351,
+   "delta_hkd": 226,
+   "best_price": 7773,
    "has_water": true,
    "has_official": true
   },
@@ -59973,27 +59900,27 @@
    "image": "img/hk-eda3d9b7d4af17dc.webp",
    "image_fallback_url": "https://centralfield.com/Pimg/11572.webp",
    "water": {
-    "price_hkd": 7096,
+    "price_hkd": 7228,
     "source": "amazon",
-    "marketplace": "德國 Amazon",
-    "marketplace_code": "DE",
-    "domain": "amazon.de",
+    "marketplace": "意大利 Amazon",
+    "marketplace_code": "IT",
+    "domain": "amazon.it",
     "asin": "B0DYPFY7JG",
     "sku": null,
-    "url": "https://www.amazon.de/dp/B0DYPFY7JG",
+    "url": "https://www.amazon.it/dp/B0DYPFY7JG",
     "stock": "Only 1 left in stock.",
     "note": "已含運費 + 2%",
     "match_by": "model key asus:5070:oc+prime",
     "others": [
      {
-      "price_hkd": 7228,
+      "price_hkd": 7109,
       "source": "amazon",
-      "marketplace": "意大利 Amazon",
-      "marketplace_code": "IT",
-      "domain": "amazon.it",
+      "marketplace": "德國 Amazon",
+      "marketplace_code": "DE",
+      "domain": "amazon.de",
       "asin": "B0DYPFY7JG",
       "sku": null,
-      "url": "https://www.amazon.it/dp/B0DYPFY7JG",
+      "url": "https://www.amazon.de/dp/B0DYPFY7JG",
       "stock": "Only 1 left in stock.",
       "note": "已含運費 + 2%"
      }
@@ -60023,8 +59950,8 @@
      }
     ]
    },
-   "delta_hkd": 954,
-   "best_price": 7096,
+   "delta_hkd": 822,
+   "best_price": 7228,
    "has_water": true,
    "has_official": true
   },
@@ -60254,18 +60181,6 @@
     "note": "已含運費 + 2%",
     "match_by": "model key asus:5070:oc+prime+white",
     "others": [
-     {
-      "price_hkd": 7304,
-      "source": "amazon",
-      "marketplace": "法國 Amazon",
-      "marketplace_code": "FR",
-      "domain": "amazon.fr",
-      "asin": "B0F8KLKQM3",
-      "sku": null,
-      "url": "https://www.amazon.fr/dp/B0F8KLKQM3",
-      "stock": "In stock",
-      "note": "已含運費 + 2%"
-     },
      {
       "price_hkd": 7514,
       "source": "amazon",
@@ -62196,30 +62111,6 @@
     "match_by": "model key asus:5070ti:oc+prime",
     "others": [
      {
-      "price_hkd": 10899,
-      "source": "amazon",
-      "marketplace": "法國 Amazon",
-      "marketplace_code": "FR",
-      "domain": "amazon.fr",
-      "asin": "B0DVGVZZYY",
-      "sku": null,
-      "url": "https://www.amazon.fr/dp/B0DVGVZZYY",
-      "stock": "Only 1 left in stock.",
-      "note": "已含運費 + 2%"
-     },
-     {
-      "price_hkd": 11466,
-      "source": "amazon",
-      "marketplace": "意大利 Amazon",
-      "marketplace_code": "IT",
-      "domain": "amazon.it",
-      "asin": "B0DVGVZZYY",
-      "sku": null,
-      "url": "https://www.amazon.it/dp/B0DVGVZZYY",
-      "stock": "Only 1 left in stock.",
-      "note": "已含運費 + 2%"
-     },
-     {
       "price_hkd": 11190,
       "source": "amazon",
       "marketplace": "美國 Amazon",
@@ -62564,19 +62455,7 @@
    "image_url": "https://raw.githubusercontent.com/kwutwu/hkcompare-data/main/img/hk-733836fa60c702e5.png",
    "image": "img/hk-733836fa60c702e5.png",
    "image_fallback_url": "https://pegasus.hk/cdn-cgi/imagedelivery/gTpMHUmncPYPe7GoYL67Ag/486214b6-de3c-43f0-ab3a-9c9e22aa2e00/public",
-   "water": {
-    "price_hkd": 13221,
-    "source": "amazon",
-    "marketplace": "意大利 Amazon",
-    "marketplace_code": "IT",
-    "domain": "amazon.it",
-    "asin": "B0DTGNB9Q5",
-    "sku": null,
-    "url": "https://www.amazon.it/dp/B0DTGNB9Q5",
-    "stock": "Only 3 left in stock.",
-    "note": "已含運費 + 2%",
-    "others": []
-   },
+   "water": null,
    "official": {
     "price_hkd": 12799,
     "store": "飛馬 PEGASUS",
@@ -62594,9 +62473,9 @@
      }
     ]
    },
-   "delta_hkd": -422,
+   "delta_hkd": null,
    "best_price": 12799,
-   "has_water": true,
+   "has_water": false,
    "has_official": true
   },
   {
@@ -120678,7 +120557,7 @@
    "image": null,
    "image_fallback_url": null,
    "water": {
-    "price_hkd": 11990,
+    "price_hkd": 11984,
     "source": "amazon",
     "marketplace": "英國 Amazon",
     "marketplace_code": "UK",
@@ -120693,7 +120572,7 @@
    },
    "official": null,
    "delta_hkd": null,
-   "best_price": 11990,
+   "best_price": 11984,
    "has_water": true,
    "has_official": false
   },
