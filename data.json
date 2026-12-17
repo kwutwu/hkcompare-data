@@ -1,9 +1,9 @@
 {
  "schema": "hkcompare.v1",
- "generated_at": "2026-12-17T19:55:57Z",
- "generated_at_hkt": "2026-12-18 03:55 HKT",
- "price_updated_hkt": "2026-12-18 03:55 HKT",
- "amazon_data_updated_hkt": "2026-12-18 03:53:21 HKT",
+ "generated_at": "2026-12-17T23:51:58Z",
+ "generated_at_hkt": "2026-12-18 07:51 HKT",
+ "price_updated_hkt": "2026-12-18 07:51 HKT",
+ "amazon_data_updated_hkt": "2026-12-18 07:50:09 HKT",
  "hk_data_updated_hkt": "2026-12-16 09:50–14:45 HKT",
  "hk_source": "/workspace/hk_price_cache/run_20261216/hkcompare_rows.json",
  "notes": {
@@ -73,9 +73,9 @@
  },
  "stats": {
   "items": 3039,
-  "both_sides": 100,
+  "both_sides": 101,
   "water_only": 85,
-  "official_only": 2854,
+  "official_only": 2853,
   "matched_water": 92,
   "official_groups": 2922,
   "gpu_chip_conflicts": {
@@ -59096,7 +59096,7 @@
     "match_by": "model key gigabyte:5070:eagle+ice+oc+sff",
     "others": [
      {
-      "price_hkd": 8317,
+      "price_hkd": 8271,
       "source": "amazon",
       "marketplace": "意大利 Amazon",
       "marketplace_code": "IT",
@@ -59180,7 +59180,7 @@
     "match_by": "model key msi:5070:2x+oc+ventus",
     "others": [
      {
-      "price_hkd": 7622,
+      "price_hkd": 7681,
       "source": "amazon",
       "marketplace": "法國 Amazon",
       "marketplace_code": "FR",
@@ -59192,7 +59192,7 @@
       "note": "已含運費 + 2%"
      },
      {
-      "price_hkd": 6887,
+      "price_hkd": 6873,
       "source": "amazon",
       "marketplace": "日本 Amazon",
       "marketplace_code": "JP",
@@ -59832,7 +59832,7 @@
       "note": "已含運費 + 2%"
      },
      {
-      "price_hkd": 8018,
+      "price_hkd": 8002,
       "source": "amazon",
       "marketplace": "日本 Amazon",
       "marketplace_code": "JP",
@@ -59840,7 +59840,7 @@
       "asin": "B0DX7GSX7B",
       "sku": null,
       "url": "https://www.amazon.co.jp/dp/B0DX7GSX7B",
-      "stock": "Only 4 left in stock - order soon.",
+      "stock": "Only 5 left in stock - order soon.",
       "note": "已含運費 + 2%"
      }
     ]
@@ -61053,7 +61053,20 @@
    "image_url": "https://raw.githubusercontent.com/kwutwu/hkcompare-data/main/img/hk-4ba682047093916a.webp",
    "image": "img/hk-4ba682047093916a.webp",
    "image_fallback_url": "https://cdn.secomputer.com.hk/uploads/products/cover/thumb_dcc52894808140b0acdac4b627214b35.webp",
-   "water": null,
+   "water": {
+    "price_hkd": 6599,
+    "source": "amazon",
+    "marketplace": "日本 Amazon",
+    "marketplace_code": "JP",
+    "domain": "amazon.co.jp",
+    "asin": "B0FMK7LFVR",
+    "sku": null,
+    "url": "https://www.amazon.co.jp/dp/B0FMK7LFVR",
+    "stock": "Only 1 left in stock - order soon.",
+    "note": "已含運費 + 2%",
+    "match_by": "model key asus:5070:gaming+oc",
+    "others": []
+   },
    "official": {
     "price_hkd": 8999,
     "store": "SE Computer",
@@ -61063,9 +61076,9 @@
     "build_only": false,
     "others": []
    },
-   "delta_hkd": null,
-   "best_price": 8999,
-   "has_water": false,
+   "delta_hkd": 2400,
+   "best_price": 6599,
+   "has_water": true,
    "has_official": true
   },
   {
@@ -120577,7 +120590,7 @@
    "image": "img/B0GSXJPTLN.jpg",
    "image_fallback_url": "https://m.media-amazon.com/images/I/51NgHONUirL._AC_SL1000_.jpg",
    "water": {
-    "price_hkd": 8653,
+    "price_hkd": 8635,
     "source": "amazon",
     "marketplace": "日本 Amazon",
     "marketplace_code": "JP",
@@ -120592,7 +120605,7 @@
    },
    "official": null,
    "delta_hkd": null,
-   "best_price": 8653,
+   "best_price": 8635,
    "has_water": true,
    "has_official": false
   },
