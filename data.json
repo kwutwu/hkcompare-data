@@ -1,9 +1,9 @@
 {
  "schema": "hkcompare.v1",
- "generated_at": "2026-12-20T15:47:58Z",
- "generated_at_hkt": "2026-12-20 23:47 HKT",
- "price_updated_hkt": "2026-12-20 23:47 HKT",
- "amazon_data_updated_hkt": "2026-12-20 21:54:21 HKT",
+ "generated_at": "2026-12-20T17:44:19Z",
+ "generated_at_hkt": "2026-12-21 01:44 HKT",
+ "price_updated_hkt": "2026-12-21 01:44 HKT",
+ "amazon_data_updated_hkt": "2026-12-20 23:56:33 HKT",
  "hk_data_updated_hkt": "2026-12-16 09:50–14:45 HKT",
  "hk_source": "/workspace/hk_price_cache/run_20261216/hkcompare_rows.json",
  "notes": {
@@ -73,9 +73,9 @@
  },
  "stats": {
   "items": 3039,
-  "both_sides": 98,
+  "both_sides": 97,
   "water_only": 85,
-  "official_only": 2856,
+  "official_only": 2857,
   "matched_water": 92,
   "official_groups": 2922,
   "gpu_chip_conflicts": {
@@ -59083,7 +59083,7 @@
       "note": "已含運費 + 2%"
      },
      {
-      "price_hkd": 8360,
+      "price_hkd": 8344,
       "source": "amazon",
       "marketplace": "法國 Amazon",
       "marketplace_code": "FR",
@@ -59155,7 +59155,7 @@
     "match_by": "model key msi:5070:2x+oc+ventus",
     "others": [
      {
-      "price_hkd": 7619,
+      "price_hkd": 7679,
       "source": "amazon",
       "marketplace": "法國 Amazon",
       "marketplace_code": "FR",
@@ -59167,7 +59167,7 @@
       "note": "已含運費 + 2%"
      },
      {
-      "price_hkd": 7822,
+      "price_hkd": 7844,
       "source": "amazon",
       "marketplace": "意大利 Amazon",
       "marketplace_code": "IT",
@@ -59686,19 +59686,7 @@
    "image_url": "https://raw.githubusercontent.com/kwutwu/hkcompare-data/main/img/hk-9e0e66f1d7b9fb42.png",
    "image": "img/hk-9e0e66f1d7b9fb42.png",
    "image_fallback_url": "https://pegasus.hk/cdn-cgi/imagedelivery/gTpMHUmncPYPe7GoYL67Ag/782b0949-3349-46a7-f54d-3c03865a6d00/public",
-   "water": {
-    "price_hkd": 6985,
-    "source": "amazon",
-    "marketplace": "德國 Amazon",
-    "marketplace_code": "DE",
-    "domain": "amazon.de",
-    "asin": "B0DTGNTQ3C",
-    "sku": null,
-    "url": "https://www.amazon.de/dp/B0DTGNTQ3C",
-    "stock": "Only 1 left in stock.",
-    "note": "已含運費 + 2%",
-    "others": []
-   },
+   "water": null,
    "official": {
     "price_hkd": 7999,
     "store": "飛馬 PEGASUS",
@@ -59708,9 +59696,9 @@
     "build_only": true,
     "others": []
    },
-   "delta_hkd": 1014,
-   "best_price": 6985,
-   "has_water": true,
+   "delta_hkd": null,
+   "best_price": 7999,
+   "has_water": false,
    "has_official": true
   },
   {
@@ -59733,7 +59721,7 @@
    "image": "img/hk-d25a75a17c5bd6d4.png",
    "image_fallback_url": "https://cdn.shopify.com/s/files/1/0651/6670/4885/files/1024_2823280e-9eae-4b56-9c71-f30e9469a1f0.png?v=1741177070",
    "water": {
-    "price_hkd": 7770,
+    "price_hkd": 7803,
     "source": "amazon",
     "marketplace": "法國 Amazon",
     "marketplace_code": "FR",
@@ -59826,8 +59814,8 @@
      }
     ]
    },
-   "delta_hkd": 229,
-   "best_price": 7770,
+   "delta_hkd": 196,
+   "best_price": 7803,
    "has_water": true,
    "has_official": true
   },
@@ -60191,7 +60179,7 @@
    "image": "img/hk-f89b9c0298db203d.png",
    "image_fallback_url": "https://pegasus.hk/cdn-cgi/imagedelivery/gTpMHUmncPYPe7GoYL67Ag/f59046d7-ade0-4f2b-b54c-e3e448f81b00/public",
    "water": {
-    "price_hkd": 7514,
+    "price_hkd": 7512,
     "source": "amazon",
     "marketplace": "美國 Amazon",
     "marketplace_code": "US",
@@ -60221,8 +60209,8 @@
      }
     ]
    },
-   "delta_hkd": 686,
-   "best_price": 7514,
+   "delta_hkd": 688,
+   "best_price": 7512,
    "has_water": true,
    "has_official": true
   },
@@ -120476,7 +120464,7 @@
    "image": "img/B0GSXJPTLN.jpg",
    "image_fallback_url": "https://m.media-amazon.com/images/I/51NgHONUirL._AC_SL1000_.jpg",
    "water": {
-    "price_hkd": 8653,
+    "price_hkd": 7188,
     "source": "amazon",
     "marketplace": "日本 Amazon",
     "marketplace_code": "JP",
@@ -120491,7 +120479,7 @@
    },
    "official": null,
    "delta_hkd": null,
-   "best_price": 8653,
+   "best_price": 7188,
    "has_water": true,
    "has_official": false
   },
