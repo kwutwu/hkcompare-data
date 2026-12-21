@@ -1,9 +1,9 @@
 {
  "schema": "hkcompare.v1",
- "generated_at": "2026-12-21T17:56:00Z",
- "generated_at_hkt": "2026-12-22 01:56 HKT",
- "price_updated_hkt": "2026-12-22 01:56 HKT",
- "amazon_data_updated_hkt": "2026-12-22 01:50:27 HKT",
+ "generated_at": "2026-12-21T19:49:20Z",
+ "generated_at_hkt": "2026-12-22 03:49 HKT",
+ "price_updated_hkt": "2026-12-22 03:49 HKT",
+ "amazon_data_updated_hkt": "2026-12-22 03:45:44 HKT",
  "hk_data_updated_hkt": "2026-12-16 09:50–14:45 HKT",
  "hk_source": "/workspace/hk_price_cache/run_20261216/hkcompare_rows.json",
  "notes": {
@@ -58563,7 +58563,20 @@
     "stock": "In stock",
     "note": "已含運費 + 2%",
     "match_by": "model key gigabyte:5070:oc+windforce",
-    "others": []
+    "others": [
+     {
+      "price_hkd": 7282,
+      "source": "amazon",
+      "marketplace": "英國 Amazon",
+      "marketplace_code": "UK",
+      "domain": "amazon.co.uk",
+      "asin": "B0DTGP2WMT",
+      "sku": null,
+      "url": "https://www.amazon.co.uk/dp/B0DTGP2WMT",
+      "stock": "Only 4 left in stock.",
+      "note": "已含運費 + 2%"
+     }
+    ]
    },
    "official": {
     "price_hkd": 7500,
@@ -58974,7 +58987,7 @@
     "match_by": "model key gigabyte:5070:eagle+oc+sff",
     "others": [
      {
-      "price_hkd": 7928,
+      "price_hkd": 7896,
       "source": "amazon",
       "marketplace": "法國 Amazon",
       "marketplace_code": "FR",
@@ -59716,7 +59729,7 @@
     "asin": "B0DX7GSX7B",
     "sku": null,
     "url": "https://www.amazon.fr/dp/B0DX7GSX7B",
-    "stock": "Only 3 left in stock.",
+    "stock": "Only 1 left in stock.",
     "note": "已含運費 + 2%",
     "match_by": "model key msi:5070:gaming trio+oc",
     "others": [
@@ -60166,7 +60179,7 @@
    "image": "img/hk-f89b9c0298db203d.png",
    "image_fallback_url": "https://pegasus.hk/cdn-cgi/imagedelivery/gTpMHUmncPYPe7GoYL67Ag/f59046d7-ade0-4f2b-b54c-e3e448f81b00/public",
    "water": {
-    "price_hkd": 7514,
+    "price_hkd": 7524,
     "source": "amazon",
     "marketplace": "美國 Amazon",
     "marketplace_code": "US",
@@ -60196,8 +60209,8 @@
      }
     ]
    },
-   "delta_hkd": 686,
-   "best_price": 7514,
+   "delta_hkd": 676,
+   "best_price": 7524,
    "has_water": true,
    "has_official": true
   },
