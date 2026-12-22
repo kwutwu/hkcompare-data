@@ -1,9 +1,9 @@
 {
  "schema": "hkcompare.v1",
- "generated_at": "2026-12-22T13:46:03Z",
- "generated_at_hkt": "2026-12-22 21:46 HKT",
- "price_updated_hkt": "2026-12-22 21:46 HKT",
- "amazon_data_updated_hkt": "2026-12-22 19:45:10 HKT",
+ "generated_at": "2026-12-22T15:46:33Z",
+ "generated_at_hkt": "2026-12-22 23:46 HKT",
+ "price_updated_hkt": "2026-12-22 23:46 HKT",
+ "amazon_data_updated_hkt": "2026-12-22 21:49:44 HKT",
  "hk_data_updated_hkt": "2026-12-16 09:50–14:45 HKT",
  "hk_source": "/workspace/hk_price_cache/run_20261216/hkcompare_rows.json",
  "notes": {
@@ -73,9 +73,9 @@
  },
  "stats": {
   "items": 3039,
-  "both_sides": 98,
+  "both_sides": 99,
   "water_only": 85,
-  "official_only": 2856,
+  "official_only": 2855,
   "matched_water": 92,
   "official_groups": 2922,
   "gpu_chip_conflicts": {
@@ -58987,7 +58987,7 @@
     "match_by": "model key gigabyte:5070:eagle+oc+sff",
     "others": [
      {
-      "price_hkd": 7904,
+      "price_hkd": 7845,
       "source": "amazon",
       "marketplace": "法國 Amazon",
       "marketplace_code": "FR",
@@ -59095,7 +59095,7 @@
       "note": "已含運費 + 2%"
      },
      {
-      "price_hkd": 8364,
+      "price_hkd": 8392,
       "source": "amazon",
       "marketplace": "法國 Amazon",
       "marketplace_code": "FR",
@@ -59794,18 +59794,6 @@
       "url": "https://www.amazon.co.uk/dp/B0DX7GSX7B",
       "stock": "In stock",
       "note": "已含運費 + 2%"
-     },
-     {
-      "price_hkd": 8023,
-      "source": "amazon",
-      "marketplace": "日本 Amazon",
-      "marketplace_code": "JP",
-      "domain": "amazon.co.jp",
-      "asin": "B0DX7GSX7B",
-      "sku": null,
-      "url": "https://www.amazon.co.jp/dp/B0DX7GSX7B",
-      "stock": "Only 17 left in stock - order soon.",
-      "note": "已含運費 + 2%"
      }
     ]
    },
@@ -60205,7 +60193,7 @@
    "image": "img/hk-f89b9c0298db203d.png",
    "image_fallback_url": "https://pegasus.hk/cdn-cgi/imagedelivery/gTpMHUmncPYPe7GoYL67Ag/f59046d7-ade0-4f2b-b54c-e3e448f81b00/public",
    "water": {
-    "price_hkd": 7514,
+    "price_hkd": 7513,
     "source": "amazon",
     "marketplace": "美國 Amazon",
     "marketplace_code": "US",
@@ -60235,8 +60223,8 @@
      }
     ]
    },
-   "delta_hkd": 686,
-   "best_price": 7514,
+   "delta_hkd": 687,
+   "best_price": 7513,
    "has_water": true,
    "has_official": true
   },
@@ -60848,31 +60836,18 @@
    "image": "img/hk-3652d31e171b722b.jpg",
    "image_fallback_url": "https://pegasus.hk/cdn-cgi/imagedelivery/gTpMHUmncPYPe7GoYL67Ag/7fb0acf4-ab66-49e7-01b7-13ca232c2400/public",
    "water": {
-    "price_hkd": 7342,
+    "price_hkd": 8749,
     "source": "amazon",
-    "marketplace": "法國 Amazon",
-    "marketplace_code": "FR",
-    "domain": "amazon.fr",
-    "asin": "B0DYPGW2KB",
+    "marketplace": "日本 Amazon",
+    "marketplace_code": "JP",
+    "domain": "amazon.co.jp",
+    "asin": "B0DZ62D3MP",
     "sku": null,
-    "url": "https://www.amazon.fr/dp/B0DYPGW2KB",
-    "stock": "In stock",
+    "url": "https://www.amazon.co.jp/dp/B0DZ62D3MP",
+    "stock": "Only 4 left in stock - order soon.",
     "note": "已含運費 + 2%",
     "match_by": "model key asus:5070:oc+tuf",
-    "others": [
-     {
-      "price_hkd": 8749,
-      "source": "amazon",
-      "marketplace": "日本 Amazon",
-      "marketplace_code": "JP",
-      "domain": "amazon.co.jp",
-      "asin": "B0DZ62D3MP",
-      "sku": null,
-      "url": "https://www.amazon.co.jp/dp/B0DZ62D3MP",
-      "stock": "Only 4 left in stock - order soon.",
-      "note": "已含運費 + 2%"
-     }
-    ]
+    "others": []
    },
    "official": {
     "price_hkd": 8700,
@@ -60905,8 +60880,8 @@
      }
     ]
    },
-   "delta_hkd": 1358,
-   "best_price": 7342,
+   "delta_hkd": -49,
+   "best_price": 8700,
    "has_water": true,
    "has_official": true
   },
@@ -62108,7 +62083,20 @@
    "image_url": "https://raw.githubusercontent.com/kwutwu/hkcompare-data/main/img/hk-db51b5a43684a2ac.png",
    "image": "img/hk-db51b5a43684a2ac.png",
    "image_fallback_url": "https://cdn.shopify.com/s/files/1/0651/6670/4885/files/ASUS_PRIME_GeForce_RTX_5070_Ti_OC_16GB_P2_ff4e6052-c439-4ee2-917c-87acadeb613c.png?v=1752493713",
-   "water": null,
+   "water": {
+    "price_hkd": 10901,
+    "source": "amazon",
+    "marketplace": "法國 Amazon",
+    "marketplace_code": "FR",
+    "domain": "amazon.fr",
+    "asin": "B0DVGVZZYY",
+    "sku": null,
+    "url": "https://www.amazon.fr/dp/B0DVGVZZYY",
+    "stock": "Only 1 left in stock.",
+    "note": "已含運費 + 2%",
+    "match_by": "model key asus:5070ti:oc+prime",
+    "others": []
+   },
    "official": {
     "price_hkd": 11999,
     "store": "Jumbo 珍寶電腦",
@@ -62147,9 +62135,9 @@
      }
     ]
    },
-   "delta_hkd": null,
-   "best_price": 11999,
-   "has_water": false,
+   "delta_hkd": 1098,
+   "best_price": 10901,
+   "has_water": true,
    "has_official": true
   },
   {
