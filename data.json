@@ -1,9 +1,9 @@
 {
  "schema": "hkcompare.v1",
- "generated_at": "2026-12-24T09:48:11Z",
- "generated_at_hkt": "2026-12-24 17:48 HKT",
- "price_updated_hkt": "2026-12-24 17:48 HKT",
- "amazon_data_updated_hkt": "2026-12-24 15:56:33 HKT",
+ "generated_at": "2026-12-24T11:49:36Z",
+ "generated_at_hkt": "2026-12-24 19:49 HKT",
+ "price_updated_hkt": "2026-12-24 19:49 HKT",
+ "amazon_data_updated_hkt": "2026-12-24 19:47:50 HKT",
  "hk_data_updated_hkt": "2026-12-16 09:50–14:45 HKT",
  "hk_source": "/workspace/hk_price_cache/run_20261216/hkcompare_rows.json",
  "notes": {
@@ -73,9 +73,9 @@
  },
  "stats": {
   "items": 3039,
-  "both_sides": 98,
+  "both_sides": 97,
   "water_only": 85,
-  "official_only": 2856,
+  "official_only": 2857,
   "matched_water": 92,
   "official_groups": 2922,
   "gpu_chip_conflicts": {
@@ -58171,18 +58171,6 @@
       "url": "https://www.amazon.es/dp/B0F8KJKC9Y",
       "stock": "In stock",
       "note": "已含運費 + 2%"
-     },
-     {
-      "price_hkd": 6853,
-      "source": "amazon",
-      "marketplace": "德國 Amazon",
-      "marketplace_code": "DE",
-      "domain": "amazon.de",
-      "asin": "B0F8KJKC9Y",
-      "sku": null,
-      "url": "https://www.amazon.de/dp/B0F8KJKC9Y",
-      "stock": "In stock",
-      "note": "已含運費 + 2%"
      }
     ]
    },
@@ -58597,7 +58585,7 @@
     "asin": "B0DTGP2WMT",
     "sku": null,
     "url": "https://www.amazon.fr/dp/B0DTGP2WMT",
-    "stock": "In stock",
+    "stock": "Only 15 left in stock.",
     "note": "已含運費 + 2%",
     "match_by": "model key gigabyte:5070:oc+windforce",
     "others": [
@@ -59048,7 +59036,7 @@
       "note": "已含運費 + 2%"
      },
      {
-      "price_hkd": 8131,
+      "price_hkd": 8284,
       "source": "amazon",
       "marketplace": "西班牙 Amazon",
       "marketplace_code": "ES",
@@ -59068,18 +59056,6 @@
       "asin": "B0DTGP4M7J",
       "sku": null,
       "url": "https://www.amazon.de/dp/B0DTGP4M7J",
-      "stock": "In stock",
-      "note": "已含運費 + 2%"
-     },
-     {
-      "price_hkd": 7757,
-      "source": "amazon",
-      "marketplace": "英國 Amazon",
-      "marketplace_code": "UK",
-      "domain": "amazon.co.uk",
-      "asin": "B0DTGP4M7J",
-      "sku": null,
-      "url": "https://www.amazon.co.uk/dp/B0DTGP4M7J",
       "stock": "In stock",
       "note": "已含運費 + 2%"
      }
@@ -59119,7 +59095,7 @@
    "image": "img/hk-42c4c26f150981bc.png",
    "image_fallback_url": "https://pegasus.hk/cdn-cgi/imagedelivery/gTpMHUmncPYPe7GoYL67Ag/2e31c37f-e513-4b28-e71b-4d4672847000/public",
    "water": {
-    "price_hkd": 7634,
+    "price_hkd": 7871,
     "source": "amazon",
     "marketplace": "西班牙 Amazon",
     "marketplace_code": "ES",
@@ -59178,8 +59154,8 @@
     "build_only": false,
     "others": []
    },
-   "delta_hkd": 65,
-   "best_price": 7634,
+   "delta_hkd": -172,
+   "best_price": 7699,
    "has_water": true,
    "has_official": true
   },
@@ -59807,7 +59783,7 @@
       "note": "已含運費 + 2%"
      },
      {
-      "price_hkd": 7842,
+      "price_hkd": 7501,
       "source": "amazon",
       "marketplace": "英國 Amazon",
       "marketplace_code": "UK",
@@ -59984,33 +59960,7 @@
    "image_url": "https://raw.githubusercontent.com/kwutwu/hkcompare-data/main/img/hk-eda3d9b7d4af17dc.webp",
    "image": "img/hk-eda3d9b7d4af17dc.webp",
    "image_fallback_url": "https://centralfield.com/Pimg/11572.webp",
-   "water": {
-    "price_hkd": 7219,
-    "source": "amazon",
-    "marketplace": "意大利 Amazon",
-    "marketplace_code": "IT",
-    "domain": "amazon.it",
-    "asin": "B0DYPFY7JG",
-    "sku": null,
-    "url": "https://www.amazon.it/dp/B0DYPFY7JG",
-    "stock": "Only 1 left in stock.",
-    "note": "已含運費 + 2%",
-    "match_by": "model key asus:5070:oc+prime",
-    "others": [
-     {
-      "price_hkd": 7226,
-      "source": "amazon",
-      "marketplace": "西班牙 Amazon",
-      "marketplace_code": "ES",
-      "domain": "amazon.es",
-      "asin": "B0DYPFY7JG",
-      "sku": null,
-      "url": "https://www.amazon.es/dp/B0DYPFY7JG",
-      "stock": "Only 1 left in stock.",
-      "note": "已含運費 + 2%"
-     }
-    ]
-   },
+   "water": null,
    "official": {
     "price_hkd": 8050,
     "store": "中田電腦 Centralfield",
@@ -60035,9 +59985,9 @@
      }
     ]
    },
-   "delta_hkd": 831,
-   "best_price": 7219,
-   "has_water": true,
+   "delta_hkd": null,
+   "best_price": 8050,
+   "has_water": false,
    "has_official": true
   },
   {
@@ -60262,7 +60212,7 @@
     "asin": "B0F8KLKQM3",
     "sku": null,
     "url": "https://www.amazon.it/dp/B0F8KLKQM3",
-    "stock": "Only 10 left in stock.",
+    "stock": "Only 4 left in stock.",
     "note": "已含運費 + 2%",
     "match_by": "model key asus:5070:oc+prime+white",
     "others": [
@@ -60287,7 +60237,7 @@
       "asin": "B0F8KLKQM3",
       "sku": null,
       "url": "https://www.amazon.fr/dp/B0F8KLKQM3",
-      "stock": "Only 10 left in stock.",
+      "stock": "Only 8 left in stock.",
       "note": "已含運費 + 2%"
      }
     ]
