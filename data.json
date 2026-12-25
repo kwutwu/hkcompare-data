@@ -1,9 +1,9 @@
 {
  "schema": "hkcompare.v1",
- "generated_at": "2026-12-25T13:47:01Z",
- "generated_at_hkt": "2026-12-25 21:47 HKT",
- "price_updated_hkt": "2026-12-25 21:47 HKT",
- "amazon_data_updated_hkt": "2026-12-25 19:59:55 HKT",
+ "generated_at": "2026-12-25T15:54:41Z",
+ "generated_at_hkt": "2026-12-25 23:54 HKT",
+ "price_updated_hkt": "2026-12-25 23:54 HKT",
+ "amazon_data_updated_hkt": "2026-12-25 23:45:11 HKT",
  "hk_data_updated_hkt": "2026-12-16 09:50–14:45 HKT",
  "hk_source": "/workspace/hk_price_cache/run_20261216/hkcompare_rows.json",
  "notes": {
@@ -72,9 +72,9 @@
   }
  },
  "stats": {
-  "items": 3038,
+  "items": 3039,
   "both_sides": 92,
-  "water_only": 84,
+  "water_only": 85,
   "official_only": 2862,
   "matched_water": 92,
   "official_groups": 2922,
@@ -59905,7 +59905,7 @@
    "image": "img/hk-f89b9c0298db203d.png",
    "image_fallback_url": "https://pegasus.hk/cdn-cgi/imagedelivery/gTpMHUmncPYPe7GoYL67Ag/f59046d7-ade0-4f2b-b54c-e3e448f81b00/public",
    "water": {
-    "price_hkd": 7356,
+    "price_hkd": 7358,
     "source": "amazon",
     "marketplace": "美國 Amazon",
     "marketplace_code": "US",
@@ -59935,8 +59935,8 @@
      }
     ]
    },
-   "delta_hkd": 844,
-   "best_price": 7356,
+   "delta_hkd": 842,
+   "best_price": 7358,
    "has_water": true,
    "has_official": true
   },
@@ -64439,6 +64439,45 @@
    "official": null,
    "delta_hkd": null,
    "best_price": 5342,
+   "has_water": true,
+   "has_official": false
+  },
+  {
+   "id": "gpu|gigabyte:5070:oc|water",
+   "category": "gpu",
+   "cooler_kind": null,
+   "brand": "Gigabyte",
+   "model_key": "gigabyte:5070:oc",
+   "part_number": "GV-N5070EAGLEOC-12GD",
+   "upc": null,
+   "title": "GIGABYTE NVIDIA GeForce RTX 5070 Graphics Board GDDR7 12GB Gigabyte 【Domestic Authorized Dealer】 GV-N5070EAGLE OC-12GD",
+   "spec": "RTX 5070",
+   "filter_tags": null,
+   "form_factor": null,
+   "has_wifi": null,
+   "ssd_capacity": null,
+   "ssd_interface": null,
+   "ram_capacity": null,
+   "image_url": "https://raw.githubusercontent.com/kwutwu/hkcompare-data/main/img/B0F11VB65S.jpg",
+   "image": "img/B0F11VB65S.jpg",
+   "image_fallback_url": "https://m.media-amazon.com/images/I/61fqNatcCBL._AC_SL1350_.jpg",
+   "water": {
+    "price_hkd": 7630,
+    "source": "amazon",
+    "marketplace": "日本 Amazon",
+    "marketplace_code": "JP",
+    "domain": "amazon.co.jp",
+    "asin": "B0F11VB65S",
+    "sku": null,
+    "url": "https://www.amazon.co.jp/dp/B0F11VB65S",
+    "stock": "Only 1 left in stock - order soon.",
+    "note": "已含運費 + 2%",
+    "match_by": "model key gigabyte:5070:oc",
+    "others": []
+   },
+   "official": null,
+   "delta_hkd": null,
+   "best_price": 7630,
    "has_water": true,
    "has_official": false
   },
