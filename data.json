@@ -1,9 +1,9 @@
 {
  "schema": "hkcompare.v1",
- "generated_at": "2026-12-29T11:48:18Z",
- "generated_at_hkt": "2026-12-29 19:48 HKT",
- "price_updated_hkt": "2026-12-29 19:48 HKT",
- "amazon_data_updated_hkt": "2026-12-29 17:55:25 HKT",
+ "generated_at": "2026-12-29T13:48:12Z",
+ "generated_at_hkt": "2026-12-29 21:48 HKT",
+ "price_updated_hkt": "2026-12-29 21:48 HKT",
+ "amazon_data_updated_hkt": "2026-12-29 19:52:49 HKT",
  "hk_data_updated_hkt": "2026-12-16 09:50–14:45 HKT",
  "hk_source": "/workspace/hk_price_cache/run_20261216/hkcompare_rows.json",
  "notes": {
@@ -59107,7 +59107,7 @@
       "note": "已含運費 + 2%"
      },
      {
-      "price_hkd": 8077,
+      "price_hkd": 8225,
       "source": "amazon",
       "marketplace": "西班牙 Amazon",
       "marketplace_code": "ES",
@@ -59119,7 +59119,7 @@
       "note": "已含運費 + 2%"
      },
      {
-      "price_hkd": 8011,
+      "price_hkd": 8272,
       "source": "amazon",
       "marketplace": "意大利 Amazon",
       "marketplace_code": "IT",
@@ -59179,7 +59179,7 @@
     "match_by": "model key msi:5070:2x+oc+ventus",
     "others": [
      {
-      "price_hkd": 7462,
+      "price_hkd": 7463,
       "source": "amazon",
       "marketplace": "日本 Amazon",
       "marketplace_code": "JP",
@@ -59699,31 +59699,18 @@
    "image": "img/hk-9e0e66f1d7b9fb42.png",
    "image_fallback_url": "https://pegasus.hk/cdn-cgi/imagedelivery/gTpMHUmncPYPe7GoYL67Ag/782b0949-3349-46a7-f54d-3c03865a6d00/public",
    "water": {
-    "price_hkd": 8233,
+    "price_hkd": 6965,
     "source": "amazon",
-    "marketplace": "西班牙 Amazon",
-    "marketplace_code": "ES",
-    "domain": "amazon.es",
+    "marketplace": "德國 Amazon",
+    "marketplace_code": "DE",
+    "domain": "amazon.de",
     "asin": "B0DTGNTQ3C",
     "sku": null,
-    "url": "https://www.amazon.es/dp/B0DTGNTQ3C",
-    "stock": "Only 1 left in stock.",
+    "url": "https://www.amazon.de/dp/B0DTGNTQ3C",
+    "stock": "Only 2 left in stock.",
     "note": "已含運費 + 2%",
     "match_by": "model key gigabyte:5070:gaming oc",
-    "others": [
-     {
-      "price_hkd": 6965,
-      "source": "amazon",
-      "marketplace": "德國 Amazon",
-      "marketplace_code": "DE",
-      "domain": "amazon.de",
-      "asin": "B0DTGNTQ3C",
-      "sku": null,
-      "url": "https://www.amazon.de/dp/B0DTGNTQ3C",
-      "stock": "Only 2 left in stock.",
-      "note": "已含運費 + 2%"
-     }
-    ]
+    "others": []
    },
    "official": {
     "price_hkd": 7999,
@@ -59734,8 +59721,8 @@
     "build_only": true,
     "others": []
    },
-   "delta_hkd": -234,
-   "best_price": 7999,
+   "delta_hkd": 1034,
+   "best_price": 6965,
    "has_water": true,
    "has_official": true
   },
@@ -59759,18 +59746,30 @@
    "image": "img/hk-d25a75a17c5bd6d4.png",
    "image_fallback_url": "https://cdn.shopify.com/s/files/1/0651/6670/4885/files/1024_2823280e-9eae-4b56-9c71-f30e9469a1f0.png?v=1741177070",
    "water": {
-    "price_hkd": 8017,
+    "price_hkd": 7767,
     "source": "amazon",
-    "marketplace": "日本 Amazon",
-    "marketplace_code": "JP",
-    "domain": "amazon.co.jp",
+    "marketplace": "法國 Amazon",
+    "marketplace_code": "FR",
+    "domain": "amazon.fr",
     "asin": "B0DX7GSX7B",
     "sku": null,
-    "url": "https://www.amazon.co.jp/dp/B0DX7GSX7B",
-    "stock": "Only 11 left in stock - order soon.",
+    "url": "https://www.amazon.fr/dp/B0DX7GSX7B",
+    "stock": "In stock",
     "note": "已含運費 + 2%",
     "match_by": "model key msi:5070:gaming trio+oc",
     "others": [
+     {
+      "price_hkd": 8017,
+      "source": "amazon",
+      "marketplace": "日本 Amazon",
+      "marketplace_code": "JP",
+      "domain": "amazon.co.jp",
+      "asin": "B0DX7GSX7B",
+      "sku": null,
+      "url": "https://www.amazon.co.jp/dp/B0DX7GSX7B",
+      "stock": "Only 11 left in stock - order soon.",
+      "note": "已含運費 + 2%"
+     },
      {
       "price_hkd": 7504,
       "source": "amazon",
@@ -59816,8 +59815,8 @@
      }
     ]
    },
-   "delta_hkd": -18,
-   "best_price": 7999,
+   "delta_hkd": 232,
+   "best_price": 7767,
    "has_water": true,
    "has_official": true
   },
@@ -62135,7 +62134,7 @@
    "image": "img/hk-09b228b293e166fa.png",
    "image_fallback_url": "https://pegasus.hk/cdn-cgi/imagedelivery/gTpMHUmncPYPe7GoYL67Ag/46ac5ca0-d115-417e-6236-0bfa8eb1a500/public",
    "water": {
-    "price_hkd": 12156,
+    "price_hkd": 12211,
     "source": "amazon",
     "marketplace": "意大利 Amazon",
     "marketplace_code": "IT",
@@ -62170,7 +62169,7 @@
     "build_only": true,
     "others": []
    },
-   "delta_hkd": -157,
+   "delta_hkd": -212,
    "best_price": 11999,
    "has_water": true,
    "has_official": true
