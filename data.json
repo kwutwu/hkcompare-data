@@ -1,9 +1,9 @@
 {
  "schema": "hkcompare.v1",
- "generated_at": "2026-12-31T01:55:49Z",
- "generated_at_hkt": "2026-12-31 09:55 HKT",
- "price_updated_hkt": "2026-12-31 09:55 HKT",
- "amazon_data_updated_hkt": "2026-12-31 09:52:51 HKT",
+ "generated_at": "2026-12-31T05:45:58Z",
+ "generated_at_hkt": "2026-12-31 13:45 HKT",
+ "price_updated_hkt": "2026-12-31 13:45 HKT",
+ "amazon_data_updated_hkt": "2026-12-31 11:51:24 HKT",
  "hk_data_updated_hkt": "2026-12-16 09:50–14:45 HKT",
  "hk_source": "/workspace/hk_price_cache/run_20261216/hkcompare_rows.json",
  "notes": {
@@ -72,9 +72,9 @@
   }
  },
  "stats": {
-  "items": 3040,
+  "items": 3039,
   "both_sides": 98,
-  "water_only": 86,
+  "water_only": 85,
   "official_only": 2856,
   "matched_water": 92,
   "official_groups": 2922,
@@ -57712,7 +57712,7 @@
     "match_by": "model key msi:5070:2x+oc+shadow",
     "others": [
      {
-      "price_hkd": 7947,
+      "price_hkd": 7914,
       "source": "amazon",
       "marketplace": "西班牙 Amazon",
       "marketplace_code": "ES",
@@ -58149,7 +58149,7 @@
     "match_by": "model key asus:5070:dual+oc",
     "others": [
      {
-      "price_hkd": 6964,
+      "price_hkd": 6935,
       "source": "amazon",
       "marketplace": "西班牙 Amazon",
       "marketplace_code": "ES",
@@ -58598,7 +58598,7 @@
       "asin": "B0DTGP2WMT",
       "sku": null,
       "url": "https://www.amazon.co.uk/dp/B0DTGP2WMT",
-      "stock": "In stock",
+      "stock": "Only 1 left in stock.",
       "note": "已含運費 + 2%"
      }
     ]
@@ -59024,7 +59024,7 @@
       "note": "已含運費 + 2%"
      },
      {
-      "price_hkd": 8266,
+      "price_hkd": 8231,
       "source": "amazon",
       "marketplace": "西班牙 Amazon",
       "marketplace_code": "ES",
@@ -59120,7 +59120,7 @@
       "note": "已含運費 + 2%"
      },
      {
-      "price_hkd": 8180,
+      "price_hkd": 8146,
       "source": "amazon",
       "marketplace": "西班牙 Amazon",
       "marketplace_code": "ES",
@@ -59213,6 +59213,18 @@
       "sku": null,
       "url": "https://www.amazon.co.uk/dp/B0DX7JJ87N",
       "stock": "In stock",
+      "note": "已含運費 + 2%"
+     },
+     {
+      "price_hkd": 7695,
+      "source": "amazon",
+      "marketplace": "美國 Amazon",
+      "marketplace_code": "US",
+      "domain": "amazon.com",
+      "asin": "B0DX7JJ87N",
+      "sku": null,
+      "url": "https://www.amazon.com/dp/B0DX7JJ87N",
+      "stock": "Only 1 left in stock - order soon.",
       "note": "已含運費 + 2%"
      }
     ]
@@ -59700,31 +59712,18 @@
    "image": "img/hk-9e0e66f1d7b9fb42.png",
    "image_fallback_url": "https://pegasus.hk/cdn-cgi/imagedelivery/gTpMHUmncPYPe7GoYL67Ag/782b0949-3349-46a7-f54d-3c03865a6d00/public",
    "water": {
-    "price_hkd": 7855,
+    "price_hkd": 7806,
     "source": "amazon",
-    "marketplace": "西班牙 Amazon",
-    "marketplace_code": "ES",
-    "domain": "amazon.es",
+    "marketplace": "英國 Amazon",
+    "marketplace_code": "UK",
+    "domain": "amazon.co.uk",
     "asin": "B0DTGNTQ3C",
     "sku": null,
-    "url": "https://www.amazon.es/dp/B0DTGNTQ3C",
-    "stock": "In stock",
+    "url": "https://www.amazon.co.uk/dp/B0DTGNTQ3C",
+    "stock": "Only 5 left in stock.",
     "note": "已含運費 + 2%",
     "match_by": "model key gigabyte:5070:gaming oc",
-    "others": [
-     {
-      "price_hkd": 7806,
-      "source": "amazon",
-      "marketplace": "英國 Amazon",
-      "marketplace_code": "UK",
-      "domain": "amazon.co.uk",
-      "asin": "B0DTGNTQ3C",
-      "sku": null,
-      "url": "https://www.amazon.co.uk/dp/B0DTGNTQ3C",
-      "stock": "Only 4 left in stock.",
-      "note": "已含運費 + 2%"
-     }
-    ]
+    "others": []
    },
    "official": {
     "price_hkd": 7999,
@@ -59735,8 +59734,8 @@
     "build_only": true,
     "others": []
    },
-   "delta_hkd": 144,
-   "best_price": 7855,
+   "delta_hkd": 193,
+   "best_price": 7806,
    "has_water": true,
    "has_official": true
   },
@@ -62199,7 +62198,7 @@
     "match_by": "model key gigabyte:5070ti:gaming oc",
     "others": [
      {
-      "price_hkd": 14362,
+      "price_hkd": 14302,
       "source": "amazon",
       "marketplace": "西班牙 Amazon",
       "marketplace_code": "ES",
@@ -64792,45 +64791,6 @@
    "official": null,
    "delta_hkd": null,
    "best_price": 5342,
-   "has_water": true,
-   "has_official": false
-  },
-  {
-   "id": "gpu|gigabyte:5070:oc|water",
-   "category": "gpu",
-   "cooler_kind": null,
-   "brand": "Gigabyte",
-   "model_key": "gigabyte:5070:oc",
-   "part_number": "GV-N5070EAGLEOC-12GD",
-   "upc": null,
-   "title": "GIGABYTE NVIDIA GeForce RTX 5070 Graphics Board GDDR7 12GB Gigabyte 【Domestic Authorized Dealer】 GV-N5070EAGLE OC-12GD",
-   "spec": "RTX 5070",
-   "filter_tags": null,
-   "form_factor": null,
-   "has_wifi": null,
-   "ssd_capacity": null,
-   "ssd_interface": null,
-   "ram_capacity": null,
-   "image_url": "https://raw.githubusercontent.com/kwutwu/hkcompare-data/main/img/B0F11VB65S.jpg",
-   "image": "img/B0F11VB65S.jpg",
-   "image_fallback_url": "https://m.media-amazon.com/images/I/61fqNatcCBL._AC_SL1350_.jpg",
-   "water": {
-    "price_hkd": 7577,
-    "source": "amazon",
-    "marketplace": "日本 Amazon",
-    "marketplace_code": "JP",
-    "domain": "amazon.co.jp",
-    "asin": "B0F11VB65S",
-    "sku": null,
-    "url": "https://www.amazon.co.jp/dp/B0F11VB65S",
-    "stock": "Only 1 left in stock - order soon.",
-    "note": "已含運費 + 2%",
-    "match_by": "model key gigabyte:5070:oc",
-    "others": []
-   },
-   "official": null,
-   "delta_hkd": null,
-   "best_price": 7577,
    "has_water": true,
    "has_official": false
   },
